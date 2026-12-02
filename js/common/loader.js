@@ -19,19 +19,30 @@
   const DATA_DIR = "data";
   const COUNT = { Mobbile: 7, Branding: 0, Other: 0, Website: 0 };
   // dự án Website nằm trong thư mục con: data/Website/<lĩnh vực>/<số>.js
-  const SUB_FILES = [
-    // cũ
-    "Website/food/1", "Website/food/2", "Website/food/3",
-    "Website/fashion/1", "Website/fashion/2", "Website/fashion/3",
-    // Beauty & Wellness
-    "Website/beauty/1", "Website/beauty/2", "Website/beauty/3", "Website/beauty/4",
-    // Retail
-    "Website/RETAIL/1", "Website/RETAIL/2", "Website/RETAIL/3", "Website/RETAIL/4",
-    // Education
-    "Website/EDUCATION/1", "Website/EDUCATION/2",
-    // Food & Beverage
-    "Website/FNB/1", "Website/FNB/2", "Website/FNB/3", "Website/FNB/4",
-  ];
+  // thêm file mới thì chỉ cần tăng số lượng ở đây
+  const SUB_COUNT = {
+    "beauty": 1,
+    "BEAUTY&WELLNESS": 4,
+    "RETAIL": 4,
+    "EDUCATION": 2,
+    "FNB": 7,
+    "TRAVEL&TOURISM": 5,
+    "OTHER": 9,
+    "INTERIOR&CONSTRUCTION": 6,
+    "MECHANICAL": 2,
+  };
+  const SUB_FILES = Object.entries(SUB_COUNT).flatMap(([dir, n]) =>
+    Array.from({ length: n }, (_, i) => `Website/${dir}/${i + 1}`),
+  );
+
+  // mở sẵn kết nối tới host ảnh (DNS + TLS), ảnh đầu tiên không phải chờ bắt tay
+  [false, true].forEach((cors) => {
+    const l = document.createElement("link");
+    l.rel = "preconnect";
+    l.href = "https://i.ibb.co";
+    if (cors) l.crossOrigin = "anonymous"; // ảnh nạp bằng CORS (three.js) dùng kết nối riêng
+    document.head.append(l);
+  });
 
   const cfg = document.currentScript ? document.currentScript.dataset : {};
   const list = (s) => (s ? s.split(",").map((x) => x.trim()).filter(Boolean) : []);
@@ -46,30 +57,36 @@
       }),
     ),
     ...SUB_FILES.map((path) => ({
-      src: `${DATA_DIR}/${path}.js`,
+      src: `${DATA_DIR}/${path.split("/").map(encodeURIComponent).join("/")}.js`,
       folder: path.split("/")[0],
-      file: path.toLowerCase().replace(/\//g, "-"),
+      file: path.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""),
     })),
   ];
 
-  const BUST = Date.now();
-  const load = (src) =>
+  const VER = "20261202";
+  const load = (src, onRun) =>
     new Promise((done) => {
       const s = document.createElement("script");
-      s.src = src + (src.includes("?") ? "&" : "?") + "v=" + BUST;
-      s.onload = done;
+      s.src = src + (src.includes("?") ? "&" : "?") + "v=" + VER;
+      s.async = false; // tải song song, nhưng chạy theo đúng thứ tự thêm vào
+      s.onload = () => { if (onRun) onRun(); done(); };
       s.onerror = () => { console.warn("Không tải được: " + src); done(); };
       (document.body || document.head).append(s);
     });
 
   const loadData = async (files) => {
-    for (const { src, folder, file } of files) {
-      const before = window.PRODUCTS.length;
-      await load(src);
-      const added = window.PRODUCTS.slice(before);
-      if (!added.length) console.warn("File không thêm dự án nào: " + src);
-      added.forEach((p) => { p.folder = folder; p.file = file; });
-    }
+    let seen = window.PRODUCTS.length;
+    await Promise.all(
+      files.map(({ src, folder, file }) =>
+        load(src, () => {
+          // script chạy đúng thứ tự, nên phần vừa thêm là của file này
+          const added = window.PRODUCTS.slice(seen);
+          seen = window.PRODUCTS.length;
+          if (!added.length) console.warn("File không thêm dự án nào: " + src);
+          added.forEach((p) => { p.folder = folder; p.file = file; });
+        }),
+      ),
+    );
   };
   const loadScripts = async (srcs) => { for (const src of srcs) await load(src); };
 

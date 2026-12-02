@@ -41,10 +41,67 @@
     return url.href;
   }
 
+  // tải trước ảnh vào cache để iframe Duo lấy ra ngay, không phải chờ mạng
+  const warmed = new Set();
+  function preloadDuo(d, onlyMain) {
+    // ảnh thấy đầu tiên (màn ngoài, màn trong) tải trước; các ảnh còn lại tải sau
+    const urls = onlyMain
+      ? [d.outer, d.inner]
+      : [d.outer, d.inner, d.portrait, d.seated, d.standing, d.durability];
+    urls.forEach((u, i) => {
+      if (!u) return;
+      const href = new URL(u, document.baseURI).href;
+      if (warmed.has(href)) return;
+      warmed.add(href);
+      const img = new Image();
+      img.crossOrigin = "anonymous"; // giống cách three.js nạp texture để dùng chung cache
+      img.decoding = "async";
+      if (i < 2) img.fetchPriority = "high";
+      img.src = href;
+    });
+  }
+
+  // gọi từ ngoài (ví dụ khi rê chuột / chạm vào thẻ dự án)
+  window.warmDuoPopup = function (p) {
+    if (p && p.detail && p.detail.duo) preloadDuo(p.detail.duo);
+  };
+
+  // tải một ảnh và báo xong khi ảnh về (hoặc lỗi), dùng chung cache với preloadDuo
+  function loadImg(href) {
+    return new Promise((done) => {
+      if (warmed.has(href)) return done();
+      warmed.add(href);
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.decoding = "async";
+      img.onload = img.onerror = () => done();
+      img.src = href;
+    });
+  }
+
+  // sau khi nạp xong danh sách, lúc rảnh thì tải trước 2 ảnh chính của mọi popup, 4 ảnh cùng lúc
+  document.addEventListener("products:all", () => {
+    if (navigator.connection && navigator.connection.saveData) return; // tôn trọng chế độ tiết kiệm dữ liệu
+    const idle = window.requestIdleCallback || ((f) => setTimeout(f, 800));
+    const urls = [];
+    (window.PRODUCTS || []).forEach((p) => {
+      const d = p.detail && p.detail.popup && p.detail.duo;
+      if (d) [d.outer, d.inner].forEach((u) => u && urls.push(new URL(u, document.baseURI).href));
+    });
+    let next = 0;
+    const worker = async () => {
+      while (next < urls.length) await loadImg(urls[next++]);
+    };
+    idle(() => { for (let i = 0; i < 4; i++) worker(); });
+  });
+
   window.openDuoPopup = function (p, opts) {
     if (box) close();
     const d = (p.detail && p.detail.duo) || {};
     lastFocus = document.activeElement;
+
+    // bắt đầu tải ảnh ngay, song song với việc nạp iframe
+    preloadDuo(d);
 
     box = document.createElement("div");
     box.className = "duo-pop";
@@ -68,7 +125,6 @@
     }
 
     const frame = box.querySelector("iframe");
-    console.log("DUO URL:", frame.src);
     // gửi ảnh màn ngoài / màn trong cho Duo sau khi iframe nạp xong
     frame.addEventListener("load", () => {
       // iframe nằm ở assets/duo/, nên đổi sang URL tuyệt đối theo gốc của trang cha
