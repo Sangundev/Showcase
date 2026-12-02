@@ -36,7 +36,7 @@ window.PRODUCTS.push({
       portrait: "https://i.ibb.co/F4KkpBrP/Fn-B-beer-inner.png",
       seated: "https://i.ibb.co/F4KkpBrP/Fn-B-beer-inner.png",
       standing: "https://i.ibb.co/nqzqXXsV/Fn-B-beer-system.png",
-      durability: "https://i.ibb.co/yFQy1bSB/Fn-B-beer-main.png",
+      durability: "https://i.ibb.co/zVgTfYRd/Fn-B-beer-brand.png",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Bảo Anh thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner bia hơi, góc ẩm thực và khuyến mãi trong một màn hình.",

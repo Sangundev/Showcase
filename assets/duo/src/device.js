@@ -31,12 +31,38 @@ const UI_ASSETS = './assets/ui/';
 const CLOCK_TIME_BOX = { width: 0.73, height: 0.54 };
 const OUTER_WALLPAPER_BIAS = -0.1;
 
-async function loadImage(src) {
-  const image = new Image();
-  image.crossOrigin = 'anonymous';
-  image.src = src;
-  await image.decode();
-  return image;
+// Mỗi URL chỉ tải và giải mã một lần; mọi nơi gọi cùng URL dùng chung kết quả.
+const imageCache = new Map();
+
+function loadImage(src, priority = 'auto') {
+  if (imageCache.has(src)) return imageCache.get(src);
+  const promise = (async () => {
+    const attempt = async (url) => {
+      const image = new Image();
+      image.crossOrigin = 'anonymous';
+      image.fetchPriority = priority;
+      image.src = url;
+      await image.decode();
+      return image;
+    };
+    try {
+      const isProxy = src.startsWith('https://wsrv.nl/');
+      // proxy quá 6 giây thì bỏ, tải ảnh gốc luôn
+      return await (isProxy
+        ? Promise.race([attempt(src), new Promise((_, reject) => setTimeout(() => reject(new Error('proxy timeout')), 6000))])
+        : attempt(src));
+    } catch (error) {
+      // Proxy wsrv.nl lỗi thì quay về ảnh gốc
+      const original = src.startsWith('https://wsrv.nl/') ? new URL(src).searchParams.get('url') : null;
+      if (!original) throw error;
+      console.warn('Proxy lỗi, dùng ảnh gốc:', original);
+      return attempt(original);
+    }
+  })();
+  // Lỗi thì xoá khỏi cache để lần sau thử tải lại
+  promise.catch(() => imageCache.delete(src));
+  imageCache.set(src, promise);
+  return promise;
 }
 
 function canvasContext(canvas) {
@@ -550,8 +576,8 @@ function drawInnerUi(ctx, w, h) {
   }
 }
 
-async function loadPanelImage(src, panel, noUi = false) {
-  const image = typeof src === 'string' ? await loadImage(src) : src;
+async function loadPanelImage(src, panel, noUi = false, priority = 'auto') {
+  const image = typeof src === 'string' ? await loadImage(src, priority) : src;
   const canvas = createCanvas(panel === 'inner' ? INNER_WIDTH : OUTER_WIDTH, HEIGHT);
   const context = canvasContext(canvas);
   if (panel === 'outer' && !noUi) {
@@ -1372,7 +1398,10 @@ function createFoldable(model, lockScreen, anisotropy, environment) {
   }
 
   function setPanelImage(kind, image) {
-    panelTextures[kind] = createTexture(withUi(image, kind), anisotropy);
+    const ui = withUi(image, kind);
+    // Mỗi canvas chỉ upload lên GPU một lần; đổi qua lại giữa các tab dùng lại cùng texture.
+    ui._texture ??= createTexture(ui, anisotropy);
+    panelTextures[kind] = ui._texture;
     dress();
   }
 
@@ -1392,4 +1421,4 @@ function createFoldable(model, lockScreen, anisotropy, environment) {
   };
 }
 
-export { loadLockScreen, loadPanelImage, loadStaticImage, loadModel, createFoldable };
+export { loadImage, loadLockScreen, loadPanelImage, loadStaticImage, loadModel, createFoldable };

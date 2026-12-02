@@ -8,12 +8,16 @@
   function slim(u, w, h) {
     if (!u) return u;
     const abs = new URL(u, document.baseURI).href;
-    if (!abs.includes("i.ibb.co")) return abs;
-    return `https://wsrv.nl/?url=${encodeURIComponent(abs)}&w=${w}&h=${h}&fit=cover&a=top&output=webp&q=80`;
+    // File cùng domain / localhost: proxy không đọc được, giữ nguyên. Chỉ ảnh public ở host ngoài (ibb.co...) mới qua proxy.
+    if (new URL(abs).origin === location.origin) return abs;
+    // Có h: cắt đúng khung từ mép trên. Không có h: chỉ thu nhỏ theo bề rộng, không cắt, không phóng to.
+    const size = h ? `&w=${w}&h=${h}&fit=cover&a=top` : `&w=${w}&we`;
+    return `https://wsrv.nl/?url=${encodeURIComponent(abs)}${size}&output=webp&q=80`;
   }
   const slimInner = (u) => slim(u, 1600, 1125); // khung màn trong
   const slimTall = (u) => slim(u, 1125, 1600); // portrait / seated (sau khi xoay)
   const slimOuter = (u) => slim(u, 900, 1580); // màn ngoài (vùng ảnh tỉ lệ ~0.57)
+  const slimWide = (u) => slim(u, 1600); // ảnh dựng đứng: giữ nguyên tỉ lệ, chỉ thu nhỏ
   let pushed = false; // true nếu popup này đã thêm một mục vào lịch sử trình duyệt
 
   function close(fromPop) {
@@ -47,7 +51,7 @@
     const portrait = d.portrait || (d.outer && new URL(d.outer, document.baseURI).href.replace(/[^/]*$/, "portrait.png"));
     if (portrait) url.searchParams.set("portrait", slimTall(portrait));
     if (d.seated) url.searchParams.set("seated", slimTall(d.seated));
-    if (d.standing) url.searchParams.set("standing", new URL(d.standing, document.baseURI).href);
+    if (d.standing) url.searchParams.set("standing", slimWide(d.standing));
     if (d.durability) url.searchParams.set("durability", slimOuter(d.durability));
     if (d.figma) url.searchParams.set("figma", d.figma);
     if (d.texts) url.searchParams.set("texts", JSON.stringify(d.texts));
@@ -57,10 +61,10 @@
   // tải trước ảnh vào cache để iframe Duo lấy ra ngay, không phải chờ mạng
   const warmed = new Set();
   function preloadDuo(d, onlyMain) {
-    // ảnh thấy đầu tiên (màn ngoài, màn trong) tải trước; các ảnh còn lại tải sau
+    // 4 ảnh đầu (màn ngoài, màn trong, thương hiệu, dựng đứng) tải song song với ưu tiên cao; còn lại tải sau
     const urls = onlyMain
-      ? [slimOuter(d.outer), slimInner(d.inner)]
-      : [slimOuter(d.outer), slimInner(d.inner), slimTall(d.portrait), slimTall(d.seated), d.standing, slimOuter(d.durability)];
+      ? [slimOuter(d.outer), slimInner(d.inner), slimOuter(d.durability), slimWide(d.standing)]
+      : [slimOuter(d.outer), slimInner(d.inner), slimOuter(d.durability), slimWide(d.standing), slimTall(d.portrait), slimTall(d.seated)];
     urls.forEach((u, i) => {
       if (!u) return;
       const href = new URL(u, document.baseURI).href;
@@ -69,7 +73,7 @@
       const img = new Image();
       img.crossOrigin = "anonymous"; // giống cách three.js nạp texture để dùng chung cache
       img.decoding = "async";
-      if (i < 2) img.fetchPriority = "high";
+      img.fetchPriority = i < 4 ? "high" : "low";
       img.src = href;
     });
   }

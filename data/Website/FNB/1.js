@@ -28,13 +28,13 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/J0Vwv4s/Fn-B-Bottled-Beverages-brand.png",
+    hero: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png",
     duo: {
       src: "assets/duo/index.html",
       outer: "https://i.ibb.co/XZgSC6Rc/Fn-B-Bottled-Beverages-outer.png",
-      inner: "https://i.ibb.co/J0Vwv4s/Fn-B-Bottled-Beverages-brand.png",
-      portrait: "https://i.ibb.co/J0Vwv4s/Fn-B-Bottled-Beverages-brand.png",
-      seated: "https://i.ibb.co/J0Vwv4s/Fn-B-Bottled-Beverages-brand.png",
+      inner: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png",
+      portrait: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png",
+      seated: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png",
       standing: "https://i.ibb.co/KxMYBJ3F/Fn-B-Bottled-Beverages-system.png",
       durability: "https://i.ibb.co/J0Vwv4s/Fn-B-Bottled-Beverages-brand.png",
       texts: {
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Groups by size with price and button" },
               { k: "Result", v: "Easier to compare and order" }
             ],
-            img: "https://i.ibb.co/J0Vwv4s/Fn-B-Bottled-Beverages-brand.png"
+            img: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png"
           },
           {
             type: "module",

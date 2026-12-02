@@ -13,7 +13,7 @@ import {
 } from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { createFoldable, loadModel, loadLockScreen, loadPanelImage, loadStaticImage } from './device.js';
+import { createFoldable, loadImage, loadModel, loadLockScreen, loadPanelImage, loadStaticImage } from './device.js';
 import { HIGHLIGHTS } from './ui.js';
 
 // ===== Stage (renderer, camera, orbit) =====
@@ -225,6 +225,10 @@ const OUTER_IMAGE_URL = params.get('outer') || './assets/outer.jpg';
 const INNER_IMAGE_URL = params.get('inner') || './assets/inner.jpg';
 // Ảnh màn ngoài riêng cho từng mục (khóa trùng với `image` trong ui.js): ?standing=...&durability=...
 const OUTER_BY_IMAGE = { standing: params.get('standing'), durability: params.get('durability') };
+// Tải sớm ảnh màn ngoài của tab Thương hiệu / Dựng đứng, chạy song song với model.
+Object.values(OUTER_BY_IMAGE).forEach((url) => {
+  if (url) loadImage(url, 'high').catch(() => {});
+});
 
 // Ưu tiên ?portrait=...; nếu trang chi tiết chưa truyền thì suy ra từ ?outer=... (cùng thư mục, tên portrait.png).
 function portraitUrl() {
@@ -281,10 +285,15 @@ async function start({ host, rack, rail, notice, loader, bindSelect }) {
   downloads.catch(() => {});
 
   // Ảnh màn ngoài / màn trong chỉ cần canvas, không cần WebGL: tải ngay, song song với model
-  const outerPromise = loadPanelImage(OUTER_IMAGE_URL, 'outer');
-  const innerPromise = loadPanelImage(INNER_IMAGE_URL, 'inner', true);
+  const outerPromise = loadPanelImage(OUTER_IMAGE_URL, 'outer', false, 'high');
+  const innerPromise = loadPanelImage(INNER_IMAGE_URL, 'inner', true, 'high');
+  // Ảnh Thương hiệu (link durability riêng, màn ngoài): tải cùng lúc, không chờ model hay idle
+  const brandUrl = OUTER_BY_IMAGE.durability;
+  const brandPromise =
+    brandUrl && brandUrl !== OUTER_IMAGE_URL ? loadPanelImage(brandUrl, 'outer', false, 'high') : null;
   outerPromise.catch(() => {});
   innerPromise.catch(() => {});
+  brandPromise?.catch(() => {});
 
   // Let the menu and loader paint before the renderer set-up claims the main thread.
   await nextFrame();
@@ -363,38 +372,41 @@ async function start({ host, rack, rail, notice, loader, bindSelect }) {
   // Mục nào ẩn cột icon (giờ, wifi, thanh điều hướng...) trên màn ngoài
   const OUTER_NO_UI = { standing: true };
 
-  async function turnedUrl(src, direction) {
-    const image = new Image();
-    image.crossOrigin = 'anonymous';
-    image.src = src;
-    await image.decode();
-    const canvas = document.createElement('canvas');
-    canvas.width = image.naturalHeight;
-    canvas.height = image.naturalWidth;
-    const context = canvas.getContext('2d');
-    if (direction === 'clockwise') {
-      context.translate(canvas.width, 0);
-      context.rotate(Math.PI / 2);
-    } else {
-      context.translate(0, canvas.height);
-      context.rotate(-Math.PI / 2);
-    }
-    context.drawImage(image, 0, 0);
-    return canvas; // trả thẳng canvas, không mã hoá PNG
+async function turnedUrl(src, direction) {
+  const image = await loadImage(src, 'high'); // dùng lại ảnh đã tải sớm
+  const canvas = document.createElement('canvas');
+  canvas.width = image.naturalHeight;
+  canvas.height = image.naturalWidth;
+  const context = canvas.getContext('2d');
+  if (direction === 'clockwise') {
+    context.translate(canvas.width, 0);
+    context.rotate(Math.PI / 2);
+  } else {
+    context.translate(0, canvas.height);
+    context.rotate(-Math.PI / 2);
   }
+  context.drawImage(image, 0, 0);
+  return canvas; // trả thẳng canvas, không mã hoá PNG
+}
 
-  const outerCache = {};
+  const outerCache = { [`${OUTER_IMAGE_URL}||`]: outerPromise };
+  if (brandPromise) outerCache[`${brandUrl}||`] = brandPromise;
   let outerShown = `${OUTER_IMAGE_URL}||`;
-  function useOuter(url, highlight) {
+  function outerFor(url, highlight) {
     const direction = OUTER_TURNS[highlight.image];
-    const key = `${url}|${direction ?? ''}|${OUTER_NO_UI[highlight.image] ? 'bare' : ''}`;
-    if (key === outerShown) return;
-    outerShown = key;
     const noUi = !!OUTER_NO_UI[highlight.image];
+    const key = `${url}|${direction ?? ''}|${noUi ? 'bare' : ''}`;
     outerCache[key] ??= direction
       ? turnedUrl(url, direction).then((src) => loadPanelImage(src, 'outer', noUi))
       : loadPanelImage(url, 'outer', noUi);
-    outerCache[key].then(
+    return { key, promise: outerCache[key] };
+  }
+
+  function useOuter(url, highlight) {
+    const { key, promise } = outerFor(url, highlight);
+    if (key === outerShown) return;
+    outerShown = key;
+    promise.then(
       (image) => {
         if (rail.current === highlight) foldable.setPanelImage('outer', image);
       },
@@ -662,7 +674,14 @@ async function start({ host, rack, rail, notice, loader, bindSelect }) {
   loader.done();
   foldable.warmUp();
 
-  const prefetch = () => Object.keys(SCREEN_IMAGES).forEach((key) => void screenImage(key).catch(() => {}));
+  const prefetch = () => {
+    Object.keys(SCREEN_IMAGES).forEach((key) => void screenImage(key).catch(() => {}));
+  };
+  // Ảnh màn ngoài của tab Dựng đứng / Thương hiệu: model đã tải xong nên tải ngay, không chờ idle
+  HIGHLIGHTS.filter((h) => OUTER_BY_IMAGE[h.image]).forEach((h) =>
+    void outerFor(OUTER_BY_IMAGE[h.image], h).promise.catch(() => {}),
+  );
+  // Ảnh Dọc / Đặt bàn (vẽ canvas lớn) thì để lúc rảnh
   if ('requestIdleCallback' in window) window.requestIdleCallback(prefetch, { timeout: 3000 });
   else setTimeout(prefetch, 1500);
 }
