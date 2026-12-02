@@ -22,7 +22,7 @@ import { USDLoader } from 'three/addons/loaders/USDLoader.js';
 
 // ===== Screens (lock screen images) =====
 // Hệ số nhân độ phân giải texture màn hình (1 = gốc). Tăng để chữ nét hơn, đổi lại tốn VRAM.
-const RESOLUTION = 1.25;
+const RESOLUTION = 1;
 const INNER_WIDTH = Math.round(1600 * RESOLUTION);
 const OUTER_WIDTH = Math.round(774 * RESOLUTION);
 const HEIGHT = Math.round(1125 * RESOLUTION);
@@ -551,7 +551,7 @@ function drawInnerUi(ctx, w, h) {
 }
 
 async function loadPanelImage(src, panel, noUi = false) {
-  const image = await loadImage(src);
+  const image = typeof src === 'string' ? await loadImage(src) : src;
   const canvas = createCanvas(panel === 'inner' ? INNER_WIDTH : OUTER_WIDTH, HEIGHT);
   const context = canvasContext(canvas);
   if (panel === 'outer' && !noUi) {

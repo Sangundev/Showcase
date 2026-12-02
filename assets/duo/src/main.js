@@ -24,7 +24,7 @@ async function boot() {
   } catch (error) {
     console.error(error);
     loader.fail('Could not load the viewer.');
-    notice.show('The 3D viewer could not be loaded. Refresh the page to try again.');
+    notice.show('The 3D viewer could not be loaded: ' + (error && error.message ? error.message : error));
     return;
   }
   await experience.start({

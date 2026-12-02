@@ -3,6 +3,17 @@
 (() => {
   let box = null;
   let lastFocus = null;
+
+  // Qua proxy wsrv.nl: cắt đúng khung màn hình từ mép trên, đổi sang WebP, có CDN cache
+  function slim(u, w, h) {
+    if (!u) return u;
+    const abs = new URL(u, document.baseURI).href;
+    if (!abs.includes("i.ibb.co")) return abs;
+    return `https://wsrv.nl/?url=${encodeURIComponent(abs)}&w=${w}&h=${h}&fit=cover&a=top&output=webp&q=80`;
+  }
+  const slimInner = (u) => slim(u, 1600, 1125); // khung màn trong
+  const slimTall = (u) => slim(u, 1125, 1600); // portrait / seated (sau khi xoay)
+  const slimOuter = (u) => slim(u, 900, 1580); // màn ngoài (vùng ảnh tỉ lệ ~0.57)
   let pushed = false; // true nếu popup này đã thêm một mục vào lịch sử trình duyệt
 
   function close(fromPop) {
@@ -30,12 +41,14 @@
   // giống duoHero ở detail.js: truyền ảnh qua query string, đường dẫn tuyệt đối theo gốc trang cha
   function duoUrl(d) {
     const url = new URL(d.src || "assets/duo/index.html", document.baseURI);
-    if (d.outer) url.searchParams.set("outer", new URL(d.outer, document.baseURI).href);
-    if (d.inner) url.searchParams.set("inner", new URL(d.inner, document.baseURI).href);
-    if (d.portrait) url.searchParams.set("portrait", new URL(d.portrait, document.baseURI).href);
-    if (d.seated) url.searchParams.set("seated", new URL(d.seated, document.baseURI).href);
+    if (d.outer) url.searchParams.set("outer", slimOuter(d.outer));
+    if (d.inner) url.searchParams.set("inner", slimInner(d.inner));
+    // experience.js từng suy ra portrait.png từ URL outer; outer giờ qua proxy nên suy ra ở đây
+    const portrait = d.portrait || (d.outer && new URL(d.outer, document.baseURI).href.replace(/[^/]*$/, "portrait.png"));
+    if (portrait) url.searchParams.set("portrait", slimTall(portrait));
+    if (d.seated) url.searchParams.set("seated", slimTall(d.seated));
     if (d.standing) url.searchParams.set("standing", new URL(d.standing, document.baseURI).href);
-    if (d.durability) url.searchParams.set("durability", new URL(d.durability, document.baseURI).href);
+    if (d.durability) url.searchParams.set("durability", slimOuter(d.durability));
     if (d.figma) url.searchParams.set("figma", d.figma);
     if (d.texts) url.searchParams.set("texts", JSON.stringify(d.texts));
     return url.href;
@@ -46,8 +59,8 @@
   function preloadDuo(d, onlyMain) {
     // ảnh thấy đầu tiên (màn ngoài, màn trong) tải trước; các ảnh còn lại tải sau
     const urls = onlyMain
-      ? [d.outer, d.inner]
-      : [d.outer, d.inner, d.portrait, d.seated, d.standing, d.durability];
+      ? [slimOuter(d.outer), slimInner(d.inner)]
+      : [slimOuter(d.outer), slimInner(d.inner), slimTall(d.portrait), slimTall(d.seated), d.standing, slimOuter(d.durability)];
     urls.forEach((u, i) => {
       if (!u) return;
       const href = new URL(u, document.baseURI).href;
@@ -63,7 +76,7 @@
 
   // gọi từ ngoài (ví dụ khi rê chuột / chạm vào thẻ dự án)
   window.warmDuoPopup = function (p) {
-    if (p && p.detail && p.detail.duo) preloadDuo(p.detail.duo);
+    if (p && p.detail && p.detail.duo) preloadDuo(p.detail.duo, true);
   };
 
   // tải một ảnh và báo xong khi ảnh về (hoặc lỗi), dùng chung cache với preloadDuo
@@ -86,13 +99,15 @@
     const urls = [];
     (window.PRODUCTS || []).forEach((p) => {
       const d = p.detail && p.detail.popup && p.detail.duo;
-      if (d) [d.outer, d.inner].forEach((u) => u && urls.push(new URL(u, document.baseURI).href));
+      if (d) [slimOuter(d.outer), slimInner(d.inner)].forEach((u) => u && urls.push(new URL(u, document.baseURI).href));
     });
     let next = 0;
     const worker = async () => {
       while (next < urls.length) await loadImg(urls[next++]);
     };
-    idle(() => { for (let i = 0; i < 4; i++) worker(); });
+    const c = navigator.connection;
+    if (matchMedia("(max-width: 900px)").matches || (c && c.effectiveType && c.effectiveType !== "4g")) return;
+    idle(() => { for (let i = 0; i < 2; i++) worker(); });
   });
 
   window.openDuoPopup = function (p, opts) {
@@ -100,8 +115,8 @@
     const d = (p.detail && p.detail.duo) || {};
     lastFocus = document.activeElement;
 
-    // bắt đầu tải ảnh ngay, song song với việc nạp iframe
-    preloadDuo(d);
+    // chỉ tải 2 ảnh chính trước, ảnh còn lại để sau khi iframe nạp xong
+    preloadDuo(d, true);
 
     box = document.createElement("div");
     box.className = "duo-pop";
@@ -127,6 +142,7 @@
     const frame = box.querySelector("iframe");
     // gửi ảnh màn ngoài / màn trong cho Duo sau khi iframe nạp xong
     frame.addEventListener("load", () => {
+      setTimeout(() => preloadDuo(d), 1500); // tải nốt 4 ảnh còn lại khi đã rảnh
       // iframe nằm ở assets/duo/, nên đổi sang URL tuyệt đối theo gốc của trang cha
       const abs = (u) => (u ? new URL(u, document.baseURI).href : u);
       frame.contentWindow.postMessage(

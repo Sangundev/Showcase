@@ -25,12 +25,13 @@ const FRAMED_HEIGHT = 16.5;
 const FRAME_DAMPING = 9;
 const MAX_BOTTOM_CARVE = 0.65;
 
-const MIN_PIXEL_RATIO = 2;
-const MAX_PIXEL_RATIO = 2;
+const LOW = matchMedia('(max-width: 900px)').matches || (navigator.hardwareConcurrency || 8) <= 4;
+const MIN_PIXEL_RATIO = LOW ? 1.5 : 2;
+const MAX_PIXEL_RATIO = LOW ? 1.5 : 2;
 
 function createStage(host, obstacle) {
   const renderer = new WebGLRenderer({
-    antialias: true,
+    antialias: LOW,
     alpha: true,
     powerPreference: 'high-performance',
   });
@@ -279,6 +280,12 @@ async function start({ host, rack, rail, notice, loader, bindSelect }) {
   ]);
   downloads.catch(() => {});
 
+  // Ảnh màn ngoài / màn trong chỉ cần canvas, không cần WebGL: tải ngay, song song với model
+  const outerPromise = loadPanelImage(OUTER_IMAGE_URL, 'outer');
+  const innerPromise = loadPanelImage(INNER_IMAGE_URL, 'inner', true);
+  outerPromise.catch(() => {});
+  innerPromise.catch(() => {});
+
   // Let the menu and loader paint before the renderer set-up claims the main thread.
   await nextFrame();
   let stage;
@@ -306,13 +313,13 @@ async function start({ host, rack, rail, notice, loader, bindSelect }) {
     loader.fail('The model could not be loaded.');
     notice.show('The device model could not be loaded. Refresh the page to try again.');
     return;
-  } 
+  }
 
-  loadPanelImage(OUTER_IMAGE_URL, 'outer').then(
+  outerPromise.then(
     (image) => foldable.setPanelImage('outer', image),
     (error) => console.error(error),
   );
-  loadPanelImage(INNER_IMAGE_URL, 'inner', true).then(
+  innerPromise.then(
     (image) => foldable.setPanelImage('inner', image),
     (error) => console.error(error),
   );
@@ -373,7 +380,7 @@ async function start({ host, rack, rail, notice, loader, bindSelect }) {
       context.rotate(-Math.PI / 2);
     }
     context.drawImage(image, 0, 0);
-    return canvas.toDataURL('image/png');
+    return canvas; // trả thẳng canvas, không mã hoá PNG
   }
 
   const outerCache = {};
@@ -607,8 +614,6 @@ async function start({ host, rack, rail, notice, loader, bindSelect }) {
     if (engaged || travel > CLICK_TOLERANCE || !onModel) return;
     engage(from);
   });
-
-
 
   const eye = new Vector3();
   function trackViewpoint() {

@@ -6,15 +6,6 @@
     <meta name="description" content="An interactive WebGL preview of a book-fold handset, built with TypeScript and three.js." />
     <meta name="color-scheme" content="light" />
     <title>iPhone Duo - Animation</title>
-    <script>
-      if (window.self !== window.top || /[?&]embed\b/.test(location.search)) {
-        document.documentElement.classList.add('embed');
-      }
-    </script>
-    <link rel="icon" href="./favicon.ico" />
-    <link rel="apple-touch-icon" href="./favicon.ico" />
-    <link rel="preload" href="./assets/iPhone_Duo_Render.usdc" as="fetch" crossorigin fetchpriority="low" />
-    <link rel="stylesheet" href="./src/styles.css" />
     <script type="importmap">
       {
         "imports": {
@@ -23,6 +14,26 @@
         }
       }
     </script>
+    <link rel="preconnect" href="https://i.ibb.co">
+<link rel="preconnect" href="https://i.ibb.co" crossorigin>
+<link rel="modulepreload" href="./src/main.js">
+<link rel="modulepreload" href="./src/experience.js">
+<link rel="modulepreload" href="./src/device.js">
+<link rel="modulepreload" href="./src/ui.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/loaders/USDLoader.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/controls/OrbitControls.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/environments/RoomEnvironment.js">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <script>
+      if (window.self !== window.top || /[?&]embed\b/.test(location.search)) {
+        document.documentElement.classList.add('embed');
+      }
+    </script>
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="apple-touch-icon" href="./favicon.ico" />
+    <link rel="preload" href="./assets/iPhone_Duo_Render.usdc" as="fetch" crossorigin />
+    <link rel="stylesheet" href="./src/styles.css" />
   </head>
   <body>
     <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>

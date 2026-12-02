@@ -1478,3 +1478,5 @@ html[lang="en"] .langtoggle b:last-child { opacity: 1 }
 }
 .shop .big { display: flex; align-items: center; gap: 12px; }
 .shop .field-img { width: 48px; height: 48px; object-fit: contain; flex: none; }
+/* popup dựng sẵn: nằm ngoài màn hình, vẫn nạp iframe nhưng không hiện */
+.duo-pop.warm { transform: translateX(-300vw); pointer-events: none; transition: none; }
