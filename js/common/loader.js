@@ -59,11 +59,20 @@
     ...SUB_FILES.map((path) => ({
       src: `${DATA_DIR}/${path.split("/").map(encodeURIComponent).join("/")}.js`,
       folder: path.split("/")[0],
+      sub: path.split("/")[1], // tên thư mục lĩnh vực: FNB, OTHER, MECHANICAL...
       file: path.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""),
     })),
   ];
 
-  const VER = "20261202";
+  const VER = "20261202b";
+
+  // thông tin liên hệ dùng chung cho mọi dự án
+  const CONTACT = {
+    email: "nguyenngocsang1682@email.com",
+    chatLabel: "Zalo",
+    chat: "037 405 9466",
+    cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
+  };
   const load = (src, onRun) =>
     new Promise((done) => {
       const s = document.createElement("script");
@@ -77,13 +86,18 @@
   const loadData = async (files) => {
     let seen = window.PRODUCTS.length;
     await Promise.all(
-      files.map(({ src, folder, file }) =>
+      files.map(({ src, folder, file, sub }) =>
         load(src, () => {
           // script chạy đúng thứ tự, nên phần vừa thêm là của file này
           const added = window.PRODUCTS.slice(seen);
           seen = window.PRODUCTS.length;
           if (!added.length) console.warn("File không thêm dự án nào: " + src);
-          added.forEach((p) => { p.folder = folder; p.file = file; });
+          added.forEach((p) => {
+            p.folder = folder;
+            p.file = file;
+            if (sub) p.sub = sub;
+            if (p.detail) p.detail.contact = { ...CONTACT };
+          });
         }),
       ),
     );

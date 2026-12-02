@@ -3,17 +3,89 @@ const COMPAT = "Khả Năng Tương Thích";
 
 // nhóm lọc -> tên trường trong dữ liệu sản phẩm
 const GROUP_FIELD = {
-  "Loại Phụ Kiện": "type",
-  [COMPAT]: "fit",
-  "Nhãn Hiệu": "brand",
-  Màu: "colorName",
-  "Chất Liệu": "material",
+  "Lĩnh Vực": "industry",
+  "Hạng Mục": "field",
+  "Loại Dự Án": "label",
+  "Thương Hiệu": "brand",
+  "Màu Chủ Đạo": "colorName",
+  Năm: "year",
+  "Tình Trạng": "status",
 };
+
+// nhóm nào sắp xếp giảm dần (mới nhất lên đầu); các nhóm còn lại sắp A-Z
+const DESC_GROUPS = new Set(["Năm"]);
+
+// tên thư mục con -> tên lĩnh vực hiển thị
+const SUB_LABEL = {
+  beauty: "Làm Đẹp & Sức Khỏe",
+  "BEAUTY&WELLNESS": "Làm Đẹp & Sức Khỏe",
+  RETAIL: "Bán Lẻ",
+  EDUCATION: "Giáo Dục",
+  FNB: "Ẩm Thực (F&B)",
+  "TRAVEL&TOURISM": "Du Lịch",
+  OTHER: "Lĩnh Vực Khác",
+  "INTERIOR&CONSTRUCTION": "Nội Thất & Xây Dựng",
+  MECHANICAL: "Cơ Khí",
+};
+
+// mã màu #rrggbb -> tên màu gần nhất
+function colorName(hex) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(String(hex || "").trim());
+  if (!m) return "";
+  const n = parseInt(m[1], 16);
+  const r = (n >> 16) / 255, g = ((n >> 8) & 255) / 255, b = (n & 255) / 255;
+  const max = Math.max(r, g, b), min = Math.min(r, g, b);
+  const l = (max + min) / 2, d = max - min;
+  const s = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
+  let h = 0;
+  if (d) {
+    if (max === r) h = ((g - b) / d) % 6;
+    else if (max === g) h = (b - r) / d + 2;
+    else h = (r - g) / d + 4;
+    h *= 60;
+    if (h < 0) h += 360;
+  }
+  if (l > 0.92) return "Trắng";
+  if (l < 0.12) return "Đen";
+  if (s < 0.14) return "Xám";
+  if (h < 15 || h >= 345) return "Đỏ";
+  if (h < 40) return l < 0.4 ? "Nâu" : "Cam";
+  if (h < 70) return "Vàng";
+  if (h < 165) return "Xanh Lá";
+  if (h < 200) return "Xanh Ngọc";
+  if (h < 255) return "Xanh Dương";
+  if (h < 290) return "Tím";
+  return "Hồng";
+}
+
+// bổ sung các trường dùng để lọc cho từng dự án (chạy lại nhiều lần cũng không sao)
+function enrichProducts() {
+  (window.PRODUCTS || []).forEach((p) => {
+    if (p._enriched) return;
+    p._enriched = true;
+
+    if (!p.industry) p.industry = SUB_LABEL[p.sub] || p.field || "";
+
+    const meta = (p.detail && p.detail.meta) || [];
+    const yr = meta.find((x) => /^(year|năm)$/i.test(x.k));
+    if (!p.year && yr) p.year = String(yr.v);
+
+    if (!p.colorName) {
+      const names = [p.color, ...toArr(p.dots)].map(colorName).filter(Boolean);
+      if (names.length) p.colorName = [...new Set(names)];
+    }
+
+    if (!p.status && p.isNew) p.status = "Mới";
+  });
+}
+document.addEventListener("products:ready", enrichProducts);
+document.addEventListener("products:all", enrichProducts);
 
 const toArr = (v) => (v == null || v === "" ? [] : Array.isArray(v) ? v : [v]);
 
 // bộ lọc của danh mục, tự quét PRODUCTS; nhóm nào không có dữ liệu thì không hiện
 function getPills(cat) {
+  enrichProducts();
   const list = (window.PRODUCTS || []).filter((p) => cat === "Tất Cả" || p.folder === cat);
   const out = {};
   for (const [group, field] of Object.entries(GROUP_FIELD)) {
@@ -24,7 +96,7 @@ function getPills(cat) {
     ];
     if (!vals.length) continue;
     vals.sort((a, b) =>
-      group === COMPAT
+      DESC_GROUPS.has(group)
         ? b.localeCompare(a, "vi", { numeric: true })
         : a.localeCompare(b, "vi", { numeric: true }),
     );
@@ -71,7 +143,7 @@ function drawPills() {
 
 // HTML của 1 nhóm lọc (dùng cho panel desktop và accordion mobile)
 function groupHTML(k) {
-  const single = k === COMPAT;
+  const single = false; // mọi nhóm đều chọn nhiều, không còn khối "Tìm phiên bản"
   const radio = single && openKey !== "__all"; // desktop: chọn 1, mobile: chọn nhiều
   const base = curPills()[k] || [];
   const items = base;

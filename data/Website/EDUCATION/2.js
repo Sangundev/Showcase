@@ -178,10 +178,10 @@ window.PRODUCTS.push({
       }
     ],
     contact: {
-      email: "ban@email.com",
+      email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
-      chat: "0123 456 789",
-      cv: "assets/cv.pdf",
+      chat: "037 405 9466",
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
     },
   },
 });
