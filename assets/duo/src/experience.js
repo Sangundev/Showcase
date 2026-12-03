@@ -244,6 +244,7 @@ const SCREEN_IMAGES = {
   stele: './assets/stele.webp',
   portrait: portraitUrl(),
   seated: params.get('seated') || portraitUrl(),
+  ...(params.get('figmaImg') ? { figma: params.get('figmaImg') } : {}),
 };
 
 function easeInOut(progress) {

@@ -183,6 +183,7 @@ const HIGHLIGHTS = [
             note: 'Xem toàn bộ dự án qua bản vẽ chạy Prototype trên Figma. Mở trong tab mới.',
           },
           linkOnly: true,
+          image: 'figma',
         },
       ]
     : []),
@@ -267,7 +268,20 @@ function buildItem(highlight) {
     link.href = highlight.link.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    link.textContent = `${highlight.link.label} →`;
+    if (highlight.link.img) {
+      // có ảnh thì hiện ảnh thay cho chữ
+      const picture = document.createElement('img');
+      picture.src = highlight.link.img;
+      picture.alt = highlight.link.label;
+      picture.decoding = 'async';
+      picture.style.display = 'block';
+      picture.style.height = '44px';
+      picture.style.width = 'auto';
+      link.setAttribute('aria-label', highlight.link.label);
+      link.append(picture);
+    } else {
+      link.textContent = `${highlight.link.label} →`;
+    }
     detail.append(link);
   }
   box.append(chip, detail);

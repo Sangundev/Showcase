@@ -48,6 +48,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/TODO",
+      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */

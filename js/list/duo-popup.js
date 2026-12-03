@@ -55,6 +55,7 @@
     if (d.standing) url.searchParams.set("standing", slimWide(d.standing));
     if (d.durability) url.searchParams.set("durability", slimOuter(d.durability));
     if (d.figma) url.searchParams.set("figma", d.figma);
+    if (d.figmaImg) url.searchParams.set("figmaImg", slimWide(d.figmaImg));
     if (d.texts) url.searchParams.set("texts", JSON.stringify(d.texts));
     return url.href;
   }
