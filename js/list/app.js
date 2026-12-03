@@ -34,13 +34,16 @@ const invalidate = () => (view = null);
 
 function getView() {
   if (view) return view;
-  const act = Object.entries(state.filters)
-    .filter(([, vals]) => vals.length)
-    .map(([k, vals]) => [k === COMPAT, k === COMPAT ? vals : vals.map((v) => v.toLowerCase())]);
+  enrichProducts(); // đảm bảo industry, year, colorName, status đã được bổ sung
+  const act = Object.entries(state.filters).filter(([, vals]) => vals.length);
   const ok = (p) =>
-    act.every(([isCompat, vals]) =>
-      vals.some((v) => (isCompat ? compatRe(v).test(p._fitName) : p._hay.includes(v))),
-    );
+    act.every(([group, vals]) => {
+      if (group === COMPAT) return vals.some((v) => compatRe(v).test(p._fitName));
+      const field = GROUP_FIELD[group];
+      if (!field) return true;
+      const have = toArr(p[field]).map((x) => String(x).trim());
+      return vals.some((v) => have.includes(v));
+    });
   const list = PRODUCTS.filter((p) => (!state.folder || p.folder === state.folder) && ok(p)).sort(
     SORT_FN[state.sort] || SORT_FN.featured,
   );
