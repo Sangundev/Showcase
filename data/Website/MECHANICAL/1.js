@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-mechanical-1",
   name: "Đức Long - Mechanical Assembly Website",
   imgs: [
-    "https://i.ibb.co/hxcYtg7X/MECHANICAL-Mechanical-Assembly-main.png",
-    "https://i.ibb.co/s91j2FhR/MECHANICAL-Mechanical-Assembly-main1.png"
+    "assets/img/hxcYtg7X-MECHANICAL-Mechanical-Assembly-main.webp",
+    "assets/img/s91j2FhR-MECHANICAL-Mechanical-Assembly-main1.webp"
   ],
   price: 0,
   color: "#1d5fd1",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/Jjw6dVZ1/MECHANICAL-Mechanical-Assembly-brand.png",
+    hero: "assets/img/Jjw6dVZ1-MECHANICAL-Mechanical-Assembly-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/QFcM3hVC/MECHANICAL-Mechanical-Assembly-outer.png",
-      inner: "https://i.ibb.co/tT2zgV3b/MECHANICAL-Mechanical-Assembly-inner.png",
-      portrait: "https://i.ibb.co/tT2zgV3b/MECHANICAL-Mechanical-Assembly-inner.png",
-      seated: "https://i.ibb.co/tT2zgV3b/MECHANICAL-Mechanical-Assembly-inner.png",
-      standing: "https://i.ibb.co/dJQZG9Cg/MECHANICAL-Mechanical-Assembly-system.png",
-      durability: "https://i.ibb.co/hxcYtg7X/MECHANICAL-Mechanical-Assembly-main.png",
+      outer: "assets/img/QFcM3hVC-MECHANICAL-Mechanical-Assembly-outer.webp",
+      inner: "assets/img/tT2zgV3b-MECHANICAL-Mechanical-Assembly-inner.webp",
+      portrait: "assets/img/tT2zgV3b-MECHANICAL-Mechanical-Assembly-inner.webp",
+      seated: "assets/img/tT2zgV3b-MECHANICAL-Mechanical-Assembly-inner.webp",
+      standing: "assets/img/dJQZG9Cg-MECHANICAL-Mechanical-Assembly-system.webp",
+      durability: "assets/img/Jjw6dVZ1-MECHANICAL-Mechanical-Assembly-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Đức Long thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner gia công cơ khí, lưới sản phẩm và các dự án tiêu biểu trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Industrial blue with a red accent, used the same way on every screen",
         text: "The identity grows from the gear logo: a strong blue for trust and precision, a red accent for key actions and highlights, and a white base so photos of metal and machines stay in focus. One clear type system keeps product names and headings easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/dJQZG9Cg/MECHANICAL-Mechanical-Assembly-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/dJQZG9Cg-MECHANICAL-Mechanical-Assembly-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real machining photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/Jjw6dVZ1/MECHANICAL-Mechanical-Assembly-brand.png"
+            img: "assets/img/Jjw6dVZ1-MECHANICAL-Mechanical-Assembly-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One photo card per product, plus projects" },
               { k: "Result", v: "Faster to find the right product" }
             ],
-            img: "https://i.ibb.co/tT2zgV3b/MECHANICAL-Mechanical-Assembly-inner.png"
+            img: "assets/img/tT2zgV3b-MECHANICAL-Mechanical-Assembly-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Five icon points around a team photo" },
               { k: "Result", v: "Clear message, more contact" }
             ],
-            img: "https://i.ibb.co/QFcM3hVC/MECHANICAL-Mechanical-Assembly-outer.png"
+            img: "assets/img/QFcM3hVC-MECHANICAL-Mechanical-Assembly-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the work, then ask for a quote" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/s91j2FhR/MECHANICAL-Mechanical-Assembly-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/s91j2FhR-MECHANICAL-Mechanical-Assembly-main1.webp", alt: "Final result" }
         ]
       }
     ],

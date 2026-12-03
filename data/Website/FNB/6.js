@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-fnb-6",
   name: "YeeTea - Milk Tea Website",
   imgs: [
-    "https://i.ibb.co/1GXHCLgZ/Fn-B-Milk-tea-drinks-main.png",
-    "https://i.ibb.co/pvSTRkHB/Fn-B-Milk-tea-drinks-main1.png"
+    "assets/img/1GXHCLgZ-Fn-B-Milk-tea-drinks-main.webp",
+    "assets/img/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp"
   ],
   price: 0,
   color: "#2a5db0",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/rKP0LCSR/Fn-B-Milk-tea-drinks-brand.png",
+    hero: "assets/img/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/KckqMWLf/Fn-B-Milk-tea-drinks-outer.png",
-      inner: "https://i.ibb.co/h1JGWPVc/Fn-B-Milk-tea-drinks-inner.png",
-      portrait: "https://i.ibb.co/h1JGWPVc/Fn-B-Milk-tea-drinks-inner.png",
-      seated: "https://i.ibb.co/h1JGWPVc/Fn-B-Milk-tea-drinks-inner.png",
-      standing: "https://i.ibb.co/Gf58c9q9/Fn-B-Milk-tea-drinks-system.png",
-      durability: "https://i.ibb.co/rKP0LCSR/Fn-B-Milk-tea-drinks-brand.png",
+      outer: "assets/img/KckqMWLf-Fn-B-Milk-tea-drinks-outer.webp",
+      inner: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
+      portrait: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
+      seated: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
+      standing: "assets/img/Gf58c9q9-Fn-B-Milk-tea-drinks-system.webp",
+      durability: "assets/img/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website YeeTea thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner ly trà sữa, thực đơn theo nhóm món và ô đăng ký nhận tin trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Fresh blue with soft light tints, used the same way on every screen",
         text: "The identity grows from the YeeTea logo: a confident blue for freshness and trust, light blue tints for a cool, airy feel, and a clean white base so colorful drink photos stay in focus. One bold type system keeps drink names and prices readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/Gf58c9q9/Fn-B-Milk-tea-drinks-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/Gf58c9q9-Fn-B-Milk-tea-drinks-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Hero drink on the first screen" },
               { k: "Result", v: "Thirst built right away" }
             ],
-            img: "https://i.ibb.co/KckqMWLf/Fn-B-Milk-tea-drinks-outer.png"
+            img: "assets/img/KckqMWLf-Fn-B-Milk-tea-drinks-outer.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards with prices" },
               { k: "Result", v: "More appetizing, easier to scan" }
             ],
-            img: "https://i.ibb.co/h1JGWPVc/Fn-B-Milk-tea-drinks-inner.png"
+            img: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Team photo with the mascot" },
               { k: "Result", v: "A warmer, more memorable brand" }
             ],
-            img: "https://i.ibb.co/rKP0LCSR/Fn-B-Milk-tea-drinks-brand.png"
+            img: "assets/img/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Explore the menu, or sign up for news" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/pvSTRkHB/Fn-B-Milk-tea-drinks-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp", alt: "Final result" }
         ]
       }
     ],

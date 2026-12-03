@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-retail-4",
   name: "An Bình Hưng Food - Fresh Food Website",
   imgs: [
-    "https://i.ibb.co/G3cs4vJ6/RETAIL-Food-main.png",
-    "https://i.ibb.co/r25NDjh9/RETAIL-Food-main1.png"
+    "assets/img/G3cs4vJ6-RETAIL-Food-main.webp",
+    "assets/img/r25NDjh9-RETAIL-Food-main1.webp"
   ],
   price: 0,
   color: "#2e7d32",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/dwr8crgG/RETAIL-Food-brand.png",
+    hero: "assets/img/dwr8crgG-RETAIL-Food-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/Kxshg511/RETAIL-Food-outer.png",
-      inner: "https://i.ibb.co/vxM5vdNy/RETAIL-Food-inner.png",
-      portrait: "https://i.ibb.co/vxM5vdNy/RETAIL-Food-inner.png",
-      seated: "https://i.ibb.co/vxM5vdNy/RETAIL-Food-inner.png",
-      standing: "https://i.ibb.co/4ndKrr5C/RETAIL-Food-system.png",
-      durability: "https://i.ibb.co/dwr8crgG/RETAIL-Food-brand.png",
+      outer: "assets/img/Kxshg511-RETAIL-Food-outer.webp",
+      inner: "assets/img/vxM5vdNy-RETAIL-Food-inner.webp",
+      portrait: "assets/img/vxM5vdNy-RETAIL-Food-inner.webp",
+      seated: "assets/img/vxM5vdNy-RETAIL-Food-inner.webp",
+      standing: "assets/img/4ndKrr5C-RETAIL-Food-system.webp",
+      durability: "assets/img/dwr8crgG-RETAIL-Food-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website An Bình Hưng thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner thực phẩm tươi, danh mục sản phẩm và phần giới thiệu trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Fresh green with warm yellow, used the same way on every screen",
         text: "The identity grows from the green ABH logo: green for freshness and safety, yellow for warmth and action. One clear type system keeps product names and the brand story readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/4ndKrr5C/RETAIL-Food-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/4ndKrr5C-RETAIL-Food-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real product photos on the first screen" },
               { k: "Result", v: "Freshness is clear right away" }
             ],
-            img: "https://i.ibb.co/r25NDjh9/RETAIL-Food-main1.png"
+            img: "assets/img/r25NDjh9-RETAIL-Food-main1.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Groups with photos and short names" },
               { k: "Result", v: "Easier to browse" }
             ],
-            img: "https://i.ibb.co/vxM5vdNy/RETAIL-Food-inner.png"
+            img: "assets/img/vxM5vdNy-RETAIL-Food-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short story with a clear button" },
               { k: "Result", v: "More trust for new buyers" }
             ],
-            img: "https://i.ibb.co/Kxshg511/RETAIL-Food-outer.png"
+            img: "assets/img/Kxshg511-RETAIL-Food-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Browse products, or view details and order" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/r25NDjh9/RETAIL-Food-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/r25NDjh9-RETAIL-Food-main1.webp", alt: "Final result" }
         ]
       }
     ],

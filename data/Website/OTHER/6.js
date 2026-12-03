@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-6",
   name: "Ginseng - Premium Ginseng Website",
   imgs: [
-    "https://i.ibb.co/35y8SBrr/Other-fields-Ginseng-main.png",
-    "https://i.ibb.co/YT3n9JJb/Other-fields-Ginseng-main1.png"
+    "assets/img/35y8SBrr-Other-fields-Ginseng-main.webp",
+    "assets/img/YT3n9JJb-Other-fields-Ginseng-main1.webp"
   ],
   price: 0,
   color: "#1f5d3a",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/jkY8MKLB/Other-fields-Ginseng-brand.png",
+    hero: "assets/img/jkY8MKLB-Other-fields-Ginseng-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/8ntVJMY9/Other-fields-Ginseng-outer.png",
-      inner: "https://i.ibb.co/7tvb1kmx/Other-fields-Ginseng-inner.png",
-      portrait: "https://i.ibb.co/7tvb1kmx/Other-fields-Ginseng-inner.png",
-      seated: "https://i.ibb.co/7tvb1kmx/Other-fields-Ginseng-inner.png",
-      standing: "https://i.ibb.co/KcYg6FXr/Other-fields-Ginseng-system.png",
-      durability: "https://i.ibb.co/35y8SBrr/Other-fields-Ginseng-main.png",
+      outer: "assets/img/8ntVJMY9-Other-fields-Ginseng-outer.webp",
+      inner: "assets/img/7tvb1kmx-Other-fields-Ginseng-inner.webp",
+      portrait: "assets/img/7tvb1kmx-Other-fields-Ginseng-inner.webp",
+      seated: "assets/img/7tvb1kmx-Other-fields-Ginseng-inner.webp",
+      standing: "assets/img/KcYg6FXr-Other-fields-Ginseng-system.webp",
+      durability: "assets/img/jkY8MKLB-Other-fields-Ginseng-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Ginseng thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner sản phẩm, các dòng sâm và bộ quà tặng trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Deep green with a gold accent, used the same way on every screen",
         text: "The identity grows from the feeling of the product: deep green for nature and trust, gold for a premium touch, and a warm white base so product photos stay in focus. One clear type system keeps product names and prices easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/KcYg6FXr/Other-fields-Ginseng-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/KcYg6FXr-Other-fields-Ginseng-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Hero product photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/jkY8MKLB/Other-fields-Ginseng-brand.png"
+            img: "assets/img/jkY8MKLB-Other-fields-Ginseng-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One photo card per product" },
               { k: "Result", v: "Faster to find the right product" }
             ],
-            img: "https://i.ibb.co/7tvb1kmx/Other-fields-Ginseng-inner.png"
+            img: "assets/img/7tvb1kmx-Other-fields-Ginseng-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A collection with price on every card" },
               { k: "Result", v: "More orders, less searching" }
             ],
-            img: "https://i.ibb.co/8ntVJMY9/Other-fields-Ginseng-outer.png"
+            img: "assets/img/8ntVJMY9-Other-fields-Ginseng-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a product, then order or ask for advice" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/YT3n9JJb/Other-fields-Ginseng-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/YT3n9JJb-Other-fields-Ginseng-main1.webp", alt: "Final result" }
         ]
       }
     ],

@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-decorate-1",
   name: "Gia Khang Corp - Decoration & Furniture Website",
   imgs: [
-    "https://i.ibb.co/jZvjMHQL/INTERIOR-CONSTRUCTION-decorate-main.png",
-    "https://i.ibb.co/7tSZFqNH/INTERIOR-CONSTRUCTION-decorate-main1.png"
+    "assets/img/jZvjMHQL-INTERIOR-CONSTRUCTION-decorate-main.webp",
+    "assets/img/7tSZFqNH-INTERIOR-CONSTRUCTION-decorate-main1.webp"
   ],
   price: 0,
   color: "#6b4a2f",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/N6RqgcTX/INTERIOR-CONSTRUCTION-decorate-brand.png",
+    hero: "assets/img/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/ZpQtn1QJ/INTERIOR-CONSTRUCTION-decorate-outer.png",
-      inner: "https://i.ibb.co/ycxjJrW5/INTERIOR-CONSTRUCTION-decorate-inner.png",
-      portrait: "https://i.ibb.co/ycxjJrW5/INTERIOR-CONSTRUCTION-decorate-inner.png",
-      seated: "https://i.ibb.co/ycxjJrW5/INTERIOR-CONSTRUCTION-decorate-inner.png",
-      standing: "https://i.ibb.co/jvzvHCBB/INTERIOR-CONSTRUCTION-decorate-system.png",
-      durability: "https://i.ibb.co/jZvjMHQL/INTERIOR-CONSTRUCTION-decorate-main.png",
+      outer: "assets/img/ZpQtn1QJ-INTERIOR-CONSTRUCTION-decorate-outer.webp",
+      inner: "assets/img/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
+      portrait: "assets/img/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
+      seated: "assets/img/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
+      standing: "assets/img/jvzvHCBB-INTERIOR-CONSTRUCTION-decorate-system.webp",
+      durability: "assets/img/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Gia Khang Corp thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner không gian nội thất, sản phẩm bán chạy và phần giới thiệu trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Warm beige and brown with a gold accent, used the same way on every screen",
         text: "The identity grows from the Gia Khang Corp logo: warm beiges and browns for comfort and calm, a gold accent for an elegant touch, and soft light tones so photos of interiors stay in focus. One clear type system keeps product names and headings easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/jvzvHCBB/INTERIOR-CONSTRUCTION-decorate-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/jvzvHCBB-INTERIOR-CONSTRUCTION-decorate-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real interior photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/N6RqgcTX/INTERIOR-CONSTRUCTION-decorate-brand.png"
+            img: "assets/img/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with a photo" },
               { k: "Result", v: "Clear message, easier to trust" }
             ],
-            img: "https://i.ibb.co/ycxjJrW5/INTERIOR-CONSTRUCTION-decorate-inner.png"
+            img: "assets/img/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards with a contact price" },
               { k: "Result", v: "More inquiries, less searching" }
             ],
-            img: "https://i.ibb.co/ZpQtn1QJ/INTERIOR-CONSTRUCTION-decorate-outer.png"
+            img: "assets/img/ZpQtn1QJ-INTERIOR-CONSTRUCTION-decorate-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a product, then ask for a price" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/7tSZFqNH/INTERIOR-CONSTRUCTION-decorate-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/7tSZFqNH-INTERIOR-CONSTRUCTION-decorate-main1.webp", alt: "Final result" }
         ]
       }
     ],

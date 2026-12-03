@@ -51,7 +51,9 @@ function getView() {
 // ---------- subnav: bấm danh mục thì đổi thư mục + bộ lọc ----------
 document.addEventListener("subnav:select", (e) => {
   const { key } = e.detail;
-  state.folder = key === "all" ? null : key;
+  const next = key === "all" ? null : key;
+  if (next === state.folder) return; // cùng danh mục (ví dụ sau khi đóng popup) thì giữ nguyên trang
+  state.folder = next;
   state.page = 1;
   state.filters = {}; // bỏ lọc của danh mục trước
   invalidate();

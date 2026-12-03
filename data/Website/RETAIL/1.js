@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-retail-1",
   name: "The Fairy Tale - Retail Website",
   imgs: [
-    "https://i.ibb.co/TxWgKqN0/RETAIL-Fashion-accessories-main.png",
-    "https://i.ibb.co/q3nDsqSY/RETAIL-Fashion-accessories-main1.png"
+    "assets/img/TxWgKqN0-RETAIL-Fashion-accessories-main.webp",
+    "assets/img/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp"
   ],
   price: 0,
   color: "#f4a9c4",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/wNTwZMvC/RETAIL-Fashion-accessories-brand.png",
+    hero: "assets/img/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/fdQKMWsM/RETAIL-Fashion-accessories-outer.png",
-      inner: "https://i.ibb.co/vvkmwSGn/RETAIL-Fashion-accessories-inner.png",
-      portrait: "https://i.ibb.co/vvkmwSGn/RETAIL-Fashion-accessories-inner.png",
-      seated: "https://i.ibb.co/vvkmwSGn/RETAIL-Fashion-accessories-inner.png",
-      standing: "https://i.ibb.co/zVxQknLF/RETAIL-Fashion-accessories-system.png",
-      durability: "https://i.ibb.co/wNTwZMvC/RETAIL-Fashion-accessories-brand.png",
+      outer: "assets/img/fdQKMWsM-RETAIL-Fashion-accessories-outer.webp",
+      inner: "assets/img/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
+      portrait: "assets/img/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
+      seated: "assets/img/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
+      standing: "assets/img/zVxQknLF-RETAIL-Fashion-accessories-system.webp",
+      durability: "assets/img/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website The Fairy Tale thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner khuyến mãi, danh mục sản phẩm và các cam kết dịch vụ trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Soft pink pastel, used the same way on every screen",
         text: "The identity is built around a pink palette from light blush to hot pink, with a soft neutral base. A playful script logo with flower details and one clear type system keep headings and product text readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/zVxQknLF/RETAIL-Fashion-accessories-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/zVxQknLF-RETAIL-Fashion-accessories-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Promo banners on the first screen" },
               { k: "Result", v: "Offers seen right away" }
             ],
-            img: "https://i.ibb.co/wNTwZMvC/RETAIL-Fashion-accessories-brand.png"
+            img: "assets/img/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Groups with cards and short names" },
               { k: "Result", v: "Easier to browse and compare" }
             ],
-            img: "https://i.ibb.co/TxWgKqN0/RETAIL-Fashion-accessories-main.png"
+            img: "assets/img/TxWgKqN0-RETAIL-Fashion-accessories-main.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Five promises on the home page" },
               { k: "Result", v: "More trust for new customers" }
             ],
-            img: "https://i.ibb.co/q3nDsqSY/RETAIL-Fashion-accessories-main1.png"
+            img: "assets/img/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Browse products, or order with a few taps" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/q3nDsqSY/RETAIL-Fashion-accessories-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp", alt: "Final result" }
         ]
       }
     ],

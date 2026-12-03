@@ -45,19 +45,31 @@ function loadImage(src, priority = 'auto') {
       await image.decode();
       return image;
     };
-    try {
-      const isProxy = src.startsWith('https://wsrv.nl/');
-      // proxy quá 6 giây thì bỏ, tải ảnh gốc luôn
-      return await (isProxy
-        ? Promise.race([attempt(src), new Promise((_, reject) => setTimeout(() => reject(new Error('proxy timeout')), 6000))])
-        : attempt(src));
-    } catch (error) {
-      // Proxy wsrv.nl lỗi thì quay về ảnh gốc
-      const original = src.startsWith('https://wsrv.nl/') ? new URL(src).searchParams.get('url') : null;
-      if (!original) throw error;
-      console.warn('Proxy lỗi, dùng ảnh gốc:', original);
-      return attempt(original);
-    }
+    if (!src.startsWith('https://wsrv.nl/')) return attempt(src);
+    const original = new URL(src).searchParams.get('url');
+    // proxy chậm quá 2,5 giây hoặc lỗi thì tải thêm ảnh gốc song song, cái nào về trước dùng cái đó
+    return new Promise((resolve, reject) => {
+      let settled = false;
+      let started = false;
+      let errors = 0;
+      const ok = (image) => {
+        settled = true;
+        resolve(image);
+      };
+      const bad = (error) => {
+        if (++errors >= 2 || !original) reject(error);
+      };
+      const startOriginal = () => {
+        if (settled || started || !original) return;
+        started = true;
+        attempt(original).then(ok, bad);
+      };
+      attempt(src).then(ok, (error) => {
+        bad(error);
+        startOriginal();
+      });
+      setTimeout(startOriginal, 2500);
+    });
   })();
   // Lỗi thì xoá khỏi cache để lần sau thử tải lại
   promise.catch(() => imageCache.delete(src));

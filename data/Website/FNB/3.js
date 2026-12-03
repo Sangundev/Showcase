@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-fnb-3",
   name: "Chái Nhà Xanh - Vegetarian Restaurant Website",
   imgs: [
-    "https://i.ibb.co/PZFPYSsm/Fn-B-vegetarian-restaurant-main.png",
-    "https://i.ibb.co/0ySxgcDv/Fn-B-vegetarian-restaurant-main1.png"
+    "assets/img/PZFPYSsm-Fn-B-vegetarian-restaurant-main.webp",
+    "assets/img/0ySxgcDv-Fn-B-vegetarian-restaurant-main1.webp"
   ],
   price: 0,
   color: "#7a4a22",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/7xWj6y10/Fn-B-vegetarian-restaurant-brand.png",
+    hero: "assets/img/7xWj6y10-Fn-B-vegetarian-restaurant-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/YBnH9PVP/Fn-B-vegetarian-restaurant-outer.png",
-      inner: "https://i.ibb.co/SwyBRpQz/Fn-B-vegetarian-restaurant-inner.png",
-      portrait: "https://i.ibb.co/SwyBRpQz/Fn-B-vegetarian-restaurant-inner.png",
-      seated: "https://i.ibb.co/SwyBRpQz/Fn-B-vegetarian-restaurant-inner.png",
-      standing: "https://i.ibb.co/gFJr9WGP/Fn-B-vegetarian-restaurant-system.png",
-      durability: "https://i.ibb.co/7xWj6y10/Fn-B-vegetarian-restaurant-brand.png",
+      outer: "assets/img/YBnH9PVP-Fn-B-vegetarian-restaurant-outer.webp",
+      inner: "assets/img/SwyBRpQz-Fn-B-vegetarian-restaurant-inner.webp",
+      portrait: "assets/img/SwyBRpQz-Fn-B-vegetarian-restaurant-inner.webp",
+      seated: "assets/img/SwyBRpQz-Fn-B-vegetarian-restaurant-inner.webp",
+      standing: "assets/img/gFJr9WGP-Fn-B-vegetarian-restaurant-system.webp",
+      durability: "assets/img/7xWj6y10-Fn-B-vegetarian-restaurant-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Chái Nhà Xanh thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner không gian quán, thực đơn món chay và form đặt bàn trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Earthy brown with mustard yellow, used the same way on every screen",
         text: "The identity follows the rustic feeling of the restaurant: deep brown for warmth, mustard yellow for appetite and soft peach cream for calm. A bold serif logo and one clear type system keep headings and menu text readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/gFJr9WGP/Fn-B-vegetarian-restaurant-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/gFJr9WGP-Fn-B-vegetarian-restaurant-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Logo and address on the first screen" },
               { k: "Result", v: "Easier to find the place" }
             ],
-            img: "https://i.ibb.co/YBnH9PVP/Fn-B-vegetarian-restaurant-outer.png"
+            img: "assets/img/YBnH9PVP-Fn-B-vegetarian-restaurant-outer.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photos plus short names" },
               { k: "Result", v: "More appetizing, easier to scan" }
             ],
-            img: "https://i.ibb.co/7xWj6y10/Fn-B-vegetarian-restaurant-brand.png"
+            img: "assets/img/7xWj6y10-Fn-B-vegetarian-restaurant-brand.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short form on the page" },
               { k: "Result", v: "Easier to book" }
             ],
-            img: "https://i.ibb.co/SwyBRpQz/Fn-B-vegetarian-restaurant-inner.png"
+            img: "assets/img/SwyBRpQz-Fn-B-vegetarian-restaurant-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "View the menu, or book a table" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/0ySxgcDv/Fn-B-vegetarian-restaurant-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/0ySxgcDv-Fn-B-vegetarian-restaurant-main1.webp", alt: "Final result" }
         ]
       }
     ],

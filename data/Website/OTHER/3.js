@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-3",
   name: "Xiao Center - Phone Store Website",
   imgs: [
-    "https://i.ibb.co/F4pJRcVx/Other-fields-Phone-main.png",
-    "https://i.ibb.co/s9TrM6NN/Other-fields-Phone-main1.png"
+    "assets/img/F4pJRcVx-Other-fields-Phone-main.webp",
+    "assets/img/s9TrM6NN-Other-fields-Phone-main1.webp"
   ],
   price: 0,
   color: "#f26a1b",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/rfwMg78k/Other-fields-Phone-brand.png",
+    hero: "assets/img/rfwMg78k-Other-fields-Phone-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/QvKKmLmJ/Other-fields-Phone-outer.png",
-      inner: "https://i.ibb.co/ym7BrpXs/Other-fields-Phone-inner.png",
-      portrait: "https://i.ibb.co/ym7BrpXs/Other-fields-Phone-inner.png",
-      seated: "https://i.ibb.co/ym7BrpXs/Other-fields-Phone-inner.png",
-      standing: "https://i.ibb.co/9mscFJn6/Other-fields-Phone-system.png",
-      durability: "https://i.ibb.co/rfwMg78k/Other-fields-Phone-brand.png",
+      outer: "assets/img/QvKKmLmJ-Other-fields-Phone-outer.webp",
+      inner: "assets/img/ym7BrpXs-Other-fields-Phone-inner.webp",
+      portrait: "assets/img/ym7BrpXs-Other-fields-Phone-inner.webp",
+      seated: "assets/img/ym7BrpXs-Other-fields-Phone-inner.webp",
+      standing: "assets/img/9mscFJn6-Other-fields-Phone-system.webp",
+      durability: "assets/img/rfwMg78k-Other-fields-Phone-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Xiao Center thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner điện thoại mới, lưới sản phẩm có giá và thông tin chi nhánh trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Energetic orange on a clean white base, used the same way on every screen",
         text: "The identity grows from the Xiao Center logo: bright orange for energy and action, deep navy for the phone hero banners, and a clean white base so product photos stay in focus. One clear type system keeps phone names and prices easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/9mscFJn6/Other-fields-Phone-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/9mscFJn6-Other-fields-Phone-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Hero phone on the first screen" },
               { k: "Result", v: "Interest built right away" }
             ],
-            img: "https://i.ibb.co/rfwMg78k/Other-fields-Phone-brand.png"
+            img: "assets/img/rfwMg78k-Other-fields-Phone-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards with prices" },
               { k: "Result", v: "Easier to compare and decide" }
             ],
-            img: "https://i.ibb.co/ym7BrpXs/Other-fields-Phone-inner.png"
+            img: "assets/img/ym7BrpXs-Other-fields-Phone-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real shop photo with the address" },
               { k: "Result", v: "More trustworthy, easier to visit" }
             ],
-            img: "https://i.ibb.co/QvKKmLmJ/Other-fields-Phone-outer.png"
+            img: "assets/img/QvKKmLmJ-Other-fields-Phone-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a phone, then contact the store" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/s9TrM6NN/Other-fields-Phone-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/s9TrM6NN-Other-fields-Phone-main1.webp", alt: "Final result" }
         ]
       }
     ],

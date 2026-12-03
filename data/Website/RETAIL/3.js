@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-retail-3",
   name: "Long Watch - Watch Retail Website",
   imgs: [
-    "https://i.ibb.co/hxWfQhDf/RETAIL-Fashion-accessories-main.png",
-    "https://i.ibb.co/tpRSLkBf/RETAIL-Jewelry-watches-main1.png"
+    "assets/img/hxWfQhDf-RETAIL-Fashion-accessories-main.webp",
+    "assets/img/tpRSLkBf-RETAIL-Jewelry-watches-main1.webp"
   ],
   price: 0,
   color: "#c9a227",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/8g6sDXhn/RETAIL-Fashion-accessories-brand.png",
+    hero: "assets/img/8g6sDXhn-RETAIL-Fashion-accessories-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/4Rnk64B9/RETAIL-Jewelry-watches-outer.png",
-      inner: "https://i.ibb.co/gFfXnJJB/RETAIL-Jewelry-watches-inner.png",
-      portrait: "https://i.ibb.co/gFfXnJJB/RETAIL-Jewelry-watches-inner.png",
-      seated: "https://i.ibb.co/gFfXnJJB/RETAIL-Jewelry-watches-inner.png",
-      standing: "https://i.ibb.co/bjkkvN5F/RETAIL-Jewelry-watches-system.png",
-      durability: "https://i.ibb.co/8g6sDXhn/RETAIL-Fashion-accessories-brand.png",
+      outer: "assets/img/4Rnk64B9-RETAIL-Jewelry-watches-outer.webp",
+      inner: "assets/img/gFfXnJJB-RETAIL-Jewelry-watches-inner.webp",
+      portrait: "assets/img/gFfXnJJB-RETAIL-Jewelry-watches-inner.webp",
+      seated: "assets/img/gFfXnJJB-RETAIL-Jewelry-watches-inner.webp",
+      standing: "assets/img/bjkkvN5F-RETAIL-Jewelry-watches-system.webp",
+      durability: "assets/img/8g6sDXhn-RETAIL-Fashion-accessories-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Long Watch thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner đồng hồ, thương hiệu chính hãng và bộ sưu tập sản phẩm trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Gold, black and warm cream, used the same way on every screen",
         text: "The identity grows from the gold Long Watch logo: gold for quality and trust, black for a premium feel and warm cream for softness. One refined type system keeps watch names and prices readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/bjkkvN5F/RETAIL-Jewelry-watches-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/bjkkvN5F-RETAIL-Jewelry-watches-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Premium banner on the first screen" },
               { k: "Result", v: "A strong first impression" }
             ],
-            img: "https://i.ibb.co/tpRSLkBf/RETAIL-Jewelry-watches-main1.png"
+            img: "assets/img/tpRSLkBf-RETAIL-Jewelry-watches-main1.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Brand wall on the home page" },
               { k: "Result", v: "Easier to browse by brand" }
             ],
-            img: "https://i.ibb.co/4Rnk64B9/RETAIL-Jewelry-watches-outer.png"
+            img: "assets/img/4Rnk64B9-RETAIL-Jewelry-watches-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Clean cards with name and price" },
               { k: "Result", v: "Easier to compare and choose" }
             ],
-            img: "https://i.ibb.co/gFfXnJJB/RETAIL-Jewelry-watches-inner.png"
+            img: "assets/img/gFfXnJJB-RETAIL-Jewelry-watches-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Browse by brand, or consult and buy" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/tpRSLkBf/RETAIL-Jewelry-watches-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/tpRSLkBf-RETAIL-Jewelry-watches-main1.webp", alt: "Final result" }
         ]
       }
     ],

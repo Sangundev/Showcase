@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-8",
   name: "Điện Cơ Nguyễn Huy - Electrical & Machinery Website",
   imgs: [
-    "https://i.ibb.co/21K29GfQ/Other-fields-EMG-main.png",
-    "https://i.ibb.co/HT5B5kxQ/Other-fields-EMG-main1.png"
+    "assets/img/21K29GfQ-Other-fields-EMG-main.webp",
+    "assets/img/HT5B5kxQ-Other-fields-EMG-main1.webp"
   ],
   price: 0,
   color: "#d62828",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/jk3jjBb9/Other-fields-EMG-brand.png",
+    hero: "assets/img/jk3jjBb9-Other-fields-EMG-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/twSssX8N/Other-fields-EMG-outer.png",
-      inner: "https://i.ibb.co/Z6ygdYtx/Other-fields-EMG-inner.png",
-      portrait: "https://i.ibb.co/Z6ygdYtx/Other-fields-EMG-inner.png",
-      seated: "https://i.ibb.co/Z6ygdYtx/Other-fields-EMG-inner.png",
-      standing: "https://i.ibb.co/1Jdz7D8g/Other-fields-EMG-system.png",
-      durability: "https://i.ibb.co/21K29GfQ/Other-fields-EMG-main.png",
+      outer: "assets/img/twSssX8N-Other-fields-EMG-outer.webp",
+      inner: "assets/img/Z6ygdYtx-Other-fields-EMG-inner.webp",
+      portrait: "assets/img/Z6ygdYtx-Other-fields-EMG-inner.webp",
+      seated: "assets/img/Z6ygdYtx-Other-fields-EMG-inner.webp",
+      standing: "assets/img/1Jdz7D8g-Other-fields-EMG-system.webp",
+      durability: "assets/img/jk3jjBb9-Other-fields-EMG-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Điện Cơ Nguyễn Huy thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner máy công nghiệp, lưới sản phẩm chính và phần giới thiệu trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Strong red with a green accent, used the same way on every screen",
         text: "The identity grows from the gear logo: a confident red for energy and power, a green accent for secondary highlights, and a white base so photos of machines stay in focus. One clear type system keeps product names and headings easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/1Jdz7D8g/Other-fields-EMG-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/1Jdz7D8g-Other-fields-EMG-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real machine photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/jk3jjBb9/Other-fields-EMG-brand.png"
+            img: "assets/img/jk3jjBb9-Other-fields-EMG-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One photo card per product" },
               { k: "Result", v: "Faster to find the right product" }
             ],
-            img: "https://i.ibb.co/Z6ygdYtx/Other-fields-EMG-inner.png"
+            img: "assets/img/Z6ygdYtx-Other-fields-EMG-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with key services" },
               { k: "Result", v: "Clear message, more contact" }
             ],
-            img: "https://i.ibb.co/twSssX8N/Other-fields-EMG-outer.png"
+            img: "assets/img/twSssX8N-Other-fields-EMG-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a product or service, then contact for advice" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/HT5B5kxQ/Other-fields-EMG-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/HT5B5kxQ-Other-fields-EMG-main1.webp", alt: "Final result" }
         ]
       }
     ],

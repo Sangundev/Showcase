@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-consulting-construction-1",
   name: "Đồng Tâm - Consulting & Construction Website",
   imgs: [
-    "https://i.ibb.co/35DGMKBg/INTERIOR-CONSTRUCTION-consulting-construction-main.png",
-    "https://i.ibb.co/nhDCkn8/INTERIOR-CONSTRUCTION-consulting-construction-main1.png"
+    "assets/img/35DGMKBg-INTERIOR-CONSTRUCTION-consulting-construction-main.webp",
+    "assets/img/nhDCkn8-INTERIOR-CONSTRUCTION-consulting-construction-main1.webp"
   ],
   price: 0,
   color: "#1f5a8f",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/bggSgHkV/IINTERIOR-CONSTRUCTION-consulting-construction-brand.png",
+    hero: "assets/img/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/fYJxHL1X/INTERIOR-CONSTRUCTION-consulting-construction-outer.png",
-      inner: "https://i.ibb.co/JwxBmTc4/INTERIOR-CONSTRUCTION-consulting-construction-inner.png",
-      portrait: "https://i.ibb.co/JwxBmTc4/INTERIOR-CONSTRUCTION-consulting-construction-inner.png",
-      seated: "https://i.ibb.co/JwxBmTc4/INTERIOR-CONSTRUCTION-consulting-construction-inner.png",
-      standing: "https://i.ibb.co/gFmp8k0k/INTERIOR-CONSTRUCTION-consulting-construction-system.png",
-      durability: "https://i.ibb.co/35DGMKBg/INTERIOR-CONSTRUCTION-consulting-construction-main.png",
+      outer: "assets/img/fYJxHL1X-INTERIOR-CONSTRUCTION-consulting-construction-outer.webp",
+      inner: "assets/img/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
+      portrait: "assets/img/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
+      seated: "assets/img/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
+      standing: "assets/img/gFmp8k0k-INTERIOR-CONSTRUCTION-consulting-construction-system.webp",
+      durability: "assets/img/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Xây Dựng Đồng Tâm thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner công trình, giới thiệu công ty và lưới công trình thi công thực tế trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Trustworthy blue with a warm yellow accent, used the same way on every screen",
         text: "The identity grows from the ĐT logo: a deep blue for trust and stability, a warm yellow accent for friendly highlights, and a white base so photos of houses stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/gFmp8k0k/INTERIOR-CONSTRUCTION-consulting-construction-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/gFmp8k0k-INTERIOR-CONSTRUCTION-consulting-construction-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real house photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/bggSgHkV/IINTERIOR-CONSTRUCTION-consulting-construction-brand.png"
+            img: "assets/img/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A clear photo grid of projects" },
               { k: "Result", v: "Easier to compare and trust" }
             ],
-            img: "https://i.ibb.co/JwxBmTc4/INTERIOR-CONSTRUCTION-consulting-construction-inner.png"
+            img: "assets/img/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with one button" },
               { k: "Result", v: "Clear message, more contact" }
             ],
-            img: "https://i.ibb.co/fYJxHL1X/INTERIOR-CONSTRUCTION-consulting-construction-outer.png"
+            img: "assets/img/fYJxHL1X-INTERIOR-CONSTRUCTION-consulting-construction-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the projects, then ask for advice" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/nhDCkn8/INTERIOR-CONSTRUCTION-consulting-construction-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/nhDCkn8-INTERIOR-CONSTRUCTION-consulting-construction-main1.webp", alt: "Final result" }
         ]
       }
     ],

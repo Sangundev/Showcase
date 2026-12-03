@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-beauty-2",
   name: "EDRIC - Men's Hair Studio Website",
   imgs: [
-    "https://i.ibb.co/wFGk6cY7/BEAUTY-WELLNESS-Hair-salon-main.png",
-    "https://i.ibb.co/qMyTJbrD/BEAUTY-WELLNESS-Hair-salon-main1.png"
+    "assets/img/wFGk6cY7-BEAUTY-WELLNESS-Hair-salon-main.webp",
+    "assets/img/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp"
   ],
   price: 0,
   color: "#b59a62",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/Z1YGhzBS/BEAUTY-WELLNESS-Hair-salon-brand.png",
+    hero: "assets/img/Z1YGhzBS-BEAUTY-WELLNESS-Hair-salon-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/fGM2PxW9/BEAUTY-WELLNESS-Hair-salon-outer.png",
-      inner: "https://i.ibb.co/5g2JkRtV/BEAUTY-WELLNESS-Hair-salon-inner.png",
-      portrait: "https://i.ibb.co/5g2JkRtV/BEAUTY-WELLNESS-Hair-salon-inner.png",
-      seated: "https://i.ibb.co/5g2JkRtV/BEAUTY-WELLNESS-Hair-salon-inner.png",
-      standing: "https://i.ibb.co/hFvFBpw7/BEAUTY-WELLNESS-Hair-salon-system.png",
-      durability: "https://i.ibb.co/Z1YGhzBS/BEAUTY-WELLNESS-Hair-salon-brand.png",
+      outer: "assets/img/fGM2PxW9-BEAUTY-WELLNESS-Hair-salon-outer.webp",
+      inner: "assets/img/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
+      portrait: "assets/img/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
+      seated: "assets/img/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
+      standing: "assets/img/hFvFBpw7-BEAUTY-WELLNESS-Hair-salon-system.webp",
+      durability: "assets/img/Z1YGhzBS-BEAUTY-WELLNESS-Hair-salon-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website EDRIC thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: không gian salon, bộ sưu tập kiểu tóc và nút đặt lịch trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Black, grey and a touch of gold, used the same way on every screen",
         text: "The identity grows from the EDRIC logo: thin, confident black type, a neutral grey palette for a clean look and a gold accent for a premium feel. One simple type system keeps headings and service text readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/hFvFBpw7/BEAUTY-WELLNESS-Hair-salon-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/hFvFBpw7-BEAUTY-WELLNESS-Hair-salon-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Salon photo on the first screen" },
               { k: "Result", v: "The style is clear right away" }
             ],
-            img: "https://i.ibb.co/qMyTJbrD/BEAUTY-WELLNESS-Hair-salon-main1.png"
+            img: "assets/img/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo grid with short names" },
               { k: "Result", v: "Easier to choose a style" }
             ],
-            img: "https://i.ibb.co/5g2JkRtV/BEAUTY-WELLNESS-Hair-salon-inner.png"
+            img: "assets/img/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Floating buttons on every screen" },
               { k: "Result", v: "Easier to reach and book" }
             ],
-            img: "https://i.ibb.co/fGM2PxW9/BEAUTY-WELLNESS-Hair-salon-outer.png"
+            img: "assets/img/fGM2PxW9-BEAUTY-WELLNESS-Hair-salon-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Look at styles, or book a haircut" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/qMyTJbrD/BEAUTY-WELLNESS-Hair-salon-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp", alt: "Final result" }
         ]
       }
     ],

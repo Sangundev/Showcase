@@ -36,13 +36,15 @@
   );
 
   // mở sẵn kết nối tới host ảnh (DNS + TLS), ảnh đầu tiên không phải chờ bắt tay
-  [false, true].forEach((cors) => {
-    const l = document.createElement("link");
-    l.rel = "preconnect";
-    l.href = "https://i.ibb.co";
-    if (cors) l.crossOrigin = "anonymous"; // ảnh nạp bằng CORS (three.js) dùng kết nối riêng
-    document.head.append(l);
-  });
+  ["https://wsrv.nl", "https://i.ibb.co"].forEach((href) =>
+    [false, true].forEach((cors) => {
+      const l = document.createElement("link");
+      l.rel = "preconnect";
+      l.href = href;
+      if (cors) l.crossOrigin = "anonymous"; // ảnh nạp bằng CORS (three.js) dùng kết nối riêng
+      document.head.append(l);
+    }),
+  );
 
   const cfg = document.currentScript ? document.currentScript.dataset : {};
   const list = (s) => (s ? s.split(",").map((x) => x.trim()).filter(Boolean) : []);

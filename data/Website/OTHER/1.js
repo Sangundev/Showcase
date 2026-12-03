@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-1",
   name: "NBI Mechanical - Steel Mesh Website",
   imgs: [
-    "https://i.ibb.co/9k992JHh/Other-fields-steel-main.png",
-    "https://i.ibb.co/ccNsRwbT/Other-fields-steel-main1.png"
+    "assets/img/9k992JHh-Other-fields-steel-main.webp",
+    "assets/img/ccNsRwbT-Other-fields-steel-main1.webp"
   ],
   price: 0,
   color: "#e0242c",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/rGjZYt4k/Other-fields-steel-brand.png",
+    hero: "assets/img/rGjZYt4k-Other-fields-steel-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/V0T4m4JG/Other-fields-steel-outer.png",
-      inner: "https://i.ibb.co/jkF26d7y/Other-fields-steel-inner.png",
-      portrait: "https://i.ibb.co/jkF26d7y/Other-fields-steel-inner.png",
-      seated: "https://i.ibb.co/jkF26d7y/Other-fields-steel-inner.png",
-      standing: "https://i.ibb.co/v6Z52k2K/Other-fields-steel-system.png",
-      durability: "https://i.ibb.co/rGjZYt4k/Other-fields-steel-brand.png",
+      outer: "assets/img/V0T4m4JG-Other-fields-steel-outer.webp",
+      inner: "assets/img/jkF26d7y-Other-fields-steel-inner.webp",
+      portrait: "assets/img/jkF26d7y-Other-fields-steel-inner.webp",
+      seated: "assets/img/jkF26d7y-Other-fields-steel-inner.webp",
+      standing: "assets/img/v6Z52k2K-Other-fields-steel-system.webp",
+      durability: "assets/img/rGjZYt4k-Other-fields-steel-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website NBI Mechanical thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner lưới thép, sản phẩm tiêu biểu và quy trình làm việc trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Strong red on a charcoal base, used the same way on every screen",
         text: "The identity grows from the NBI logo: charcoal black for strength and precision, bold red for energy and highlights, and clean white space so product photos stay in focus. One structured type system keeps product names and details easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/v6Z52k2K/Other-fields-steel-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/v6Z52k2K-Other-fields-steel-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real mesh photo on the first screen" },
               { k: "Result", v: "Product understood right away" }
             ],
-            img: "https://i.ibb.co/rGjZYt4k/Other-fields-steel-brand.png"
+            img: "assets/img/rGjZYt4k-Other-fields-steel-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short text with a clear promise" },
               { k: "Result", v: "Easier to understand quickly" }
             ],
-            img: "https://i.ibb.co/V0T4m4JG/Other-fields-steel-outer.png"
+            img: "assets/img/V0T4m4JG-Other-fields-steel-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards and a process flow" },
               { k: "Result", v: "More credible, easier to scan" }
             ],
-            img: "https://i.ibb.co/jkF26d7y/Other-fields-steel-inner.png"
+            img: "assets/img/jkF26d7y-Other-fields-steel-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "View the products, then request a quote" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/ccNsRwbT/Other-fields-steel-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/ccNsRwbT-Other-fields-steel-main1.webp", alt: "Final result" }
         ]
       }
     ],

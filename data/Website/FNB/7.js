@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-fnb-beer-1",
   name: "Bảo Anh - Hanoi Draft Beer Website",
   imgs: [
-    "https://i.ibb.co/yFQy1bSB/Fn-B-beer-main.png",
-    "https://i.ibb.co/9m3c7T5p/Fn-B-beer-main1.png"
+    "assets/img/yFQy1bSB-Fn-B-beer-main.webp",
+    "assets/img/9m3c7T5p-Fn-B-beer-main1.webp"
   ],
   price: 0,
   color: "#f2b705",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/zVgTfYRd/Fn-B-beer-brand.png",
+    hero: "assets/img/zVgTfYRd-Fn-B-beer-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/8nWNG7r8/Fn-B-beer-outer.png",
-      inner: "https://i.ibb.co/F4KkpBrP/Fn-B-beer-inner.png",
-      portrait: "https://i.ibb.co/F4KkpBrP/Fn-B-beer-inner.png",
-      seated: "https://i.ibb.co/F4KkpBrP/Fn-B-beer-inner.png",
-      standing: "https://i.ibb.co/nqzqXXsV/Fn-B-beer-system.png",
-      durability: "https://i.ibb.co/zVgTfYRd/Fn-B-beer-brand.png",
+      outer: "assets/img/8nWNG7r8-Fn-B-beer-outer.webp",
+      inner: "assets/img/F4KkpBrP-Fn-B-beer-inner.webp",
+      portrait: "assets/img/F4KkpBrP-Fn-B-beer-inner.webp",
+      seated: "assets/img/F4KkpBrP-Fn-B-beer-inner.webp",
+      standing: "assets/img/nqzqXXsV-Fn-B-beer-system.webp",
+      durability: "assets/img/zVgTfYRd-Fn-B-beer-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Bảo Anh thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner bia hơi, góc ẩm thực và khuyến mãi trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Golden yellow with red and brown, used the same way on every screen",
         text: "The identity grows from the round Bảo Anh logo: a golden yellow for beer and cheerfulness, a red accent for key highlights, and warm browns for a classic Hanoi feeling. One clear type system keeps dish names and headings easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/nqzqXXsV/Fn-B-beer-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/nqzqXXsV-Fn-B-beer-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real beer photo on the first screen" },
               { k: "Result", v: "Mood set right away" }
             ],
-            img: "https://i.ibb.co/zVgTfYRd/Fn-B-beer-brand.png"
+            img: "assets/img/zVgTfYRd-Fn-B-beer-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Food and offers on the same screen" },
               { k: "Result", v: "More attention to promotions" }
             ],
-            img: "https://i.ibb.co/8nWNG7r8/Fn-B-beer-outer.png"
+            img: "assets/img/8nWNG7r8-Fn-B-beer-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A photo grid of dishes in one frame" },
               { k: "Result", v: "Faster to choose, more bookings" }
             ],
-            img: "https://i.ibb.co/F4KkpBrP/Fn-B-beer-inner.png"
+            img: "assets/img/F4KkpBrP-Fn-B-beer-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a dish, then book a table" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/9m3c7T5p/Fn-B-beer-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/9m3c7T5p-Fn-B-beer-main1.webp", alt: "Final result" }
         ]
       }
     ],

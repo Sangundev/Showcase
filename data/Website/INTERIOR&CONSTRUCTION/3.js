@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-design-construction-1",
   name: "Thacons - Design & Construction Website",
   imgs: [
-    "https://i.ibb.co/5xhzKtvf/INTERIOR-CONSTRUCTION-design-construction-main.png",
-    "https://i.ibb.co/vC1Gksw6/INTERIOR-CONSTRUCTION-design-construction.png"
+    "assets/img/5xhzKtvf-INTERIOR-CONSTRUCTION-design-construction-main.webp",
+    "assets/img/vC1Gksw6-INTERIOR-CONSTRUCTION-design-construction.webp"
   ],
   price: 0,
   color: "#3a3d42",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/rfTLDDp6/IINTERIOR-CONSTRUCTION-design-construction-brand.png",
+    hero: "assets/img/rfTLDDp6-IINTERIOR-CONSTRUCTION-design-construction-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/bMymwPdV/INTERIOR-CONSTRUCTION-design-construction-outer.png",
-      inner: "https://i.ibb.co/BHp7mLpP/INTERIOR-CONSTRUCTION-design-construction-inner.png",
-      portrait: "https://i.ibb.co/BHp7mLpP/INTERIOR-CONSTRUCTION-design-construction-inner.png",
-      seated: "https://i.ibb.co/BHp7mLpP/INTERIOR-CONSTRUCTION-design-construction-inner.png",
-      standing: "https://i.ibb.co/whVp2Ftm/INTERIOR-CONSTRUCTION-design-construction-system.png",
-      durability: "https://i.ibb.co/5xhzKtvf/INTERIOR-CONSTRUCTION-design-construction-main.png",
+      outer: "assets/img/bMymwPdV-INTERIOR-CONSTRUCTION-design-construction-outer.webp",
+      inner: "assets/img/BHp7mLpP-INTERIOR-CONSTRUCTION-design-construction-inner.webp",
+      portrait: "assets/img/BHp7mLpP-INTERIOR-CONSTRUCTION-design-construction-inner.webp",
+      seated: "assets/img/BHp7mLpP-INTERIOR-CONSTRUCTION-design-construction-inner.webp",
+      standing: "assets/img/whVp2Ftm-INTERIOR-CONSTRUCTION-design-construction-system.webp",
+      durability: "assets/img/rfTLDDp6-IINTERIOR-CONSTRUCTION-design-construction-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Thacons thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner công trình, giới thiệu công ty, quy trình làm việc và dự án nổi bật trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Charcoal with a gold accent, used the same way on every screen",
         text: "The identity grows from the THACONS logo: a charcoal gray for strength and stability, a warm gold accent for key highlights, and a white base so photos of buildings stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/whVp2Ftm/INTERIOR-CONSTRUCTION-design-construction-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/whVp2Ftm-INTERIOR-CONSTRUCTION-design-construction-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real building photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/rfTLDDp6/IINTERIOR-CONSTRUCTION-design-construction-brand.png"
+            img: "assets/img/rfTLDDp6-IINTERIOR-CONSTRUCTION-design-construction-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Clear steps with icons, then projects" },
               { k: "Result", v: "Easier to understand and trust" }
             ],
-            img: "https://i.ibb.co/BHp7mLpP/INTERIOR-CONSTRUCTION-design-construction-inner.png"
+            img: "assets/img/BHp7mLpP-INTERIOR-CONSTRUCTION-design-construction-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with one button" },
               { k: "Result", v: "Clear message, more contact" }
             ],
-            img: "https://i.ibb.co/bMymwPdV/INTERIOR-CONSTRUCTION-design-construction-outer.png"
+            img: "assets/img/bMymwPdV-INTERIOR-CONSTRUCTION-design-construction-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the projects, then ask for advice" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/vC1Gksw6/INTERIOR-CONSTRUCTION-design-construction.png", alt: "Final result" }
+          { type: "image", src: "assets/img/vC1Gksw6-INTERIOR-CONSTRUCTION-design-construction.webp", alt: "Final result" }
         ]
       }
     ],

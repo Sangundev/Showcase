@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-travel-2",
   name: "Nụ Cười Việt - Travel Website",
   imgs: [
-    "https://i.ibb.co/prytNhK1/TRAVEL-TOURISM-Travel-main.png",
-    "https://i.ibb.co/tMxJNgK3/TRAVEL-TOURISM-Travel-main1.png"
+    "assets/img/prytNhK1-TRAVEL-TOURISM-Travel-main.webp",
+    "assets/img/tMxJNgK3-TRAVEL-TOURISM-Travel-main1.webp"
   ],
   price: 0,
   color: "#2f6fd6",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/SDWRJNhk/TRAVEL-TOURISM-Travel-brand.png",
+    hero: "assets/img/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/GzFxpZ3/TRAVEL-TOURISM-Travel-outer.png",
-      inner: "https://i.ibb.co/218scHSQ/TRAVEL-TOURISM-Travel-inner.png",
-      portrait: "https://i.ibb.co/218scHSQ/TRAVEL-TOURISM-Travel-inner.png",
-      seated: "https://i.ibb.co/218scHSQ/TRAVEL-TOURISM-Travel-inner.png",
-      standing: "https://i.ibb.co/Z1RBW6gD/TRAVEL-TOURISM-Travel-system.png",
-      durability: "https://i.ibb.co/SDWRJNhk/TRAVEL-TOURISM-Travel-brand.png",
+      outer: "assets/img/GzFxpZ3-TRAVEL-TOURISM-Travel-outer.webp",
+      inner: "assets/img/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
+      portrait: "assets/img/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
+      seated: "assets/img/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
+      standing: "assets/img/Z1RBW6gD-TRAVEL-TOURISM-Travel-system.webp",
+      durability: "assets/img/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Nụ Cười Việt thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner điểm đến, các tour nổi bật và dịch vụ thuê xe, vé máy bay trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Friendly blue with a warm red, used the same way on every screen",
         text: "The identity grows from the Nụ Cười Việt logo: blue for trust and open skies, red for warmth and the smile, and a clean white base so destination photos stay in focus. One clear type system keeps tour names and prices easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/Z1RBW6gD/TRAVEL-TOURISM-Travel-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/Z1RBW6gD-TRAVEL-TOURISM-Travel-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Destination photo on the first screen" },
               { k: "Result", v: "Wanderlust built right away" }
             ],
-            img: "https://i.ibb.co/SDWRJNhk/TRAVEL-TOURISM-Travel-brand.png"
+            img: "assets/img/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Cards grouped by service" },
               { k: "Result", v: "Faster to choose a trip" }
             ],
-            img: "https://i.ibb.co/GzFxpZ3/TRAVEL-TOURISM-Travel-outer.png"
+            img: "assets/img/GzFxpZ3-TRAVEL-TOURISM-Travel-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A friendly about section" },
               { k: "Result", v: "More trustworthy, easier to read" }
             ],
-            img: "https://i.ibb.co/218scHSQ/TRAVEL-TOURISM-Travel-inner.png"
+            img: "assets/img/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a tour or service, then book or call" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/tMxJNgK3/TRAVEL-TOURISM-Travel-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/tMxJNgK3-TRAVEL-TOURISM-Travel-main1.webp", alt: "Final result" }
         ]
       }
     ],

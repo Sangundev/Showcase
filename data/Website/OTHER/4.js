@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-4",
   name: "Tâm Sen - Multi-sector Corporate Website",
   imgs: [
-    "https://i.ibb.co/bZWxgzT/Other-fields-Multidisciplinary-main.png",
-    "https://i.ibb.co/b5DWkxGw/Other-fields-Multidisciplinary-main1.png"
+    "assets/img/bZWxgzT-Other-fields-Multidisciplinary-main.webp",
+    "assets/img/b5DWkxGw-Other-fields-Multidisciplinary-main1.webp"
   ],
   price: 0,
   color: "#2e8b57",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/Zp8xsfyD/Other-fields-Multidisciplinary-brand.png",
+    hero: "assets/img/Zp8xsfyD-Other-fields-Multidisciplinary-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/rfyL7Qnv/Other-fields-Multidisciplinary-outer.png",
-      inner: "https://i.ibb.co/FbdzJf68/Other-fields-Multidisciplinary-inner.png",
-      portrait: "https://i.ibb.co/FbdzJf68/Other-fields-Multidisciplinary-inner.png",
-      seated: "https://i.ibb.co/FbdzJf68/Other-fields-Multidisciplinary-inner.png",
-      standing: "https://i.ibb.co/3yhh59L9/Other-fields-Multidisciplinary-system.png",
-      durability: "https://i.ibb.co/bZWxgzT/Other-fields-Multidisciplinary-main.png",
+      outer: "assets/img/rfyL7Qnv-Other-fields-Multidisciplinary-outer.webp",
+      inner: "assets/img/FbdzJf68-Other-fields-Multidisciplinary-inner.webp",
+      portrait: "assets/img/FbdzJf68-Other-fields-Multidisciplinary-inner.webp",
+      seated: "assets/img/FbdzJf68-Other-fields-Multidisciplinary-inner.webp",
+      standing: "assets/img/3yhh59L9-Other-fields-Multidisciplinary-system.webp",
+      durability: "assets/img/Zp8xsfyD-Other-fields-Multidisciplinary-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Tâm Sen thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner nông nghiệp, các lĩnh vực hoạt động và dự án bất động sản trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Fresh green with a lotus accent, used the same way on every screen",
         text: "The identity grows from the round Tâm Sen logo: fresh green for farming and growth, a warm orange and red lotus accent for energy, and a clean white base so photos of fruit, fields and buildings stay in focus. One clear type system keeps every field readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/3yhh59L9/Other-fields-Multidisciplinary-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/3yhh59L9-Other-fields-Multidisciplinary-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real project photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/Zp8xsfyD/Other-fields-Multidisciplinary-brand.png"
+            img: "assets/img/Zp8xsfyD-Other-fields-Multidisciplinary-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One block per field" },
               { k: "Result", v: "Faster to find the right field" }
             ],
-            img: "https://i.ibb.co/FbdzJf68/Other-fields-Multidisciplinary-inner.png"
+            img: "assets/img/FbdzJf68-Other-fields-Multidisciplinary-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photos, video and social links" },
               { k: "Result", v: "More credible, easier to decide" }
             ],
-            img: "https://i.ibb.co/rfyL7Qnv/Other-fields-Multidisciplinary-outer.png"
+            img: "assets/img/rfyL7Qnv-Other-fields-Multidisciplinary-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Find your field, then contact the team" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/b5DWkxGw/Other-fields-Multidisciplinary-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/b5DWkxGw-Other-fields-Multidisciplinary-main1.webp", alt: "Final result" }
         ]
       }
     ],

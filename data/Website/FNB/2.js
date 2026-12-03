@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-fnb-2",
   name: "Chay Pick & Eat - Vegan Restaurant Website",
   imgs: [
-    "https://i.ibb.co/H0F1QhN/Fn-B-Restaurant-main.png",
-    "https://i.ibb.co/VWVmDPFY/Fn-B-Restaurant-main1.png"
+    "assets/img/H0F1QhN-Fn-B-Restaurant-main.webp",
+    "assets/img/VWVmDPFY-Fn-B-Restaurant-main1.webp"
   ],
   price: 0,
   color: "#6b4a32",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/Vcdfdm1c/Fn-B-Restaurant-brand.png",
+    hero: "assets/img/Vcdfdm1c-Fn-B-Restaurant-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/3yjyFDMf/Fn-B-Restaurant-outer.png",
-      inner: "https://i.ibb.co/FqdW6BQn/Fn-B-Restaurant-inner.png",
-      portrait: "https://i.ibb.co/FqdW6BQn/Fn-B-Restaurant-inner.png",
-      seated: "https://i.ibb.co/FqdW6BQn/Fn-B-Restaurant-inner.png",
-      standing: "https://i.ibb.co/h1mQfvQS/Fn-B-Restaurant-system.png",
-      durability: "https://i.ibb.co/Vcdfdm1c/Fn-B-Restaurant-brand.png",
+      outer: "assets/img/3yjyFDMf-Fn-B-Restaurant-outer.webp",
+      inner: "assets/img/FqdW6BQn-Fn-B-Restaurant-inner.webp",
+      portrait: "assets/img/FqdW6BQn-Fn-B-Restaurant-inner.webp",
+      seated: "assets/img/FqdW6BQn-Fn-B-Restaurant-inner.webp",
+      standing: "assets/img/h1mQfvQS-Fn-B-Restaurant-system.webp",
+      durability: "assets/img/Vcdfdm1c-Fn-B-Restaurant-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Chay Pick & Eat thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: không gian nhà hàng, thực đơn chay và các món nổi bật trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Earthy brown and warm beige, used the same way on every screen",
         text: "The identity follows the wooden interior of the restaurant: deep brown for calm and trust, warm beige and cream for softness. A bold, hand-made style logo and one clear type system keep headings and menu text readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/h1mQfvQS/Fn-B-Restaurant-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/h1mQfvQS-Fn-B-Restaurant-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Interior photo on the first screen" },
               { k: "Result", v: "The mood is clear right away" }
             ],
-            img: "https://i.ibb.co/VWVmDPFY/Fn-B-Restaurant-main1.png"
+            img: "assets/img/VWVmDPFY-Fn-B-Restaurant-main1.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photos plus short names" },
               { k: "Result", v: "More appetizing, easier to scan" }
             ],
-            img: "https://i.ibb.co/3yjyFDMf/Fn-B-Restaurant-outer.png"
+            img: "assets/img/3yjyFDMf-Fn-B-Restaurant-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo collage with a short story" },
               { k: "Result", v: "The brand is easier to remember" }
             ],
-            img: "https://i.ibb.co/FqdW6BQn/Fn-B-Restaurant-inner.png"
+            img: "assets/img/FqdW6BQn-Fn-B-Restaurant-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "View the menu, or find the restaurant" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/VWVmDPFY/Fn-B-Restaurant-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/VWVmDPFY-Fn-B-Restaurant-main1.webp", alt: "Final result" }
         ]
       }
     ],

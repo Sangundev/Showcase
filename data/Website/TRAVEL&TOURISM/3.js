@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-travel-3",
   name: "Phước Lợi Lộc - Cable Car Ticket Website",
   imgs: [
-    "https://i.ibb.co/zTSmjgsZ/TRAVEL-TOURISM-Cable-Car-main.png",
-    "https://i.ibb.co/TBB0gB8R/TRAVEL-TOURISM-Cable-Car-main1.png"
+    "assets/img/zTSmjgsZ-TRAVEL-TOURISM-Cable-Car-main.webp",
+    "assets/img/TBB0gB8R-TRAVEL-TOURISM-Cable-Car-main1.webp"
   ],
   price: 0,
   color: "#2f80d9",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/1twtwqxd/TRAVEL-TOURISM-Cable-Car-brand.png",
+    hero: "assets/img/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/V0Q1xC1X/TRAVEL-TOURISM-Cable-Car-outer.png",
-      inner: "https://i.ibb.co/8L7Rx7Q8/TRAVEL-TOURISM-Cable-Car-inner.png",
-      portrait: "https://i.ibb.co/8L7Rx7Q8/TRAVEL-TOURISM-Cable-Car-inner.png",
-      seated: "https://i.ibb.co/8L7Rx7Q8/TRAVEL-TOURISM-Cable-Car-inner.png",
-      standing: "https://i.ibb.co/VYMX3G4Q/TRAVEL-TOURISM-Cable-Car-system.png",
-      durability: "https://i.ibb.co/1twtwqxd/TRAVEL-TOURISM-Cable-Car-brand.png",
+      outer: "assets/img/V0Q1xC1X-TRAVEL-TOURISM-Cable-Car-outer.webp",
+      inner: "assets/img/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
+      portrait: "assets/img/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
+      seated: "assets/img/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
+      standing: "assets/img/VYMX3G4Q-TRAVEL-TOURISM-Cable-Car-system.webp",
+      durability: "assets/img/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Phước Lợi Lộc thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner cáp treo, các điểm đến nổi bật và dịch vụ thuê xe du lịch trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Sky blue with a bright orange, used the same way on every screen",
         text: "The identity grows from the cable car logo: blue for sky and mountains, orange for the call to action and warmth, and a clean white base so destination photos stay in focus. One clear type system keeps service names and buttons easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/VYMX3G4Q/TRAVEL-TOURISM-Cable-Car-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/VYMX3G4Q-TRAVEL-TOURISM-Cable-Car-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Cable car photo on the first screen" },
               { k: "Result", v: "Desire built right away" }
             ],
-            img: "https://i.ibb.co/1twtwqxd/TRAVEL-TOURISM-Cable-Car-brand.png"
+            img: "assets/img/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A three-field form" },
               { k: "Result", v: "Faster to book a ticket" }
             ],
-            img: "https://i.ibb.co/V0Q1xC1X/TRAVEL-TOURISM-Cable-Car-outer.png"
+            img: "assets/img/V0Q1xC1X-TRAVEL-TOURISM-Cable-Car-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Separate sections with photo cards" },
               { k: "Result", v: "Less confusion, easier to scan" }
             ],
-            img: "https://i.ibb.co/8L7Rx7Q8/TRAVEL-TOURISM-Cable-Car-inner.png"
+            img: "assets/img/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Book a ticket, or order a tourist car" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/TBB0gB8R/TRAVEL-TOURISM-Cable-Car-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/TBB0gB8R-TRAVEL-TOURISM-Cable-Car-main1.webp", alt: "Final result" }
         ]
       }
     ],

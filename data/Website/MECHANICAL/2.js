@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-machines-1",
   name: "Nguyên Nghĩa Phát - Industrial Machines Website",
   imgs: [
-    "https://i.ibb.co/fYrfR8gv/MECHANICAL-Machines-main.png",
-    "https://i.ibb.co/NdWZMBQ4/MECHANICAL-Machines-main1.png"
+    "assets/img/fYrfR8gv-MECHANICAL-Machines-main.webp",
+    "assets/img/NdWZMBQ4-MECHANICAL-Machines-main1.webp"
   ],
   price: 0,
   color: "#2a3f9e",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/S4CW9R9C/MECHANICAL-Machines-brand.png",
+    hero: "assets/img/S4CW9R9C-MECHANICAL-Machines-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/1Gqs9p8g/MECHANICAL-Machines-outer.png",
-      inner: "https://i.ibb.co/5X67d2GM/MECHANICAL-Machines-inner.png",
-      portrait: "https://i.ibb.co/5X67d2GM/MECHANICAL-Machines-inner.png",
-      seated: "https://i.ibb.co/5X67d2GM/MECHANICAL-Machines-inner.png",
-      standing: "https://i.ibb.co/jZBQwZdp/MECHANICAL-Machines-system.png",
-      durability: "https://i.ibb.co/fYrfR8gv/MECHANICAL-Machines-main.png",
+      outer: "assets/img/1Gqs9p8g-MECHANICAL-Machines-outer.webp",
+      inner: "assets/img/5X67d2GM-MECHANICAL-Machines-inner.webp",
+      portrait: "assets/img/5X67d2GM-MECHANICAL-Machines-inner.webp",
+      seated: "assets/img/5X67d2GM-MECHANICAL-Machines-inner.webp",
+      standing: "assets/img/jZBQwZdp-MECHANICAL-Machines-system.webp",
+      durability: "assets/img/S4CW9R9C-MECHANICAL-Machines-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Nguyên Nghĩa Phát thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner máy inox, giới thiệu công ty, sản phẩm và lý do chọn chúng tôi trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Industrial blue with a red accent, used the same way on every screen",
         text: "The identity grows from the gear logo: a strong blue for trust and precision, a red accent for key words and actions, and a white base so photos of stainless steel stay in focus. One clear type system keeps machine names and headings easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/jZBQwZdp/MECHANICAL-Machines-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/jZBQwZdp-MECHANICAL-Machines-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real machine photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/S4CW9R9C/MECHANICAL-Machines-brand.png"
+            img: "assets/img/S4CW9R9C-MECHANICAL-Machines-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A clear title, short text and product list" },
               { k: "Result", v: "Clear message, easier to trust" }
             ],
-            img: "https://i.ibb.co/1Gqs9p8g/MECHANICAL-Machines-outer.png"
+            img: "assets/img/1Gqs9p8g-MECHANICAL-Machines-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards and short icon blocks" },
               { k: "Result", v: "Faster to find the right machine" }
             ],
-            img: "https://i.ibb.co/5X67d2GM/MECHANICAL-Machines-inner.png"
+            img: "assets/img/5X67d2GM-MECHANICAL-Machines-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the machines, then ask for a quote" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/NdWZMBQ4/MECHANICAL-Machines-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/NdWZMBQ4-MECHANICAL-Machines-main1.webp", alt: "Final result" }
         ]
       }
     ],

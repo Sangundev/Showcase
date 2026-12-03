@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-travel-1",
   name: "Tourist Transport - Car Rental Website",
   imgs: [
-    "https://i.ibb.co/gbPW5PNy/TRAVEL-TOURISM-tourist-transport-main.png",
-    "https://i.ibb.co/qYSJfBh8/TRAVEL-TOURISM-tourist-transport-main1.png"
+    "assets/img/gbPW5PNy-TRAVEL-TOURISM-tourist-transport-main.webp",
+    "assets/img/qYSJfBh8-TRAVEL-TOURISM-tourist-transport-main1.webp"
   ],
   price: 0,
   color: "#1f8a2b",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/PsJTZ2zd/TRAVEL-TOURISM-tourist-transport-brand.png",
+    hero: "assets/img/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/WNPnXfH7/TRAVEL-TOURISM-tourist-transport-outer.png",
-      inner: "https://i.ibb.co/21WbST6S/TRAVEL-TOURISM-tourist-transport-inner.png",
-      portrait: "https://i.ibb.co/21WbST6S/TRAVEL-TOURISM-tourist-transport-inner.png",
-      seated: "https://i.ibb.co/21WbST6S/TRAVEL-TOURISM-tourist-transport-inner.png",
-      standing: "https://i.ibb.co/67DrDPGD/TRAVEL-TOURISM-tourist-transport-system.png",
-      durability: "https://i.ibb.co/PsJTZ2zd/TRAVEL-TOURISM-tourist-transport-brand.png",
+      outer: "assets/img/WNPnXfH7-TRAVEL-TOURISM-tourist-transport-outer.webp",
+      inner: "assets/img/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
+      portrait: "assets/img/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
+      seated: "assets/img/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
+      standing: "assets/img/67DrDPGD-TRAVEL-TOURISM-tourist-transport-system.webp",
+      durability: "assets/img/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website thuê xe du lịch thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner hành trình, danh sách các dòng xe và tiêu chí thuê xe trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Fresh green with a leaf, used the same way on every screen",
         text: "The identity grows from the leaf logo: green for safety and nature, white space to keep vehicle photos in focus, and one clear type system so seat counts and prices stay readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/67DrDPGD/TRAVEL-TOURISM-tourist-transport-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/67DrDPGD-TRAVEL-TOURISM-tourist-transport-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Journey photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/PsJTZ2zd/TRAVEL-TOURISM-tourist-transport-brand.png"
+            img: "assets/img/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Cards grouped by seat count" },
               { k: "Result", v: "Faster to choose a vehicle" }
             ],
-            img: "https://i.ibb.co/WNPnXfH7/TRAVEL-TOURISM-tourist-transport-outer.png"
+            img: "assets/img/WNPnXfH7-TRAVEL-TOURISM-tourist-transport-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo gallery and clear criteria" },
               { k: "Result", v: "More trustworthy, easier to scan" }
             ],
-            img: "https://i.ibb.co/21WbST6S/TRAVEL-TOURISM-tourist-transport-inner.png"
+            img: "assets/img/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a vehicle, or book and call the hotline" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/qYSJfBh8/TRAVEL-TOURISM-tourist-transport-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/qYSJfBh8-TRAVEL-TOURISM-tourist-transport-main1.webp", alt: "Final result" }
         ]
       }
     ],

@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-7",
   name: "Gia Nguyên Garden - Camping & Event Center Website",
   imgs: [
-    "https://i.ibb.co/xTBn5zk/Other-fields-garden-main.png",
-    "https://i.ibb.co/tMzQsB70/Other-fields-garden-main1.png"
+    "assets/img/xTBn5zk-Other-fields-garden-main.webp",
+    "assets/img/tMzQsB70-Other-fields-garden-main1.webp"
   ],
   price: 0,
   color: "#5b8c3e",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/DgLX0N7w/Other-fields-garden-brand.png",
+    hero: "assets/img/DgLX0N7w-Other-fields-garden-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/yTZhjM0/Other-fields-garden-outer.png",
-      inner: "https://i.ibb.co/YBYS38vR/Other-fields-garden-inner.png",
-      portrait: "https://i.ibb.co/YBYS38vR/Other-fields-garden-inner.png",
-      seated: "https://i.ibb.co/YBYS38vR/Other-fields-garden-inner.png",
-      standing: "https://i.ibb.co/kFvtCrM/Other-fields-garden-system.png",
-      durability: "https://i.ibb.co/xTBn5zk/Other-fields-garden-main.png",
+      outer: "assets/img/yTZhjM0-Other-fields-garden-outer.webp",
+      inner: "assets/img/YBYS38vR-Other-fields-garden-inner.webp",
+      portrait: "assets/img/YBYS38vR-Other-fields-garden-inner.webp",
+      seated: "assets/img/YBYS38vR-Other-fields-garden-inner.webp",
+      standing: "assets/img/kFvtCrM-Other-fields-garden-system.webp",
+      durability: "assets/img/DgLX0N7w-Other-fields-garden-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Gia Nguyên Garden thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner khuôn viên, món ăn nổi bật và các dịch vụ cắm trại, sự kiện trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Fresh greens from the tree logo, used the same way on every screen",
         text: "The identity grows from the tree in the logo: a range of greens for nature and calm, with a warm accent from the red umbrellas and food photos, on a white base so the garden stays the hero. One clear type system keeps dish names and headings easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/kFvtCrM/Other-fields-garden-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/kFvtCrM-Other-fields-garden-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real garden photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/DgLX0N7w/Other-fields-garden-brand.png"
+            img: "assets/img/DgLX0N7w-Other-fields-garden-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One photo block per service" },
               { k: "Result", v: "Faster to find the right service" }
             ],
-            img: "https://i.ibb.co/YBYS38vR/Other-fields-garden-inner.png"
+            img: "assets/img/YBYS38vR-Other-fields-garden-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Large photo card per dish" },
               { k: "Result", v: "More bookings, less searching" }
             ],
-            img: "https://i.ibb.co/yTZhjM0/Other-fields-garden-outer.png"
+            img: "assets/img/yTZhjM0-Other-fields-garden-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a service, then book a visit" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/tMzQsB70/Other-fields-garden-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/tMzQsB70-Other-fields-garden-main1.webp", alt: "Final result" }
         ]
       }
     ],

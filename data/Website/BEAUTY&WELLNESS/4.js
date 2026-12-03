@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-beauty-4",
   name: "Angel Beauty Room - Beauty Salon Website",
   imgs: [
-    "https://i.ibb.co/k6gHwDsV/BEAUTY-WELLNESS-Beauty-main.png",
-    "https://i.ibb.co/N6KScKYr/BEAUTY-WELLNESS-Beauty-main1.png"
+    "assets/img/k6gHwDsV-BEAUTY-WELLNESS-Beauty-main.webp",
+    "assets/img/N6KScKYr-BEAUTY-WELLNESS-Beauty-main1.webp"
   ],
   price: 0,
   color: "#e0197d",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/Rp3mmxyV/BEAUTY-WELLNESS-Beauty-brand.png",
+    hero: "assets/img/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/KpgMFq8t/BEAUTY-WELLNESS-Beauty-outer.png",
-      inner: "https://i.ibb.co/pvBFvnDs/BEAUTY-WELLNESS-Beauty-inner.png",
-      portrait: "https://i.ibb.co/pvBFvnDs/BEAUTY-WELLNESS-Beauty-inner.png",
-      seated: "https://i.ibb.co/pvBFvnDs/BEAUTY-WELLNESS-Beauty-inner.png",
-      standing: "https://i.ibb.co/RpfG5s8j/BEAUTY-WELLNESS-Beauty-system.png",
-      durability: "https://i.ibb.co/Rp3mmxyV/BEAUTY-WELLNESS-Beauty-brand.png",
+      outer: "assets/img/KpgMFq8t-BEAUTY-WELLNESS-Beauty-outer.webp",
+      inner: "assets/img/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
+      portrait: "assets/img/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
+      seated: "assets/img/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
+      standing: "assets/img/RpfG5s8j-BEAUTY-WELLNESS-Beauty-system.webp",
+      durability: "assets/img/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Angel Beauty Room thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: lời giới thiệu, bảng dịch vụ và bộ sưu tập mẫu trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Black, white and a touch of pink, used the same way on every screen",
         text: "The identity grows from the handwritten Angel logo: a soft, personal feeling, a clean black and white base, and a bright pink accent for buttons and key actions. One simple type system keeps headings and service text readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/RpfG5s8j/BEAUTY-WELLNESS-Beauty-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/RpfG5s8j-BEAUTY-WELLNESS-Beauty-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Address and buttons on the first screen" },
               { k: "Result", v: "Easier to find and contact" }
             ],
-            img: "https://i.ibb.co/KpgMFq8t/BEAUTY-WELLNESS-Beauty-outer.png"
+            img: "assets/img/KpgMFq8t-BEAUTY-WELLNESS-Beauty-outer.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Two-column menu with photos" },
               { k: "Result", v: "Easier to scan and choose" }
             ],
-            img: "https://i.ibb.co/pvBFvnDs/BEAUTY-WELLNESS-Beauty-inner.png"
+            img: "assets/img/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real photos of the work" },
               { k: "Result", v: "More trust for new customers" }
             ],
-            img: "https://i.ibb.co/Rp3mmxyV/BEAUTY-WELLNESS-Beauty-brand.png"
+            img: "assets/img/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Explore the services, or call the hotline" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/N6KScKYr/BEAUTY-WELLNESS-Beauty-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/N6KScKYr-BEAUTY-WELLNESS-Beauty-main1.webp", alt: "Final result" }
         ]
       }
     ],

@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-fnb-4",
   name: "Seoul One - Spicy Noodle Website",
   imgs: [
-    "https://i.ibb.co/Z1RWDBzx/Fn-B-Fast-Food-main.png",
-    "https://i.ibb.co/wrhfWzgx/Fn-B-Fast-Food-main1.png"
+    "assets/img/Z1RWDBzx-Fn-B-Fast-Food-main.webp",
+    "assets/img/wrhfWzgx-Fn-B-Fast-Food-main1.webp"
   ],
   price: 0,
   color: "#d7191f",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/nq3Xjn9R/Fn-B-Fast-Food-brand.png",
+    hero: "assets/img/nq3Xjn9R-Fn-B-Fast-Food-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/zVWNkLfb/Fn-B-Fast-Food-outer.png",
-      inner: "https://i.ibb.co/qM129twj/Fn-B-Fast-Food-inner.png",
-      portrait: "https://i.ibb.co/qM129twj/Fn-B-Fast-Food-inner.png",
-      seated: "https://i.ibb.co/qM129twj/Fn-B-Fast-Food-inner.png",
-      standing: "https://i.ibb.co/XrRdstpH/Fn-B-Fast-Food-system.png",
-      durability: "https://i.ibb.co/nq3Xjn9R/Fn-B-Fast-Food-brand.png",
+      outer: "assets/img/zVWNkLfb-Fn-B-Fast-Food-outer.webp",
+      inner: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp",
+      portrait: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp",
+      seated: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp",
+      standing: "assets/img/XrRdstpH-Fn-B-Fast-Food-system.webp",
+      durability: "assets/img/nq3Xjn9R-Fn-B-Fast-Food-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Seoul One thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner món nóng, thực đơn mì cay và danh sách chi nhánh trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Fiery red with sunny yellow, used the same way on every screen",
         text: "The identity grows from the cheerful Seoul One mascot: bright red for heat and appetite, yellow for fun and energy, and a warm cream base so food photos stay in focus. One bold type system keeps dish names and prices readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/XrRdstpH/Fn-B-Fast-Food-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/XrRdstpH-Fn-B-Fast-Food-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Hero dish on the first screen" },
               { k: "Result", v: "Appetite built right away" }
             ],
-            img: "https://i.ibb.co/nq3Xjn9R/Fn-B-Fast-Food-brand.png"
+            img: "assets/img/nq3Xjn9R-Fn-B-Fast-Food-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Search and quick categories" },
               { k: "Result", v: "Faster to find a dish" }
             ],
-            img: "https://i.ibb.co/zVWNkLfb/Fn-B-Fast-Food-outer.png"
+            img: "assets/img/zVWNkLfb-Fn-B-Fast-Food-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards with prices" },
               { k: "Result", v: "More appetizing, easier to scan" }
             ],
-            img: "https://i.ibb.co/qM129twj/Fn-B-Fast-Food-inner.png"
+            img: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Search for a dish, or order and call a branch" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/wrhfWzgx/Fn-B-Fast-Food-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/wrhfWzgx-Fn-B-Fast-Food-main1.webp", alt: "Final result" }
         ]
       }
     ],

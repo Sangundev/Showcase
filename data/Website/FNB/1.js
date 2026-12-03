@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-fnb-1",
   name: "666 - Bottled Water Website",
   imgs: [
-    "https://i.ibb.co/hRXc0xcx/Fn-B-Bottled-Beverages-main.png",
-    "https://i.ibb.co/gbc9L10c/Fn-B-Bottled-Beverages-main1.png"
+    "assets/img/hRXc0xcx-Fn-B-Bottled-Beverages-main.webp",
+    "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp"
   ],
   price: 0,
   color: "#d9262c",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png",
+    hero: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/XZgSC6Rc/Fn-B-Bottled-Beverages-outer.png",
-      inner: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png",
-      portrait: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png",
-      seated: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png",
-      standing: "https://i.ibb.co/KxMYBJ3F/Fn-B-Bottled-Beverages-system.png",
-      durability: "https://i.ibb.co/J0Vwv4s/Fn-B-Bottled-Beverages-brand.png",
+      outer: "assets/img/XZgSC6Rc-Fn-B-Bottled-Beverages-outer.webp",
+      inner: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
+      portrait: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
+      seated: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
+      standing: "assets/img/KxMYBJ3F-Fn-B-Bottled-Beverages-system.webp",
+      durability: "assets/img/J0Vwv4s-Fn-B-Bottled-Beverages-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website 666 thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner nước tinh khiết, danh sách sản phẩm theo dung tích và giới thiệu công ty trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Fresh blue with a bold red, used the same way on every screen",
         text: "The identity builds on the red 666 logo with its yellow flower. Blue shades bring the feeling of clean water, and red is kept for the logo and the order buttons. One simple type system keeps product names and prices readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/KxMYBJ3F/Fn-B-Bottled-Beverages-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/KxMYBJ3F-Fn-B-Bottled-Beverages-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Banner with message on the first screen" },
               { k: "Result", v: "Trust built from the first look" }
             ],
-            img: "https://i.ibb.co/gbc9L10c/Fn-B-Bottled-Beverages-main1.png"
+            img: "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Groups by size with price and button" },
               { k: "Result", v: "Easier to compare and order" }
             ],
-            img: "https://i.ibb.co/jk96LpXb/Fn-B-Bottled-Beverages-innner.png"
+            img: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Product plus real-life photos" },
               { k: "Result", v: "A friendlier, more trusted brand" }
             ],
-            img: "https://i.ibb.co/hRXc0xcx/Fn-B-Bottled-Beverages-main.png"
+            img: "assets/img/hRXc0xcx-Fn-B-Bottled-Beverages-main.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a bottle size, or order and call the hotline" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/gbc9L10c/Fn-B-Bottled-Beverages-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp", alt: "Final result" }
         ]
       }
     ],

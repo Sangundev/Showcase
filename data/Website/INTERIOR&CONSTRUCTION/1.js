@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-interior-1",
   name: "Danboo Decor - Interior Design Website",
   imgs: [
-    "https://i.ibb.co/27mwkY1Q/INTERIOR-CONSTRUCTION-Interior-main.png",
-    "https://i.ibb.co/G4xMRtMQ/INTERIOR-CONSTRUCTION-Interior-main1.png"
+    "assets/img/27mwkY1Q-INTERIOR-CONSTRUCTION-Interior-main.webp",
+    "assets/img/G4xMRtMQ-INTERIOR-CONSTRUCTION-Interior-main1.webp"
   ],
   price: 0,
   color: "#0b3a6e",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/ksHZyBcQ/INTERIOR-CONSTRUCTION-Interior-brand.png",
+    hero: "assets/img/ksHZyBcQ-INTERIOR-CONSTRUCTION-Interior-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/CpvyyC5X/INTERIOR-CONSTRUCTION-Interior-outer.png",
-      inner: "https://i.ibb.co/WCD5Qkg/INTERIOR-CONSTRUCTION-Interior-inner.png",
-      portrait: "https://i.ibb.co/WCD5Qkg/INTERIOR-CONSTRUCTION-Interior-inner.png",
-      seated: "https://i.ibb.co/WCD5Qkg/INTERIOR-CONSTRUCTION-Interior-inner.png",
-      standing: "https://i.ibb.co/VcYXtttC/INTERIOR-CONSTRUCTION-Interior-system.png",
-      durability: "https://i.ibb.co/27mwkY1Q/INTERIOR-CONSTRUCTION-Interior-main.png",
+      outer: "assets/img/CpvyyC5X-INTERIOR-CONSTRUCTION-Interior-outer.webp",
+      inner: "assets/img/WCD5Qkg-INTERIOR-CONSTRUCTION-Interior-inner.webp",
+      portrait: "assets/img/WCD5Qkg-INTERIOR-CONSTRUCTION-Interior-inner.webp",
+      seated: "assets/img/WCD5Qkg-INTERIOR-CONSTRUCTION-Interior-inner.webp",
+      standing: "assets/img/VcYXtttC-INTERIOR-CONSTRUCTION-Interior-system.webp",
+      durability: "assets/img/ksHZyBcQ-INTERIOR-CONSTRUCTION-Interior-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Danboo Decor thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner không gian nội thất, lưới sản phẩm và phần giới thiệu trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Deep navy with a gold accent, used the same way on every screen",
         text: "The identity grows from the Danboo Decor logo: a deep navy for trust and structure, a warm gold accent for a refined touch, and a white base so photos of interiors stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/VcYXtttC/INTERIOR-CONSTRUCTION-Interior-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/VcYXtttC-INTERIOR-CONSTRUCTION-Interior-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real interior photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/ksHZyBcQ/INTERIOR-CONSTRUCTION-Interior-brand.png"
+            img: "assets/img/ksHZyBcQ-INTERIOR-CONSTRUCTION-Interior-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One photo card per product" },
               { k: "Result", v: "Faster to find the right style" }
             ],
-            img: "https://i.ibb.co/WCD5Qkg/INTERIOR-CONSTRUCTION-Interior-inner.png"
+            img: "assets/img/WCD5Qkg-INTERIOR-CONSTRUCTION-Interior-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with one button" },
               { k: "Result", v: "Clear message, more contact" }
             ],
-            img: "https://i.ibb.co/CpvyyC5X/INTERIOR-CONSTRUCTION-Interior-outer.png"
+            img: "assets/img/CpvyyC5X-INTERIOR-CONSTRUCTION-Interior-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the work, then ask for a consultation" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/G4xMRtMQ/INTERIOR-CONSTRUCTION-Interior-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/G4xMRtMQ-INTERIOR-CONSTRUCTION-Interior-main1.webp", alt: "Final result" }
         ]
       }
     ],

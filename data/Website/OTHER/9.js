@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-9",
   name: "AZ Elevator - Home Elevator Website",
   imgs: [
-    "https://i.ibb.co/tMWR0jh8/Other-fields-elevator-main.png",
-    "https://i.ibb.co/dwG8jqbk/Other-fields-elevator-main1.png"
+    "assets/img/tMWR0jh8-Other-fields-elevator-main.webp",
+    "assets/img/dwG8jqbk-Other-fields-elevator-main1.webp"
   ],
   price: 0,
   color: "#d62828",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/qMS8p1F8/Other-fields-elevator-brand.png",
+    hero: "assets/img/qMS8p1F8-Other-fields-elevator-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/7t4hkpxP/Other-fields-elevator-outer.png",
-      inner: "https://i.ibb.co/RptjhG1m/Other-fields-elevator-inner.png",
-      portrait: "https://i.ibb.co/RptjhG1m/Other-fields-elevator-inner.png",
-      seated: "https://i.ibb.co/RptjhG1m/Other-fields-elevator-inner.png",
-      standing: "https://i.ibb.co/x87T67D6/Other-fields-elevator-system.png",
-      durability: "https://i.ibb.co/tMWR0jh8/Other-fields-elevator-main.png",
+      outer: "assets/img/7t4hkpxP-Other-fields-elevator-outer.webp",
+      inner: "assets/img/RptjhG1m-Other-fields-elevator-inner.webp",
+      portrait: "assets/img/RptjhG1m-Other-fields-elevator-inner.webp",
+      seated: "assets/img/RptjhG1m-Other-fields-elevator-inner.webp",
+      standing: "assets/img/x87T67D6-Other-fields-elevator-system.webp",
+      durability: "assets/img/qMS8p1F8-Other-fields-elevator-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website AZ Elevator thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner thang máy, lý do chọn chúng tôi và thiết bị nhập khẩu trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Confident red with calm grays, used the same way on every screen",
         text: "The identity grows from the AZ logo: a confident red for energy and precision, calm grays for a modern, technical feeling, and a white base so photos of elevators and interiors stay in focus. One clear type system keeps headings and technical points easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/x87T67D6/Other-fields-elevator-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/x87T67D6-Other-fields-elevator-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real elevator photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/qMS8p1F8/Other-fields-elevator-brand.png"
+            img: "assets/img/qMS8p1F8-Other-fields-elevator-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short blocks with icons and photos" },
               { k: "Result", v: "Easier to understand and trust" }
             ],
-            img: "https://i.ibb.co/RptjhG1m/Other-fields-elevator-inner.png"
+            img: "assets/img/RptjhG1m-Other-fields-elevator-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with a strong title" },
               { k: "Result", v: "Clear message, more contact" }
             ],
-            img: "https://i.ibb.co/7t4hkpxP/Other-fields-elevator-outer.png"
+            img: "assets/img/7t4hkpxP-Other-fields-elevator-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Learn the strengths, then contact for advice" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/dwG8jqbk/Other-fields-elevator-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/dwG8jqbk-Other-fields-elevator-main1.webp", alt: "Final result" }
         ]
       }
     ],

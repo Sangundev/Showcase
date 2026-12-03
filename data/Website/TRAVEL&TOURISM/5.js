@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-travel-5",
   name: "Canary Logistics - Transportation Website",
   imgs: [
-    "https://i.ibb.co/nsRpFtJj/TRAVEL-TOURISM-Transportation-main.png",
-    "https://i.ibb.co/ymNBJ9pY/TRAVEL-TOURISM-Transportation-main1.png"
+    "assets/img/nsRpFtJj-TRAVEL-TOURISM-Transportation-main.webp",
+    "assets/img/ymNBJ9pY-TRAVEL-TOURISM-Transportation-main1.webp"
   ],
   price: 0,
   color: "#1f3a93",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/jnGpg5k/TRAVEL-TOURISM-Transportation-brand.png",
+    hero: "assets/img/jnGpg5k-TRAVEL-TOURISM-Transportation-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/F40FRfvb/TRAVEL-TOURISM-Transportation-outer.png",
-      inner: "https://i.ibb.co/PsTHX17R/TRAVEL-TOURISM-Transportation-inner.png",
-      portrait: "https://i.ibb.co/PsTHX17R/TRAVEL-TOURISM-Transportation-inner.png",
-      seated: "https://i.ibb.co/PsTHX17R/TRAVEL-TOURISM-Transportation-inner.png",
-      standing: "https://i.ibb.co/BHcjvSNy/TRAVEL-TOURISM-Transportation-system.png",
-      durability: "https://i.ibb.co/jnGpg5k/TRAVEL-TOURISM-Transportation-brand.png",
+      outer: "assets/img/F40FRfvb-TRAVEL-TOURISM-Transportation-outer.webp",
+      inner: "assets/img/PsTHX17R-TRAVEL-TOURISM-Transportation-inner.webp",
+      portrait: "assets/img/PsTHX17R-TRAVEL-TOURISM-Transportation-inner.webp",
+      seated: "assets/img/PsTHX17R-TRAVEL-TOURISM-Transportation-inner.webp",
+      standing: "assets/img/BHcjvSNy-TRAVEL-TOURISM-Transportation-system.webp",
+      durability: "assets/img/jnGpg5k-TRAVEL-TOURISM-Transportation-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Canary Logistics thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner cảng biển, dịch vụ vận tải và lịch sử hình thành trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Navy blue with a warm orange, used the same way on every screen",
         text: "The identity grows from the canary logo: deep navy for stability and trust, warm orange for energy and movement, and a clean white base so port photos and content stay clear. One structured type system keeps service names and numbers easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/BHcjvSNy/TRAVEL-TOURISM-Transportation-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/BHcjvSNy-TRAVEL-TOURISM-Transportation-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real port photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/jnGpg5k/TRAVEL-TOURISM-Transportation-brand.png"
+            img: "assets/img/jnGpg5k-TRAVEL-TOURISM-Transportation-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short text with a clear promise" },
               { k: "Result", v: "Easier to understand quickly" }
             ],
-            img: "https://i.ibb.co/F40FRfvb/TRAVEL-TOURISM-Transportation-outer.png"
+            img: "assets/img/F40FRfvb-TRAVEL-TOURISM-Transportation-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Cards and a timeline" },
               { k: "Result", v: "More credible, easier to scan" }
             ],
-            img: "https://i.ibb.co/PsTHX17R/TRAVEL-TOURISM-Transportation-inner.png"
+            img: "assets/img/PsTHX17R-TRAVEL-TOURISM-Transportation-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Understand the services, then contact the team" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/ymNBJ9pY/TRAVEL-TOURISM-Transportation-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/ymNBJ9pY-TRAVEL-TOURISM-Transportation-main1.webp", alt: "Final result" }
         ]
       }
     ],

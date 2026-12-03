@@ -10,16 +10,17 @@
     const abs = new URL(u, document.baseURI).href;
     // File cùng domain / localhost: proxy không đọc được, giữ nguyên. Chỉ ảnh public ở host ngoài (ibb.co...) mới qua proxy.
     if (new URL(abs).origin === location.origin) return abs;
+    if (/\.webp(\?|$)/i.test(abs)) return abs; // ảnh đã tối ưu sẵn: bỏ qua proxy
     // Có h: cắt đúng khung từ mép trên. Không có h: chỉ thu nhỏ theo bề rộng, không cắt, không phóng to.
     const size = h ? `&w=${w}&h=${h}&fit=cover&a=top` : `&w=${w}&we`;
-    return `https://wsrv.nl/?url=${encodeURIComponent(abs)}${size}&output=webp&q=80`;
+    return `https://wsrv.nl/?url=${encodeURIComponent(abs)}${size}&output=webp&q=72`;
   }
   const slimInner = (u) => slim(u, 1600, 1125); // khung màn trong
   const slimTall = (u) => slim(u, 1125, 1600); // portrait / seated (sau khi xoay)
   const slimOuter = (u) => slim(u, 900, 1580); // màn ngoài (vùng ảnh tỉ lệ ~0.57)
   const slimWide = (u) => slim(u, 1600); // ảnh dựng đứng: giữ nguyên tỉ lệ, chỉ thu nhỏ
   let pushed = false; // true nếu popup này đã thêm một mục vào lịch sử trình duyệt
-
+ 
   function close(fromPop) {
     if (!box) return;
     box.classList.remove("show");
@@ -107,7 +108,7 @@
     });
     let next = 0;
     const worker = async () => {
-      while (next < urls.length) await loadImg(urls[next++]);
+      while (next < urls.length && !box) await loadImg(urls[next++]);
     };
     const c = navigator.connection;
     if (matchMedia("(max-width: 900px)").matches || (c && c.effectiveType && c.effectiveType !== "4g")) return;

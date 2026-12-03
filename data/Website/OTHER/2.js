@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-2",
   name: "HP HOME - Rental Room Website",
   imgs: [
-    "https://i.ibb.co/S7d4nWW0/Other-fields-Rental-room-main.png",
-    "https://i.ibb.co/XZhYvtdD/i-Phone-Duo-Mockup.png"
+    "assets/img/S7d4nWW0-Other-fields-Rental-room-main.webp",
+    "assets/img/XZhYvtdD-i-Phone-Duo-Mockup.webp"
   ],
   price: 0,
   color: "#2b2b2b",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/S7d4nWW0/Other-fields-Rental-room-main.png",
+    hero: "assets/img/S7d4nWW0-Other-fields-Rental-room-main.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/tpHKvh3h/Other-fields-Rental-room-outer.png",
-      inner: "https://i.ibb.co/xKfn5HXJ/Other-fields-Rental-room-inner.png",
-      portrait: "https://i.ibb.co/xKfn5HXJ/Other-fields-Rental-room-inner.png",
-      seated: "https://i.ibb.co/xKfn5HXJ/Other-fields-Rental-room-inner.png",
-      standing: "https://i.ibb.co/ymTLpnR6/Other-fields-Rental-room-system.png",
-      durability: "https://i.ibb.co/S7d4nWW0/Other-fields-Rental-room-main.png",
+      outer: "assets/img/tpHKvh3h-Other-fields-Rental-room-outer.webp",
+      inner: "assets/img/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
+      portrait: "assets/img/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
+      seated: "assets/img/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
+      standing: "assets/img/ymTLpnR6-Other-fields-Rental-room-system.webp",
+      durability: "assets/img/Zz1gtxP8-Other-fields-Rental-room-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website HP HOME thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: giới thiệu HP HOME, các loại phòng và những con số ấn tượng trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Charcoal and soft gray with a warm yellow accent, used the same way on every screen",
         text: "The identity grows from the HP HOME logo: charcoal for stability and trust, soft grays for a calm, modern feel, and a warm yellow accent borrowed from the team's space for highlights. One clean type system keeps room names and numbers easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/ymTLpnR6/Other-fields-Rental-room-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/ymTLpnR6-Other-fields-Rental-room-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short text with a real team photo" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/tpHKvh3h/Other-fields-Rental-room-outer.png"
+            img: "assets/img/tpHKvh3h-Other-fields-Rental-room-outer.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One card per room type" },
               { k: "Result", v: "Faster to choose a room" }
             ],
-            img: "https://i.ibb.co/xKfn5HXJ/Other-fields-Rental-room-inner.png"
+            img: "assets/img/xKfn5HXJ-Other-fields-Rental-room-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Numbers and real feedback" },
               { k: "Result", v: "More credible, easier to decide" }
             ],
-            img: "https://i.ibb.co/XZhYvtdD/i-Phone-Duo-Mockup.png"
+            img: "assets/img/XZhYvtdD-i-Phone-Duo-Mockup.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a room type, then contact the team" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/XZhYvtdD/i-Phone-Duo-Mockup.png", alt: "Final result" }
+          { type: "image", src: "assets/img/XZhYvtdD-i-Phone-Duo-Mockup.webp", alt: "Final result" }
         ]
       }
     ],

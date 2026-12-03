@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-retail-2",
   name: "DKTechs - Technology Retail Website",
   imgs: [
-    "https://i.ibb.co/Fbm3BhzG/RETAIL-Electronics-Technology-main.png",
-    "https://i.ibb.co/TDSh1XRh/RETAIL-Electronics-Technology-main1.png"
+    "assets/img/Fbm3BhzG-RETAIL-Electronics-Technology-main.webp",
+    "assets/img/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp"
   ],
   price: 0,
   color: "#1f5fd1",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/XvR80w5/RETAIL-Fashion-accessories-brand.png",
+    hero: "assets/img/XvR80w5-RETAIL-Fashion-accessories-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/PvZZk6y5/RETAIL-Fashion-accessories-outer.png",
-      inner: "https://i.ibb.co/cSMFwFt3/RETAIL-Electronics-Technology-inner.png",
-      portrait: "https://i.ibb.co/cSMFwFt3/RETAIL-Electronics-Technology-inner.png",
-      seated: "https://i.ibb.co/cSMFwFt3/RETAIL-Electronics-Technology-inner.png",
-      standing: "https://i.ibb.co/NgHgT2hw/RETAIL-Electronics-Technology-system.png",
-      durability: "https://i.ibb.co/XvR80w5/RETAIL-Fashion-accessories-brand.png",
+      outer: "assets/img/PvZZk6y5-RETAIL-Fashion-accessories-outer.webp",
+      inner: "assets/img/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
+      portrait: "assets/img/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
+      seated: "assets/img/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
+      standing: "assets/img/NgHgT2hw-RETAIL-Electronics-Technology-system.webp",
+      durability: "assets/img/XvR80w5-RETAIL-Fashion-accessories-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website DKTechs thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner khuyến mãi, danh mục thiết bị và các cam kết dịch vụ trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Technology blue with orange accents, used the same way on every screen",
         text: "The identity is built around a strong blue for trust and technology, with orange accents to highlight offers and actions. A bold logo mark and one clear type system keep headings and product text readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/NgHgT2hw/RETAIL-Electronics-Technology-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/NgHgT2hw-RETAIL-Electronics-Technology-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Promo banner and categories on the first screen" },
               { k: "Result", v: "Offers and groups seen right away" }
             ],
-            img: "https://i.ibb.co/Fbm3BhzG/RETAIL-Electronics-Technology-main.png"
+            img: "assets/img/Fbm3BhzG-RETAIL-Electronics-Technology-main.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Groups with icons and short names" },
               { k: "Result", v: "Easier to browse by need" }
             ],
-            img: "https://i.ibb.co/TDSh1XRh/RETAIL-Electronics-Technology-main1.png"
+            img: "assets/img/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Four promises on the home page" },
               { k: "Result", v: "More trust for new customers" }
             ],
-            img: "https://i.ibb.co/XvR80w5/RETAIL-Fashion-accessories-brand.png"
+            img: "assets/img/XvR80w5-RETAIL-Fashion-accessories-brand.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Browse by category, or order and consult by hotline" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/TDSh1XRh/RETAIL-Electronics-Technology-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp", alt: "Final result" }
         ]
       }
     ],

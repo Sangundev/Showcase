@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-beauty-1",
   name: "Hương Nhã Spa - Beauty Spa Website",
   imgs: [
-    "https://i.ibb.co/BHChNxmZ/BEAUTY-WELLNESS-spa-main.png",
-    "https://i.ibb.co/j9D7zn0d/BEAUTY-WELLNESS-spa-main1.png"
+    "assets/img/BHChNxmZ-BEAUTY-WELLNESS-spa-main.webp",
+    "assets/img/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp"
   ],
   price: 0,
   color: "#b98a62",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/jvcxYNwV/BEAUTY-WELLNESS-spa-brand.png",
+    hero: "assets/img/jvcxYNwV-BEAUTY-WELLNESS-spa-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/5W02rqsx/BEAUTY-WELLNESS-spa-outer.png",
-      inner: "https://i.ibb.co/Kz3xsHck/BEAUTY-WELLNESS-spa-inner.png",
-      portrait: "https://i.ibb.co/Kz3xsHck/BEAUTY-WELLNESS-spa-inner.png",
-      seated: "https://i.ibb.co/Kz3xsHck/BEAUTY-WELLNESS-spa-inner.png",
-      standing: "https://i.ibb.co/PGpZf9D5/BEAUTY-WELLNESS-spa-system.png",
-      durability: "https://i.ibb.co/jvcxYNwV/BEAUTY-WELLNESS-spa-brand.png",
+      outer: "assets/img/5W02rqsx-BEAUTY-WELLNESS-spa-outer.webp",
+      inner: "assets/img/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
+      portrait: "assets/img/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
+      seated: "assets/img/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
+      standing: "assets/img/PGpZf9D5-BEAUTY-WELLNESS-spa-system.webp",
+      durability: "assets/img/jvcxYNwV-BEAUTY-WELLNESS-spa-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Hương Nhã Spa thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner ưu đãi, dịch vụ nổi bật và hình ảnh không gian spa trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Warm beige and bronze gold, used the same way on every screen",
         text: "The identity grows from the gold HN logo: soft beige and cream for calm, bronze gold for elegance. One refined type system keeps service names and descriptions readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/PGpZf9D5/BEAUTY-WELLNESS-spa-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/PGpZf9D5-BEAUTY-WELLNESS-spa-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Offer banner on the first screen" },
               { k: "Result", v: "The mood and the offer are clear" }
             ],
-            img: "https://i.ibb.co/j9D7zn0d/BEAUTY-WELLNESS-spa-main1.png"
+            img: "assets/img/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Arch frames with photos and names" },
               { k: "Result", v: "Easier to scan and choose" }
             ],
-            img: "https://i.ibb.co/5W02rqsx/BEAUTY-WELLNESS-spa-outer.png"
+            img: "assets/img/5W02rqsx-BEAUTY-WELLNESS-spa-outer.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real photos of the spa" },
               { k: "Result", v: "More trust for new guests" }
             ],
-            img: "https://i.ibb.co/Kz3xsHck/BEAUTY-WELLNESS-spa-inner.png"
+            img: "assets/img/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Browse services, or book a treatment" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/j9D7zn0d/BEAUTY-WELLNESS-spa-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp", alt: "Final result" }
         ]
       }
     ],

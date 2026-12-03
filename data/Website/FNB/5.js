@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-fnb-5",
   name: "Gia Khang - Coffee & Tea Website",
   imgs: [
-    "https://i.ibb.co/ZpS7wHkK/Fn-B-coffee-main.png",
-    "https://i.ibb.co/5xvQVKzz/Fn-B-coffee-main1.png"
+    "assets/img/ZpS7wHkK-Fn-B-coffee-main.webp",
+    "assets/img/5xvQVKzz-Fn-B-coffee-main1.webp"
   ],
   price: 0,
   color: "#8a3b1f",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/FbqDqY0B/Fn-B-coffee-brand.png",
+    hero: "assets/img/FbqDqY0B-Fn-B-coffee-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/qFMvKp40/Fn-B-coffee-outer.png",
-      inner: "https://i.ibb.co/jZHPqJBQ/Fn-B-coffee-inner.png",
-      portrait: "https://i.ibb.co/jZHPqJBQ/Fn-B-coffee-inner.png",
-      seated: "https://i.ibb.co/jZHPqJBQ/Fn-B-coffee-inner.png",
-      standing: "https://i.ibb.co/wFPCqtKX/Fn-B-coffee-system.png",
-      durability: "https://i.ibb.co/FbqDqY0B/Fn-B-coffee-brand.png",
+      outer: "assets/img/qFMvKp40-Fn-B-coffee-outer.webp",
+      inner: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp",
+      portrait: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp",
+      seated: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp",
+      standing: "assets/img/wFPCqtKX-Fn-B-coffee-system.webp",
+      durability: "assets/img/FbqDqY0B-Fn-B-coffee-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Gia Khang Coffee & Tea thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner chào mừng, thực đơn có hình món và không gian quán trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Coffee brown with a warm red, used the same way on every screen",
         text: "The identity grows from the round Gia Khang sign: deep brown for coffee and comfort, warm red for energy and offers, and a soft cream base so drink photos stay in focus. One clear type system keeps drink names and prices readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/wFPCqtKX/Fn-B-coffee-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/wFPCqtKX-Fn-B-coffee-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Offer on the first screen" },
               { k: "Result", v: "Interest built right away" }
             ],
-            img: "https://i.ibb.co/FbqDqY0B/Fn-B-coffee-brand.png"
+            img: "assets/img/FbqDqY0B-Fn-B-coffee-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards with prices" },
               { k: "Result", v: "More appetizing, easier to scan" }
             ],
-            img: "https://i.ibb.co/jZHPqJBQ/Fn-B-coffee-inner.png"
+            img: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A gallery with carousel" },
               { k: "Result", v: "Stronger reason to visit" }
             ],
-            img: "https://i.ibb.co/qFMvKp40/Fn-B-coffee-outer.png"
+            img: "assets/img/qFMvKp40-Fn-B-coffee-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a drink, or visit the shop" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/5xvQVKzz/Fn-B-coffee-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/5xvQVKzz-Fn-B-coffee-main1.webp", alt: "Final result" }
         ]
       }
     ],

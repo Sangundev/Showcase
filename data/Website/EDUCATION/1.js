@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-education-1",
   name: "Happy Flower - Preschool Website",
   imgs: [
-    "https://i.ibb.co/7dDMrhTN/EDUCATION-Preschool-main.png",
-    "https://i.ibb.co/0jNk20Z7/EDUCATION-Preschool-main1.png"
+    "assets/img/7dDMrhTN-EDUCATION-Preschool-main.webp",
+    "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp"
   ],
   price: 0,
   color: "#f58634",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/gF6m6YBg/EDUCATION-Preschool-brand.png",
+    hero: "assets/img/gF6m6YBg-EDUCATION-Preschool-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/4nvY4ryF/EDUCATION-Preschool-outer.png",
-      inner: "https://i.ibb.co/rR6Nqtws/EDUCATION-Skills-training-inner.png",
-      portrait: "https://i.ibb.co/rR6Nqtws/EDUCATION-Skills-training-inner.png",
-      seated: "https://i.ibb.co/rR6Nqtws/EDUCATION-Skills-training-inner.png",
-      standing: "https://i.ibb.co/8gXsCjjY/EDUCATION-Preschool-system.png",
-      durability: "https://i.ibb.co/gF6m6YBg/EDUCATION-Preschool-brand.png",
+      outer: "assets/img/4nvY4ryF-EDUCATION-Preschool-outer.webp",
+      inner: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
+      portrait: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
+      seated: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
+      standing: "assets/img/8gXsCjjY-EDUCATION-Preschool-system.webp",
+      durability: "assets/img/gF6m6YBg-EDUCATION-Preschool-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Happy Flower thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner Open Day, tin tức và sự kiện của trường trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Orange, pink and green from the flower logo, used the same way on every screen",
         text: "The identity grows from the Happy Flower logo: warm orange for energy, bright pink for fun and fresh green for growth. One friendly type system keeps headings and news text easy for parents to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/8gXsCjjY/EDUCATION-Preschool-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/8gXsCjjY-EDUCATION-Preschool-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Open Day banner on the first screen" },
               { k: "Result", v: "Easier to notice and register" }
             ],
-            img: "https://i.ibb.co/0jNk20Z7/EDUCATION-Preschool-main1.png"
+            img: "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards with short titles" },
               { k: "Result", v: "More lively, easier to scan" }
             ],
-            img: "https://i.ibb.co/rR6Nqtws/EDUCATION-Skills-training-inner.png"
+            img: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real photos of the children" },
               { k: "Result", v: "More trust for new parents" }
             ],
-            img: "https://i.ibb.co/7dDMrhTN/EDUCATION-Preschool-main.png"
+            img: "assets/img/7dDMrhTN-EDUCATION-Preschool-main.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Register for Open Day, or call the school" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/0jNk20Z7/EDUCATION-Preschool-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp", alt: "Final result" }
         ]
       }
     ],

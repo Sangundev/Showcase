@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-education-2",
   name: "Anish TOEIC - Skills Training Website",
   imgs: [
-    "https://i.ibb.co/WWmM8jZX/EDUCATION-Preschool-main.png",
-    "https://i.ibb.co/Ps1DKMQJ/EDUCATION-Skills-training-main1.png"
+    "assets/img/WWmM8jZX-EDUCATION-Preschool-main.webp",
+    "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp"
   ],
   price: 0,
   color: "#1f4e9c",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/BVCSt9KN/EDUCATION-Preschool-brand.png",
+    hero: "assets/img/BVCSt9KN-EDUCATION-Preschool-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/tPN83TSf/EDUCATION-Skills-training-outer.png",
-      inner: "https://i.ibb.co/jZ4CG1f4/EDUCATION-Skills-training-inner.png",
-      portrait: "https://i.ibb.co/jZ4CG1f4/EDUCATION-Skills-training-inner.png",
-      seated: "https://i.ibb.co/jZ4CG1f4/EDUCATION-Skills-training-inner.png",
-      standing: "https://i.ibb.co/FLv7FQ1C/EDUCATION-Skills-training-system.png",
-      durability: "https://i.ibb.co/BVCSt9KN/EDUCATION-Preschool-brand.png",
+      outer: "assets/img/tPN83TSf-EDUCATION-Skills-training-outer.webp",
+      inner: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
+      portrait: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
+      seated: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
+      standing: "assets/img/FLv7FQ1C-EDUCATION-Skills-training-system.webp",
+      durability: "assets/img/BVCSt9KN-EDUCATION-Preschool-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Anish TOEIC thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner khóa học, các bước luyện tập và thư viện tài liệu trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Trusted blue with energetic orange, used the same way on every screen",
         text: "The identity grows from the Anish TOEIC logo: a strong blue for trust and study, and orange for energy and action. One clear type system keeps headings and course information easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/FLv7FQ1C/EDUCATION-Skills-training-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/FLv7FQ1C-EDUCATION-Skills-training-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Course banner on the first screen" },
               { k: "Result", v: "The offer is clear right away" }
             ],
-            img: "https://i.ibb.co/Ps1DKMQJ/EDUCATION-Skills-training-main1.png"
+            img: "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short cards with icons" },
               { k: "Result", v: "Easier to scan and understand" }
             ],
-            img: "https://i.ibb.co/jZ4CG1f4/EDUCATION-Skills-training-inner.png"
+            img: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real photos of classes" },
               { k: "Result", v: "More trust for new learners" }
             ],
-            img: "https://i.ibb.co/tPN83TSf/EDUCATION-Skills-training-outer.png"
+            img: "assets/img/tPN83TSf-EDUCATION-Skills-training-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Sign up for a course, or browse study documents" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/Ps1DKMQJ/EDUCATION-Skills-training-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp", alt: "Final result" }
         ]
       }
     ],

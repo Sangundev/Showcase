@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-design-build-1",
   name: "Nguyễn Lê Architecture - Design & Build Website",
   imgs: [
-    "https://i.ibb.co/DDfdGL8J/INTERIOR-CONSTRUCTION-design-buil-main.png",
-    "https://i.ibb.co/DDcg7bkk/INTERIOR-CONSTRUCTION-design-buil-main1.png"
+    "assets/img/DDfdGL8J-INTERIOR-CONSTRUCTION-design-buil-main.webp",
+    "assets/img/DDcg7bkk-INTERIOR-CONSTRUCTION-design-buil-main1.webp"
   ],
   price: 0,
   color: "#c8794f",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/jkpdKZ9K/INTERIOR-CONSTRUCTION-design-buil-brand.png",
+    hero: "assets/img/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/LzGLTLv1/INTERIOR-CONSTRUCTION-design-buil-outer.png",
-      inner: "https://i.ibb.co/v6bgWdSV/INTERIOR-CONSTRUCTION-design-buil-inner.png",
-      portrait: "https://i.ibb.co/v6bgWdSV/INTERIOR-CONSTRUCTION-design-buil-inner.png",
-      seated: "https://i.ibb.co/v6bgWdSV/INTERIOR-CONSTRUCTION-design-buil-inner.png",
-      standing: "https://i.ibb.co/qY2W1mGX/INTERIOR-CONSTRUCTION-design-buil-system.png",
-      durability: "https://i.ibb.co/DDfdGL8J/INTERIOR-CONSTRUCTION-design-buil-main.png",
+      outer: "assets/img/LzGLTLv1-INTERIOR-CONSTRUCTION-design-buil-outer.webp",
+      inner: "assets/img/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
+      portrait: "assets/img/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
+      seated: "assets/img/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
+      standing: "assets/img/qY2W1mGX-INTERIOR-CONSTRUCTION-design-buil-system.webp",
+      durability: "assets/img/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Nguyễn Lê Architecture thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner công trình, câu chuyện thương hiệu và các hạng mục thi công trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Copper on a dark base, used the same way on every screen",
         text: "The identity grows from the logo: a warm copper for a premium, crafted feeling, a dark base for depth and focus, and soft peach tints for supporting areas. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/qY2W1mGX/INTERIOR-CONSTRUCTION-design-buil-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/qY2W1mGX-INTERIOR-CONSTRUCTION-design-buil-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real building photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/jkpdKZ9K/INTERIOR-CONSTRUCTION-design-buil-brand.png"
+            img: "assets/img/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short quote and a clear paragraph" },
               { k: "Result", v: "Clear message, easier to trust" }
             ],
-            img: "https://i.ibb.co/v6bgWdSV/INTERIOR-CONSTRUCTION-design-buil-inner.png"
+            img: "assets/img/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A clear closing section with a button" },
               { k: "Result", v: "More consultations, less searching" }
             ],
-            img: "https://i.ibb.co/LzGLTLv1/INTERIOR-CONSTRUCTION-design-buil-outer.png"
+            img: "assets/img/LzGLTLv1-INTERIOR-CONSTRUCTION-design-buil-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the work, then ask for a consultation" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/DDcg7bkk/INTERIOR-CONSTRUCTION-design-buil-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/DDcg7bkk-INTERIOR-CONSTRUCTION-design-buil-main1.webp", alt: "Final result" }
         ]
       }
     ],

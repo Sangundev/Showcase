@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-5",
   name: "Đồng Tiền Window - Aluminum & Glass Website",
   imgs: [
-    "https://i.ibb.co/zVkYVCFT/Other-fields-glass-main.png",
-    "https://i.ibb.co/BVhFT4dM/Other-fields-glass-main1.png"
+    "assets/img/zVkYVCFT-Other-fields-glass-main.webp",
+    "assets/img/BVhFT4dM-Other-fields-glass-main1.webp"
   ],
   price: 0,
   color: "#2f7bea",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/spdcbN9n/Other-fields-glass-brand.png",
+    hero: "assets/img/spdcbN9n-Other-fields-glass-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/YnXHjxJ/Other-fields-glass-outer.png",
-      inner: "https://i.ibb.co/7tKHDz2g/Other-fields-glass-inner.png",
-      portrait: "https://i.ibb.co/7tKHDz2g/Other-fields-glass-inner.png",
-      seated: "https://i.ibb.co/7tKHDz2g/Other-fields-glass-inner.png",
-      standing: "https://i.ibb.co/twW21GbS/Other-fields-glass-system.png",
-      durability: "https://i.ibb.co/zVkYVCFT/Other-fields-glass-main.png",
+      outer: "assets/img/YnXHjxJ-Other-fields-glass-outer.webp",
+      inner: "assets/img/7tKHDz2g-Other-fields-glass-inner.webp",
+      portrait: "assets/img/7tKHDz2g-Other-fields-glass-inner.webp",
+      seated: "assets/img/7tKHDz2g-Other-fields-glass-inner.webp",
+      standing: "assets/img/twW21GbS-Other-fields-glass-system.webp",
+      durability: "assets/img/spdcbN9n-Other-fields-glass-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Đồng Tiền Window thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner công trình kính, các dịch vụ chính và hạng mục thi công trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Clear blue with a soft pink accent, used the same way on every screen",
         text: "The identity grows from the ĐT logo: confident blue for trust and clean glass, a soft pink accent for friendly highlights, and a white base so photos of glass and light stay in focus. One clear type system keeps service names and numbers easy to read.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/twW21GbS/Other-fields-glass-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/twW21GbS-Other-fields-glass-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real project photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "https://i.ibb.co/spdcbN9n/Other-fields-glass-brand.png"
+            img: "assets/img/spdcbN9n-Other-fields-glass-brand.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One photo card per service" },
               { k: "Result", v: "Faster to find the right service" }
             ],
-            img: "https://i.ibb.co/7tKHDz2g/Other-fields-glass-inner.png"
+            img: "assets/img/7tKHDz2g-Other-fields-glass-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Number on every project card" },
               { k: "Result", v: "More calls, less searching" }
             ],
-            img: "https://i.ibb.co/YnXHjxJ/Other-fields-glass-outer.png"
+            img: "assets/img/YnXHjxJ-Other-fields-glass-outer.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a service, then call for a quote" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/BVhFT4dM/Other-fields-glass-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/BVhFT4dM-Other-fields-glass-main1.webp", alt: "Final result" }
         ]
       }
     ],

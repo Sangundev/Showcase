@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-beauty-3",
   name: "Cao Nail Studio - Nail Salon Website",
   imgs: [
-    "https://i.ibb.co/F4Kp36R9/BEAUTY-WELLNESS-Nail-main.png",
-    "https://i.ibb.co/35fMqvQ0/BEAUTY-WELLNESS-Nail-main1.png"
+    "assets/img/F4Kp36R9-BEAUTY-WELLNESS-Nail-main.webp",
+    "assets/img/35fMqvQ0-BEAUTY-WELLNESS-Nail-main1.webp"
   ],
   price: 0,
   color: "#8c8c8c",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "https://i.ibb.co/QjYmryJC/BEAUTY-WELLNESS-Nail-brand.png",
+    hero: "assets/img/QjYmryJC-BEAUTY-WELLNESS-Nail-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/F4HzFsQX/BEAUTY-WELLNESS-Nail-outer.png",
-      inner: "https://i.ibb.co/4ZH0wrvC/BEAUTY-WELLNESS-Nail-inner.png",
-      portrait: "https://i.ibb.co/4ZH0wrvC/BEAUTY-WELLNESS-Nail-inner.png",
-      seated: "https://i.ibb.co/4ZH0wrvC/BEAUTY-WELLNESS-Nail-inner.png",
-      standing: "https://i.ibb.co/67z1KjLr/BEAUTY-WELLNESS-Nail-system.png",
-      durability: "https://i.ibb.co/QjYmryJC/BEAUTY-WELLNESS-Nail-brand.png",
+      outer: "assets/img/F4HzFsQX-BEAUTY-WELLNESS-Nail-outer.webp",
+      inner: "assets/img/4ZH0wrvC-BEAUTY-WELLNESS-Nail-inner.webp",
+      portrait: "assets/img/4ZH0wrvC-BEAUTY-WELLNESS-Nail-inner.webp",
+      seated: "assets/img/4ZH0wrvC-BEAUTY-WELLNESS-Nail-inner.webp",
+      standing: "assets/img/67z1KjLr-BEAUTY-WELLNESS-Nail-system.webp",
+      durability: "assets/img/QjYmryJC-BEAUTY-WELLNESS-Nail-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Cao Nail Studio thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: lời chào thương hiệu, bộ sưu tập mẫu nail và bảng dịch vụ trong một màn hình.",
@@ -99,7 +99,7 @@ window.PRODUCTS.push({
         title: "Black, white and soft grey, used the same way on every screen",
         text: "The identity grows from the bold CAO logo: strong black type, a neutral grey palette for a clean look and plenty of white space so the nail photos stay the hero. One simple type system keeps headings and service text readable.",
         blocks: [
-          { type: "image", src: "https://i.ibb.co/67z1KjLr/BEAUTY-WELLNESS-Nail-system.png", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/67z1KjLr-BEAUTY-WELLNESS-Nail-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -127,7 +127,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Welcome block on the first screen" },
               { k: "Result", v: "The style is clear right away" }
             ],
-            img: "https://i.ibb.co/F4HzFsQX/BEAUTY-WELLNESS-Nail-outer.png"
+            img: "assets/img/F4HzFsQX-BEAUTY-WELLNESS-Nail-outer.webp"
           },
           {
             type: "module",
@@ -139,7 +139,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo grid with short names" },
               { k: "Result", v: "Easier to choose a design" }
             ],
-            img: "https://i.ibb.co/4ZH0wrvC/BEAUTY-WELLNESS-Nail-inner.png"
+            img: "assets/img/4ZH0wrvC-BEAUTY-WELLNESS-Nail-inner.webp"
           },
           {
             type: "module",
@@ -151,7 +151,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real photos of the work" },
               { k: "Result", v: "More trust for new customers" }
             ],
-            img: "https://i.ibb.co/QjYmryJC/BEAUTY-WELLNESS-Nail-brand.png"
+            img: "assets/img/QjYmryJC-BEAUTY-WELLNESS-Nail-brand.webp"
           }
         ]
       },
@@ -173,7 +173,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Look at designs, or book a set" }
             ]
           },
-          { type: "image", src: "https://i.ibb.co/35fMqvQ0/BEAUTY-WELLNESS-Nail-main1.png", alt: "Final result" }
+          { type: "image", src: "assets/img/35fMqvQ0-BEAUTY-WELLNESS-Nail-main1.webp", alt: "Final result" }
         ]
       }
     ],
