@@ -1,9 +1,13 @@
-// website education 2
+// website education 2 - Anish TOEIC
+(function () {
+const FIGMA_URL = "https://www.figma.com/proto/vlizzKdxhZwfjnsc0VYkk2/tienganh_holongan_1231025_t8?node-id=1359-466&t=FfYaWbqhcnvDHkEU-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1359%3A466";
+const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "website-education-2",
   file: "website-education-2",
-  name: "Anish TOEIC - Skills Training Website",
+  name: "Anish TOEIC - Website Đào Tạo Kỹ Năng",
   imgs: [
     "assets/img/WWmM8jZX-EDUCATION-Preschool-main.webp",
     "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp"
@@ -17,18 +21,30 @@ window.PRODUCTS.push({
   fit: "iPhone Duo",
   label: "Web design",
   field: "Education",
+  year: "2025",
+
+  // Link Figma ở cấp sản phẩm (phòng khi renderer đọc ở đây)
+  figma: FIGMA_URL,
+  figmaUrl: FIGMA_URL,
+  figmaImg: FIGMA_IMG,
 
   detail: {
     popup: true,
     eyebrow: "CASE 08 · WEB DESIGN · EDUCATION",
     title: "Anish TOEIC",
-    lead: "A clear, energetic website that helps learners trust the course, find study materials and sign up for TOEIC training.",
-    desc: "Website design for Anish TOEIC: blue and orange brand identity, course and document showcase, and a simple sign-up flow, designed mobile-first.",
+    lead: "Website rõ ràng, nhiều năng lượng, giúp học viên tin tưởng khoá học, tìm tài liệu ôn tập và đăng ký luyện thi TOEIC.",
+    desc: "Thiết kế website cho Anish TOEIC: nhận diện xanh dương và cam, khu vực giới thiệu khoá học và tài liệu, cùng luồng đăng ký đơn giản, thiết kế ưu tiên mobile.",
     meta: [
-      { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Vai trò", v: "UI/UX Designer" },
+      { k: "Thời gian", v: "2025" }
     ],
     hero: "assets/img/BVCSt9KN-EDUCATION-Preschool-brand.webp",
+
+    // Link Figma ở cấp detail
+    figma: FIGMA_URL,
+    figmaUrl: FIGMA_URL,
+    figmaImg: FIGMA_IMG,
+
     duo: {
       src: "assets/duo/index.html",
       outer: "assets/img/tPN83TSf-EDUCATION-Skills-training-outer.webp",
@@ -46,24 +62,25 @@ window.PRODUCTS.push({
         standing: "Dựng máy hình chữ A để trưng bày hệ thống nhận diện: bảng màu xanh, cam và kiểu chữ nhìn rõ từ xa.",
         durability: "Xanh dương và điểm nhấn cam từ logo Anish TOEIC được dùng nhất quán trên mọi màn hình, từ banner đến nút đăng ký."
       },
-      figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figma: FIGMA_URL,
+      figmaUrl: FIGMA_URL,
+      figmaImg: FIGMA_IMG
     },
+
     sections: [
       /* ---------- 01 ---------- */
       {
-        label: "Context & Challenge",
-        title: "A TOEIC center that wants to look reliable, and a website that must prove it",
-        text: "Anish TOEIC helps learners prepare for the TOEIC exam. The website had to show real classes, explain the learning steps and make signing up feel easy.",
+        label: "Bối cảnh & Thách thức",
+        title: "Một trung tâm TOEIC muốn trông đáng tin cậy, và website phải chứng minh điều đó",
+        text: "Anish TOEIC giúp học viên chuẩn bị cho kỳ thi TOEIC. Website cần cho thấy các lớp học thật, giải thích các bước học và khiến việc đăng ký trở nên dễ dàng.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "Learners compare many centers, so trust must be built in seconds" },
-              { n: "02", t: "Courses, practice steps and documents can make the page crowded" },
-              { n: "03", t: "A new center needs real photos to show real classes and real students" },
-              { n: "04", t: "Visitors should be guided to one action: sign up for a course" }
+              { n: "01", t: "Học viên so sánh nhiều trung tâm, nên niềm tin phải được tạo ra trong vài giây" },
+              { n: "02", t: "Khoá học, các bước luyện tập và tài liệu dễ khiến trang rối" },
+              { n: "03", t: "Trung tâm mới cần ảnh thật để cho thấy lớp học và học viên thật" },
+              { n: "04", t: "Người xem cần được dẫn đến một hành động duy nhất: đăng ký khoá học" }
             ]
           }
         ]
@@ -71,24 +88,24 @@ window.PRODUCTS.push({
 
       /* ---------- 02 ---------- */
       {
-        label: "Analysis",
-        title: "From the learner's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to signing up, there are a few points where learners tend to stop.",
+        label: "Phân tích",
+        title: "Từ hành trình của học viên, tìm ra điểm dễ rời đi",
+        text: "Nhìn từ lúc vào trang đến lúc đăng ký, có vài điểm học viên thường dừng lại.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: learners must see the course promise, real classes and how to sign up on the first screen." },
+          { type: "callout", text: "Nút thắt lớn nhất: học viên phải thấy được cam kết của khoá học, lớp học thật và cách đăng ký ngay ở màn hình đầu tiên." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",      d: "Search · social media · referral", c: 2, r: 1 },
-              { id: "b", t: "First screen",      d: "Banner · course · logo",           c: 2, r: 2 },
-              { id: "c", t: "Check the course",  d: "Steps · schedule · results",       c: 1, r: 3 },
-              { id: "d", t: "See study documents", d: "Books · practice tests",         c: 3, r: 3 },
-              { id: "e", t: "Sign up or contact", d: "Sign-up form · hotline",          c: 2, r: 4, hl: true }
+              { id: "a", t: "Vào trang",         d: "Tìm kiếm · mạng xã hội · giới thiệu", c: 2, r: 1 },
+              { id: "b", t: "Màn hình đầu",      d: "Banner · khoá học · logo",            c: 2, r: 2 },
+              { id: "c", t: "Xem khoá học",      d: "Lộ trình · lịch học · kết quả",       c: 1, r: 3 },
+              { id: "d", t: "Xem tài liệu",      d: "Sách · đề luyện tập",                 c: 3, r: 3 },
+              { id: "e", t: "Đăng ký / liên hệ", d: "Form đăng ký · hotline",              c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -96,17 +113,17 @@ window.PRODUCTS.push({
 
       /* ---------- 03 ---------- */
       {
-        label: "Brand System",
-        title: "Trusted blue with energetic orange, used the same way on every screen",
-        text: "The identity grows from the Anish TOEIC logo: a strong blue for trust and study, and orange for energy and action. One clear type system keeps headings and course information easy to read.",
+        label: "Hệ thống thương hiệu",
+        title: "Xanh dương tin cậy cùng cam tràn năng lượng, dùng đồng nhất trên mọi màn hình",
+        text: "Nhận diện phát triển từ logo Anish TOEIC: xanh dương đậm cho sự tin cậy và học tập, cam cho năng lượng và hành động. Một hệ chữ rõ ràng giúp tiêu đề và thông tin khoá học dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/FLv7FQ1C-EDUCATION-Skills-training-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/FLv7FQ1C-EDUCATION-Skills-training-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
-              { v: "Blue for trust and learning" },
-              { v: "Orange for energy and sign-up buttons" },
-              { v: "Clean, simple text that is easy to read" }
+              { v: "Xanh dương tạo sự tin cậy và tinh thần học tập" },
+              { v: "Cam tạo năng lượng cho nút đăng ký" },
+              { v: "Chữ gọn gàng, đơn giản và dễ đọc" }
             ]
           }
         ]
@@ -114,43 +131,43 @@ window.PRODUCTS.push({
 
       /* ---------- 04 ---------- */
       {
-        label: "Interface Design",
-        title: "Make the first screen show the course, the people and the next step",
-        text: "The layout is built in three steps: a bold banner that states the course, a block that shows how learners practice, and a document library that gives extra value.",
+        label: "Thiết kế giao diện",
+        title: "Để màn hình đầu tiên thể hiện khoá học, con người và bước tiếp theo",
+        text: "Bố cục được dựng theo ba bước: banner mạnh mẽ nêu rõ khoá học, khối cho thấy cách học viên luyện tập, và thư viện tài liệu mang lại giá trị cộng thêm.",
         blocks: [
           {
             type: "module",
-            tag: "Step 1",
-            title: "A banner with the course promise and real students",
-            text: "A bright blue and orange banner with a photo of real students tells learners what the course offers before they read a word.",
+            tag: "Bước 1",
+            title: "Banner với cam kết khoá học và học viên thật",
+            text: "Banner xanh dương và cam rực rỡ cùng ảnh học viên thật cho người học biết khoá học mang lại điều gì trước khi đọc bất kỳ chữ nào.",
             chips: [
-              { k: "Before", v: "Course info mixed with other content" },
-              { k: "After", v: "Course banner on the first screen" },
-              { k: "Result", v: "The offer is clear right away" }
+              { k: "Trước", v: "Thông tin khoá học lẫn với nội dung khác" },
+              { k: "Sau", v: "Banner khoá học ngay màn hình đầu" },
+              { k: "Kết quả", v: "Ưu đãi hiện rõ ngay lập tức" }
             ],
             img: "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp"
           },
           {
             type: "module",
-            tag: "Step 2",
-            title: "Practice steps shown as simple cards",
-            text: "The learning path is split into short cards with icons and a few words, so learners can understand how they will practice without long text.",
+            tag: "Bước 2",
+            title: "Các bước luyện tập dạng thẻ đơn giản",
+            text: "Lộ trình học được chia thành các thẻ ngắn với biểu tượng và vài chữ, để học viên hiểu cách mình sẽ luyện tập mà không cần đọc dài.",
             chips: [
-              { k: "Before", v: "One long text block" },
-              { k: "After", v: "Short cards with icons" },
-              { k: "Result", v: "Easier to scan and understand" }
+              { k: "Trước", v: "Một khối chữ dài" },
+              { k: "Sau", v: "Thẻ ngắn kèm biểu tượng" },
+              { k: "Kết quả", v: "Dễ lướt xem và dễ hiểu hơn" }
             ],
             img: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp"
           },
           {
             type: "module",
-            tag: "Step 3",
-            title: "Real photos that build trust",
-            text: "Photos of a full classroom and of teachers with students make the center feel real, which helps new learners feel safe before signing up.",
+            tag: "Bước 3",
+            title: "Ảnh thật tạo niềm tin",
+            text: "Ảnh lớp học đông đủ và ảnh giáo viên cùng học viên khiến trung tâm trở nên chân thực, giúp học viên mới yên tâm hơn trước khi đăng ký.",
             chips: [
-              { k: "Before", v: "Generic stock images" },
-              { k: "After", v: "Real photos of classes" },
-              { k: "Result", v: "More trust for new learners" }
+              { k: "Trước", v: "Ảnh stock chung chung" },
+              { k: "Sau", v: "Ảnh thật của các lớp học" },
+              { k: "Kết quả", v: "Học viên mới tin tưởng hơn" }
             ],
             img: "assets/img/tPN83TSf-EDUCATION-Skills-training-outer.webp"
           }
@@ -159,30 +176,32 @@ window.PRODUCTS.push({
 
       /* ---------- 05 ---------- */
       {
-        label: "Method & Result",
-        title: "A clear design process for a training website",
-        text: "From this project, the process goes from brand feeling to the learner's action, and can be reused for the next education websites.",
+        label: "Quy trình & Kết quả",
+        title: "Quy trình thiết kế rõ ràng cho một website đào tạo",
+        text: "Từ dự án này, quy trình đi từ cảm nhận thương hiệu đến hành động của học viên, và có thể dùng lại cho các website giáo dục tiếp theo.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Hiểu thương hiệu", "User flow & wireframe", "Thiết kế giao diện", "Kiểm tra trên mọi thiết bị", "Liên tục cải thiện"]
           },
           {
             type: "metrics",
             items: [
-              { k: "Main colors", v: "2", d: "Blue and orange, used on every screen" },
-              { k: "Key actions", v: "2", d: "Sign up for a course, or browse study documents" }
+              { k: "Màu chủ đạo", v: "2", d: "Xanh dương và cam, dùng trên mọi màn hình" },
+              { k: "Hành động chính", v: "2", d: "Đăng ký khoá học hoặc xem tài liệu ôn tập" }
             ]
           },
-          { type: "image", src: "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
+
     contact: {
       email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });
+})();

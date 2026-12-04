@@ -23,10 +23,10 @@ window.PRODUCTS.push({
     eyebrow: "CASE 34 · WEB DESIGN · INTERIOR",
     title: "Danboo Decor",
     lead: "A calm navy and gold website that shows interior design as complete, elegant and easy to trust.",
-    desc: "Website design for Danboo Decor, an interior design and construction company: a navy and gold identity taken from the logo, large photos of finished living spaces, clear product and project blocks, a short company introduction, and a simple way to ask for a consultation, designed mobile-first.",
+    desc: "Website design for Danboo Decor, an interior design and construction company. The navy and gold identity comes from the logo, backed by large photos of finished living spaces, clear product and project blocks, a short company introduction, and a simple way to ask for a consultation. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Year", v: "2025" }
     ],
     hero: "assets/img/ksHZyBcQ-INTERIOR-CONSTRUCTION-Interior-brand.webp",
     duo: {
@@ -47,8 +47,8 @@ window.PRODUCTS.push({
         durability: "Xanh navy và vàng gold từ logo Danboo Decor được dùng nhất quán trên mọi màn hình, từ banner đến thẻ sản phẩm và nút tư vấn."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+        "https://www.figma.com/proto/XHIfRaLDPGugRAaGAvEAEA/noithat_danboo?node-id=3730-2310&t=5oMpij0H5rRSM1T5-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3730%3A2310",
+      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -72,7 +72,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "From the customer’s journey, find where people may leave",
         text: "Looking at the path from landing on the page to asking for a consultation, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see real finished spaces and a way to ask for advice on the first screens." },
@@ -81,14 +81,14 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",        d: "Search · social media · referral",        c: 2, r: 1 },
-              { id: "b", t: "First screen",        d: "Logo · interior photo · consult button",  c: 2, r: 2 },
-              { id: "c", t: "Browse the products", d: "Furniture · rooms · materials",           c: 1, r: 3 },
-              { id: "d", t: "Read about the team", d: "Approach · experience · services",        c: 3, r: 3 },
-              { id: "e", t: "Ask for a consultation", d: "Call button · message",                c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",           d: "Search · social media · referral",       c: 2, r: 1 },
+              { id: "b", t: "First screen",           d: "Logo · interior photo · consult button", c: 2, r: 2 },
+              { id: "c", t: "Browse the products",    d: "Furniture · rooms · materials",          c: 1, r: 3 },
+              { id: "d", t: "Read about the team",    d: "Approach · experience · services",       c: 3, r: 3 },
+              { id: "e", t: "Ask for a consultation", d: "Call button · message",                  c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Deep navy with a gold accent, used the same way on every screen",
         text: "The identity grows from the Danboo Decor logo: a deep navy for trust and structure, a warm gold accent for a refined touch, and a white base so photos of interiors stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/VcYXtttC-INTERIOR-CONSTRUCTION-Interior-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/VcYXtttC-INTERIOR-CONSTRUCTION-Interior-system.webp", alt: "Color and typography system of the Danboo Decor website" },
           {
             type: "chips",
             items: [
@@ -146,7 +146,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 3",
             title: "A short introduction that builds trust",
-            text: "A section with the company name, a short paragraph about its approach and a \"Discover more\" button explains who the company is and invites customers to learn more.",
+            text: "A section with the company name, a short paragraph about its approach and a “Discover more” button explains who the company is and invites customers to learn more.",
             chips: [
               { k: "Before", v: "A long, dense company text" },
               { k: "After", v: "A short introduction with one button" },
@@ -161,7 +161,7 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for an interior design website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next interior and construction websites.",
+        text: "From this project, the process goes from brand feeling to the customer’s action, and can be reused for the next interior and construction websites.",
         blocks: [
           {
             type: "flow",
@@ -174,15 +174,15 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the work, then ask for a consultation" }
             ]
           },
-          { type: "image", src: "assets/img/G4xMRtMQ-INTERIOR-CONSTRUCTION-Interior-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/G4xMRtMQ-INTERIOR-CONSTRUCTION-Interior-main1.webp", alt: "Final result of the Danboo Decor website" }
         ]
       }
     ],
     contact: {
-      email: "nguyenngocsang1682@email.com",
+      email: "nguyenngocsang1682@gmail.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });

@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 29 · WEB DESIGN · OTHER FIELDS",
     title: "Ginseng",
     lead: "A calm, trustworthy website that presents ginseng as a premium gift for health and care.",
-    desc: "Website design for a ginseng brand: a deep green and gold identity, clear product cards with origin and use, gift box collections, and a simple way to order or ask for advice, designed mobile-first.",
+    desc: "Website design for a ginseng brand. A deep green and gold identity, clear product cards with origin and use, gift box collections, and a simple way to order or ask for advice, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/jkY8MKLB-Other-fields-Ginseng-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Xanh lá đậm và vàng gold được dùng nhất quán trên mọi màn hình, từ banner đến thẻ sản phẩm và nút đặt hàng."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/T76rYX6Jf2L3Xm0IdzB9Oz/sam_lenguyentuongvi?node-id=1308-3250&t=FINjHh1wF35Phay7-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1308%3A3250",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -63,7 +65,7 @@ window.PRODUCTS.push({
               { n: "01", t: "Ginseng products look similar, so each one needs a clear name, origin and use" },
               { n: "02", t: "Customers want proof of quality before they spend on a health product" },
               { n: "03", t: "Many visitors buy gifts, so gift boxes must be easy to find and compare" },
-              { n: "04", t: "Visitors should be guided to one action: pick a product and order or ask for advice" }
+              { n: "04", t: "Visitors should be guided to one action: pick a product, then order or ask for advice" }
             ]
           }
         ]
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "Mapping the customer's journey to find where people drop off",
         text: "Looking at the path from landing on the page to placing an order, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see the product quality and a clear way to order on the first screens." },
@@ -81,10 +83,10 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · referral",     c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Logo · product photo · order button",  c: 2, r: 2 },
-              { id: "c", t: "Browse products",    d: "Dried ginseng · extract · tea",        c: 1, r: 3 },
-              { id: "d", t: "Check gift boxes",   d: "Collections · sizes · prices",         c: 3, r: 3 },
+              { id: "a", t: "Land on page",        d: "Search · social media · referral",    c: 2, r: 1 },
+              { id: "b", t: "First screen",        d: "Logo · product photo · order button", c: 2, r: 2 },
+              { id: "c", t: "Browse products",     d: "Dried ginseng · extract · tea",       c: 1, r: 3 },
+              { id: "d", t: "Check gift boxes",    d: "Collections · sizes · prices",        c: 3, r: 3 },
               { id: "e", t: "Order or get advice", d: "Order button · message",              c: 2, r: 4, hl: true }
             ],
             edges: [
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Deep green with a gold accent, used the same way on every screen",
-        text: "The identity grows from the feeling of the product: deep green for nature and trust, gold for a premium touch, and a warm white base so product photos stay in focus. One clear type system keeps product names and prices easy to read.",
+        title: "Deep green with a gold accent, applied consistently on every screen",
+        text: "The identity grows from the feeling of the product: deep green for nature and trust, gold for a premium touch, and a warm white base that keeps product photos in focus. A single type system keeps product names and prices easy to read.",
         blocks: [
           { type: "image", src: "assets/img/KcYg6FXr-Other-fields-Ginseng-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show the product, its quality and how to order",
+        title: "The first screens show the product, its quality and how to order",
         text: "The layout is built in three steps: a banner with the hero product, a product grid with clear photos, and a gift box collection with visible prices.",
         blocks: [
           {
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a premium product website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next health and gift product websites.",
+        text: "The process moves from brand feeling to the customer's action, and can be reused for future health and gift product websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

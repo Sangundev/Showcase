@@ -22,11 +22,13 @@ window.PRODUCTS.push({
     popup: true,
     eyebrow: "CASE 40 · WEB DESIGN · MACHINES",
     title: "Nguyên Nghĩa Phát",
-    lead: "A strong blue and red website that presents stainless steel industrial machines as precise, durable and made to order.",
-    desc: "Website design for Nguyên Nghĩa Phát, a company that designs and manufactures stainless steel machines for food, pharmaceutical and cosmetic industries: a blue and red identity taken from the gear logo, large photos of real machines, a clear company introduction, product cards, and a simple way to ask for a quote, designed mobile-first.",
+    lead: "A bold blue and red website that presents stainless steel industrial machines as precise, durable and made to order.",
+    desc: "Website design for Nguyên Nghĩa Phát, a company that designs and manufactures stainless steel machines for the food, pharmaceutical and cosmetic industries. The blue and red identity comes from the gear logo and is paired with large photos of real machines, a clear company introduction, product cards and a simple way to request a quote. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/S4CW9R9C-MECHANICAL-Machines-brand.webp",
     duo: {
@@ -47,23 +49,23 @@ window.PRODUCTS.push({
         durability: "Xanh dương và đỏ từ logo Nguyên Nghĩa Phát được dùng nhất quán trên mọi màn hình, từ banner đến thẻ sản phẩm và nút báo giá."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/WfVc4T9w5tGoOp2WLOL3X3/cokhi_buivannghia_1944724_t12?node-id=22-2165&t=cguM4ck1uKhil6wd-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A2165",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
       {
         label: "Context & Challenge",
-        title: "A machine manufacturer, and a website that must show precise, hygienic work",
-        text: "Nguyên Nghĩa Phát designs, machines and builds stainless steel equipment for food, pharmaceutical, cosmetic and agricultural industries. Buyers compare suppliers carefully, so the website had to show real machines, explain what the company makes and make asking for a quote easy.",
+        title: "A machine manufacturer whose website must show precise, hygienic work",
+        text: "Nguyên Nghĩa Phát designs, machines and builds stainless steel equipment for the food, pharmaceutical, cosmetic and agricultural industries. Buyers compare suppliers carefully, so the website had to show real machines, explain what the company makes and make requesting a quote easy.",
         blocks: [
           {
             type: "cards",
             items: [
               { n: "01", t: "Stainless steel machines look alike in photos, so each one needs a clear name and use" },
-              { n: "02", t: "Business customers want proof of quality, hygiene and made-to-order skill" },
-              { n: "03", t: "Machines are made to order, so the site must lead people to ask for a quote" },
-              { n: "04", t: "Visitors should be guided to one action: see the machines and contact the company" }
+              { n: "02", t: "Business customers look for proof of quality, hygiene and made-to-order skill" },
+              { n: "03", t: "Machines are made to order, so the site must lead visitors to request a quote" },
+              { n: "04", t: "Visitors should be guided to one action: see the machines, then contact the company" }
             ]
           }
         ]
@@ -72,8 +74,8 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to asking for a quote, there are a few points where customers tend to stop.",
+        title: "Mapping the customer journey to find where people drop off",
+        text: "Looking at the path from landing on the page to requesting a quote, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see real machines and a clear list of what the company makes on the first screens." },
           {
@@ -85,7 +87,7 @@ window.PRODUCTS.push({
               { id: "b", t: "First screen",          d: "Logo · machine photo · contact button",    c: 2, r: 2 },
               { id: "c", t: "Read the introduction", d: "Who we are · industries · products",       c: 1, r: 3 },
               { id: "d", t: "Browse the machines",   d: "Vacuum, autoclave, mixer, grinder",        c: 3, r: 3 },
-              { id: "e", t: "Ask for a quote",       d: "Call button · message",                    c: 2, r: 4, hl: true }
+              { id: "e", t: "Request a quote",       d: "Call button · message",                    c: 2, r: 4, hl: true }
             ],
             edges: [
               ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Industrial blue with a red accent, used the same way on every screen",
-        text: "The identity grows from the gear logo: a strong blue for trust and precision, a red accent for key words and actions, and a white base so photos of stainless steel stay in focus. One clear type system keeps machine names and headings easy to read.",
+        title: "Industrial blue with a red accent, applied consistently on every screen",
+        text: "The identity grows from the gear logo: a strong blue for trust and precision, a red accent for key words and actions, and a white base that keeps photos of stainless steel in focus. A single type system keeps machine names and headings easy to read.",
         blocks: [
           { type: "image", src: "assets/img/jZBQwZdp-MECHANICAL-Machines-system.webp", alt: "Color and typography system" },
           {
@@ -115,14 +117,14 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show the machines, the products and how to get a quote",
+        title: "The first screens show the machines, the products and how to get a quote",
         text: "The layout is built in three steps: a banner with a real machine, a short company introduction, and a product grid with reasons to choose the company.",
         blocks: [
           {
             type: "module",
             tag: "Step 1",
             title: "A banner with a real machine",
-            text: "A large photo of a stainless steel autoclave, with the logo and a contact button, tells customers what the company builds before they read a word.",
+            text: "A large photo of a stainless steel autoclave, together with the logo and a contact button, tells customers what the company builds before they read a word.",
             chips: [
               { k: "Before", v: "Small photos in a list" },
               { k: "After", v: "Real machine photo on the first screen" },
@@ -138,7 +140,7 @@ window.PRODUCTS.push({
             chips: [
               { k: "Before", v: "A long, dense company text" },
               { k: "After", v: "A clear title, short text and product list" },
-              { k: "Result", v: "Clear message, easier to trust" }
+              { k: "Result", v: "Clearer message, easier to trust" }
             ],
             img: "assets/img/1Gqs9p8g-MECHANICAL-Machines-outer.webp"
           },
@@ -161,17 +163,17 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a machine manufacturer website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next manufacturing and industrial equipment websites.",
+        text: "The process moves from brand feeling to customer action, and can be reused for future manufacturing and industrial equipment websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",
             items: [
               { k: "Main colors", v: "3", d: "Blue, red and white, used on every screen" },
-              { k: "Key actions", v: "2", d: "See the machines, then ask for a quote" }
+              { k: "Key actions", v: "2", d: "See the machines, then request a quote" }
             ]
           },
           { type: "image", src: "assets/img/NdWZMBQ4-MECHANICAL-Machines-main1.webp", alt: "Final result" }

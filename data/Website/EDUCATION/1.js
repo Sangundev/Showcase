@@ -1,9 +1,13 @@
-// website education 1
+// website education 1 - Happy Flower
+(function () {
+const FIGMA_URL = "https://www.figma.com/proto/gOWKhpXRqR25yNgdWOPcXz/mamnon_nguyenthithulan_0770725_t6?node-id=5552-2175&t=0vEeSSeegTsvdVGj-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5552%3A2175";
+const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "website-education-1",
   file: "website-education-1",
-  name: "Happy Flower - Preschool Website",
+  name: "Happy Flower - Website Trường Mầm Non",
   imgs: [
     "assets/img/7dDMrhTN-EDUCATION-Preschool-main.webp",
     "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp"
@@ -17,18 +21,30 @@ window.PRODUCTS.push({
   fit: "iPhone Duo",
   label: "Web design",
   field: "Education",
+  year: "2025",
+
+  // Link Figma ở cấp sản phẩm (phòng khi renderer đọc ở đây)
+  figma: FIGMA_URL,
+  figmaUrl: FIGMA_URL,
+  figmaImg: FIGMA_IMG,
 
   detail: {
     popup: true,
     eyebrow: "CASE 05 · WEB DESIGN · EDUCATION",
     title: "Happy Flower",
-    lead: "A cheerful kindergarten website that helps parents feel the warmth of the school before they visit.",
-    desc: "Website design for Happy Flower Kindergarten: playful brand identity, school news and events, and a clear path to register for Open Day, designed mobile-first.",
+    lead: "Website mầm non vui tươi, giúp phụ huynh cảm nhận được sự ấm áp của trường ngay trước khi đến thăm.",
+    desc: "Thiết kế website cho Trường Mầm non Happy Flower: nhận diện vui nhộn, tin tức và sự kiện của trường, cùng lối đi rõ ràng để đăng ký Open Day, thiết kế ưu tiên mobile.",
     meta: [
-      { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Vai trò", v: "UI/UX Designer" },
+      { k: "Thời gian", v: "2025" }
     ],
     hero: "assets/img/gF6m6YBg-EDUCATION-Preschool-brand.webp",
+
+    // Link Figma ở cấp detail
+    figma: FIGMA_URL,
+    figmaUrl: FIGMA_URL,
+    figmaImg: FIGMA_IMG,
+
     duo: {
       src: "assets/duo/index.html",
       outer: "assets/img/4nvY4ryF-EDUCATION-Preschool-outer.webp",
@@ -46,24 +62,25 @@ window.PRODUCTS.push({
         standing: "Dựng máy hình chữ A để trưng bày hệ thống nhận diện: bảng màu cam, hồng, xanh lá và kiểu chữ nhìn rõ từ xa.",
         durability: "Cam, hồng và xanh lá lấy từ logo bông hoa được dùng nhất quán trên mọi màn hình, từ banner Open Day đến khối tin tức."
       },
-      figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figma: FIGMA_URL,
+      figmaUrl: FIGMA_URL,
+      figmaImg: FIGMA_IMG
     },
+
     sections: [
       /* ---------- 01 ---------- */
       {
-        label: "Context & Challenge",
-        title: "A kindergarten full of joyful moments, and a website that must earn parents' trust",
-        text: "Happy Flower Kindergarten needed a website that shows the school's friendly atmosphere, shares news and events, and invites parents to join Open Day.",
+        label: "Bối cảnh & Thách thức",
+        title: "Một ngôi trường mầm non đầy niềm vui, website phải giành được lòng tin của phụ huynh",
+        text: "Trường Mầm non Happy Flower cần một website cho thấy không khí thân thiện của trường, chia sẻ tin tức và sự kiện, đồng thời mời phụ huynh tham gia Open Day.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "The lively, caring feel of the classroom is hard to show on a screen" },
-              { n: "02", t: "Parents need to see activities and news without reading long text" },
-              { n: "03", t: "A new school must quickly build trust with parents who do not know it yet" },
-              { n: "04", t: "Visitors should be guided to one action: register for Open Day" }
+              { n: "01", t: "Không khí sinh động, ấm áp của lớp học rất khó truyền tải qua màn hình" },
+              { n: "02", t: "Phụ huynh cần xem hoạt động và tin tức mà không phải đọc dài" },
+              { n: "03", t: "Trường mới phải nhanh chóng tạo niềm tin với phụ huynh chưa biết đến trường" },
+              { n: "04", t: "Người xem cần được dẫn đến một hành động duy nhất: đăng ký Open Day" }
             ]
           }
         ]
@@ -71,24 +88,24 @@ window.PRODUCTS.push({
 
       /* ---------- 02 ---------- */
       {
-        label: "Analysis",
-        title: "From the parent's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to registering for a visit, there are a few points where parents tend to stop.",
+        label: "Phân tích",
+        title: "Từ hành trình của phụ huynh, tìm ra điểm dễ rời đi",
+        text: "Nhìn từ lúc vào trang đến lúc đăng ký tham quan, có vài điểm phụ huynh thường dừng lại.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: parents must see the school's atmosphere, the Open Day event and how to register on the first screen." },
+          { type: "callout", text: "Nút thắt lớn nhất: phụ huynh phải thấy được không khí của trường, sự kiện Open Day và cách đăng ký ngay ở màn hình đầu tiên." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · referral", c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Banner · Open Day · logo",         c: 2, r: 2 },
-              { id: "c", t: "Read news & events", d: "Activities · photos · updates",    c: 1, r: 3 },
-              { id: "d", t: "Learn about school", d: "Programs · teachers · address",    c: 3, r: 3 },
-              { id: "e", t: "Register or call",   d: "Open Day form · hotline",          c: 2, r: 4, hl: true }
+              { id: "a", t: "Vào trang",         d: "Tìm kiếm · mạng xã hội · giới thiệu", c: 2, r: 1 },
+              { id: "b", t: "Màn hình đầu",      d: "Banner · Open Day · logo",            c: 2, r: 2 },
+              { id: "c", t: "Đọc tin & sự kiện", d: "Hoạt động · hình ảnh · cập nhật",     c: 1, r: 3 },
+              { id: "d", t: "Tìm hiểu trường",   d: "Chương trình · giáo viên · địa chỉ",  c: 3, r: 3 },
+              { id: "e", t: "Đăng ký / gọi",     d: "Form Open Day · hotline",             c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -96,17 +113,17 @@ window.PRODUCTS.push({
 
       /* ---------- 03 ---------- */
       {
-        label: "Brand System",
-        title: "Orange, pink and green from the flower logo, used the same way on every screen",
-        text: "The identity grows from the Happy Flower logo: warm orange for energy, bright pink for fun and fresh green for growth. One friendly type system keeps headings and news text easy for parents to read.",
+        label: "Hệ thống thương hiệu",
+        title: "Cam, hồng và xanh lá từ logo bông hoa, dùng đồng nhất trên mọi màn hình",
+        text: "Nhận diện phát triển từ logo Happy Flower: cam ấm tạo năng lượng, hồng tươi tạo niềm vui và xanh lá non gợi sự lớn lên. Một hệ chữ thân thiện giúp tiêu đề và tin tức dễ đọc với phụ huynh.",
         blocks: [
-          { type: "image", src: "assets/img/8gXsCjjY-EDUCATION-Preschool-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/8gXsCjjY-EDUCATION-Preschool-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
-              { v: "Orange and pink for joy and warmth" },
-              { v: "Green for growth and care" },
-              { v: "Rounded, friendly text that is easy to read" }
+              { v: "Cam và hồng tạo niềm vui và sự ấm áp" },
+              { v: "Xanh lá gợi sự phát triển và chăm sóc" },
+              { v: "Chữ bo tròn, thân thiện và dễ đọc" }
             ]
           }
         ]
@@ -114,43 +131,43 @@ window.PRODUCTS.push({
 
       /* ---------- 04 ---------- */
       {
-        label: "Interface Design",
-        title: "Make the first screen show the school's mood, the event and the next step",
-        text: "The layout is built in three steps: a banner that announces Open Day, a news block with real photos of the children, and a short intro that tells the story of the school.",
+        label: "Thiết kế giao diện",
+        title: "Để màn hình đầu tiên thể hiện không khí của trường, sự kiện và bước tiếp theo",
+        text: "Bố cục được dựng theo ba bước: banner thông báo Open Day, khối tin tức với ảnh thật của các bé, và phần giới thiệu ngắn kể câu chuyện của trường.",
         blocks: [
           {
             type: "module",
-            tag: "Step 1",
-            title: "A banner with Open Day and a rainbow mood",
-            text: "A bright rainbow banner with a photo of happy children and a clear Open Day label tells parents what is happening before they read a word.",
+            tag: "Bước 1",
+            title: "Banner Open Day với sắc cầu vồng",
+            text: "Banner cầu vồng rực rỡ cùng ảnh các bé vui đùa và nhãn Open Day rõ ràng cho phụ huynh biết điều đang diễn ra trước khi đọc bất kỳ chữ nào.",
             chips: [
-              { k: "Before", v: "Event info buried in the page" },
-              { k: "After", v: "Open Day banner on the first screen" },
-              { k: "Result", v: "Easier to notice and register" }
+              { k: "Trước", v: "Thông tin sự kiện nằm chìm trong trang" },
+              { k: "Sau", v: "Banner Open Day ngay màn hình đầu" },
+              { k: "Kết quả", v: "Dễ nhận ra và dễ đăng ký hơn" }
             ],
             img: "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp"
           },
           {
             type: "module",
-            tag: "Step 2",
-            title: "News and events with real photos",
-            text: "School news and activities are shown as photo cards with short titles, so parents can scan what the children are doing without long text.",
+            tag: "Bước 2",
+            title: "Tin tức và sự kiện kèm ảnh thật",
+            text: "Tin tức và hoạt động của trường được trình bày dưới dạng thẻ ảnh với tiêu đề ngắn, để phụ huynh lướt xem các bé đang làm gì mà không cần đọc dài.",
             chips: [
-              { k: "Before", v: "Text-only news list" },
-              { k: "After", v: "Photo cards with short titles" },
-              { k: "Result", v: "More lively, easier to scan" }
+              { k: "Trước", v: "Danh sách tin chỉ có chữ" },
+              { k: "Sau", v: "Thẻ ảnh kèm tiêu đề ngắn" },
+              { k: "Kết quả", v: "Sinh động và dễ lướt xem hơn" }
             ],
             img: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp"
           },
           {
             type: "module",
-            tag: "Step 3",
-            title: "A real classroom moment that builds trust",
-            text: "A genuine photo of children in class makes the school feel real and caring, which helps new parents feel safe before they visit.",
+            tag: "Bước 3",
+            title: "Khoảnh khắc lớp học thật tạo niềm tin",
+            text: "Một bức ảnh thật các bé trong lớp khiến trường trở nên chân thực và đáng yêu, giúp phụ huynh mới yên tâm hơn trước khi đến thăm.",
             chips: [
-              { k: "Before", v: "Generic stock images" },
-              { k: "After", v: "Real photos of the children" },
-              { k: "Result", v: "More trust for new parents" }
+              { k: "Trước", v: "Ảnh stock chung chung" },
+              { k: "Sau", v: "Ảnh thật của các bé" },
+              { k: "Kết quả", v: "Phụ huynh mới tin tưởng hơn" }
             ],
             img: "assets/img/7dDMrhTN-EDUCATION-Preschool-main.webp"
           }
@@ -159,30 +176,32 @@ window.PRODUCTS.push({
 
       /* ---------- 05 ---------- */
       {
-        label: "Method & Result",
-        title: "A clear design process for a kindergarten website",
-        text: "From this project, the process goes from brand feeling to the parent's action, and can be reused for the next education websites.",
+        label: "Quy trình & Kết quả",
+        title: "Quy trình thiết kế rõ ràng cho một website mầm non",
+        text: "Từ dự án này, quy trình đi từ cảm nhận thương hiệu đến hành động của phụ huynh, và có thể dùng lại cho các website giáo dục tiếp theo.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Hiểu thương hiệu", "User flow & wireframe", "Thiết kế giao diện", "Kiểm tra trên mọi thiết bị", "Liên tục cải thiện"]
           },
           {
             type: "metrics",
             items: [
-              { k: "Main colors", v: "3", d: "Orange, pink and green from the logo, used on every screen" },
-              { k: "Key actions", v: "2", d: "Register for Open Day, or call the school" }
+              { k: "Màu chủ đạo", v: "3", d: "Cam, hồng và xanh lá từ logo, dùng trên mọi màn hình" },
+              { k: "Hành động chính", v: "2", d: "Đăng ký Open Day hoặc gọi cho trường" }
             ]
           },
-          { type: "image", src: "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
+
     contact: {
       email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });
+})();

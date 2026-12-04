@@ -22,11 +22,13 @@ window.PRODUCTS.push({
     popup: true,
     eyebrow: "CASE 33 · WEB DESIGN · MECHANICAL ASSEMBLY",
     title: "Đức Long",
-    lead: "A strong blue and red website that shows precise mechanical work, real products and a team customers can rely on.",
-    desc: "Website design for Đức Long, a mechanical machining and assembly company: a blue and red identity taken from the gear logo, large photos of machining and metal parts, clear product cards, a section of strengths such as on-time delivery and 24/7 support, and a simple way to contact the company, designed mobile-first.",
+    lead: "A bold blue and red website that showcases precise mechanical work, real products and a team customers can rely on.",
+    desc: "Website design for Đức Long, a mechanical machining and assembly company. The blue and red identity comes from the gear logo and is paired with large photos of machining and metal parts, clear product cards, a strengths section (on-time delivery, 24/7 support) and a simple way to get in touch. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/Jjw6dVZ1-MECHANICAL-Mechanical-Assembly-brand.webp",
     duo: {
@@ -47,23 +49,23 @@ window.PRODUCTS.push({
         durability: "Xanh dương và đỏ từ logo Đức Long được dùng nhất quán trên mọi màn hình, từ banner đến thẻ sản phẩm và nút liên hệ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/iHPJowZ739AdJbl4uiuto2/cokhi_nguyenvanminh_1634024_t11_lt?node-id=7-1449&t=MMmeOGns9eMn0Jwr-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=7%3A1449",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
       {
         label: "Context & Challenge",
-        title: "A mechanical company, and a website that must show precise, dependable work",
-        text: "Đức Long makes and assembles mechanical parts for industry. Buyers compare many suppliers, so the website had to show real products and projects, explain the company's strengths and make contact easy.",
+        title: "A mechanical company whose website must show precise, dependable work",
+        text: "Đức Long manufactures and assembles mechanical parts for industry. Buyers compare many suppliers, so the website had to show real products and projects, explain the company's strengths and make contact easy.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "Metal parts look similar in photos, so each product needs a clear photo and name" },
-              { n: "02", t: "Business customers want proof of quality, delivery time and support" },
-              { n: "03", t: "Products are made to order, so the site must lead people to ask for a quote" },
-              { n: "04", t: "Visitors should be guided to one action: see the work and contact the company" }
+              { n: "01", t: "Metal parts look alike in photos, so every product needs a clear image and name" },
+              { n: "02", t: "Business customers look for proof of quality, delivery time and support" },
+              { n: "03", t: "Products are made to order, so the site must lead visitors to request a quote" },
+              { n: "04", t: "Visitors should be guided to one action: see the work, then contact the company" }
             ]
           }
         ]
@@ -72,20 +74,20 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to asking for a quote, there are a few points where customers tend to stop.",
+        title: "Mapping the customer journey to find where people drop off",
+        text: "Looking at the path from landing on the page to requesting a quote, there are a few points where customers tend to stop.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: customers must see real work and the reasons to trust the company on the first screens." },
+          { type: "callout", text: "Biggest bottleneck: customers must see real work and reasons to trust the company on the first screens." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · referral",         c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Logo · machining photo · contact button",  c: 2, r: 2 },
-              { id: "c", t: "Browse the products", d: "Parts · assemblies · materials",          c: 1, r: 3 },
-              { id: "d", t: "Check the strengths", d: "On time · support · made to order",       c: 3, r: 3 },
-              { id: "e", t: "Ask for a quote",    d: "Call button · message",                    c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",        d: "Search · social media · referral",         c: 2, r: 1 },
+              { id: "b", t: "First screen",        d: "Logo · machining photo · contact button",  c: 2, r: 2 },
+              { id: "c", t: "Browse products",     d: "Parts · assemblies · materials",           c: 1, r: 3 },
+              { id: "d", t: "Check the strengths", d: "On time · support · made to order",        c: 3, r: 3 },
+              { id: "e", t: "Request a quote",     d: "Call button · message",                    c: 2, r: 4, hl: true }
             ],
             edges: [
               ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Industrial blue with a red accent, used the same way on every screen",
-        text: "The identity grows from the gear logo: a strong blue for trust and precision, a red accent for key actions and highlights, and a white base so photos of metal and machines stay in focus. One clear type system keeps product names and headings easy to read.",
+        title: "Industrial blue with a red accent, applied consistently on every screen",
+        text: "The identity grows from the gear logo: a strong blue for trust and precision, a red accent for key actions and highlights, and a white base that keeps photos of metal and machines in focus. A single type system keeps product names and headings easy to read.",
         blocks: [
           { type: "image", src: "assets/img/dJQZG9Cg-MECHANICAL-Mechanical-Assembly-system.webp", alt: "Color and typography system" },
           {
@@ -115,14 +117,14 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show the work, the products and the strengths",
+        title: "The first screens show the work, the products and the strengths",
         text: "The layout is built in three steps: a banner with real machining, a product grid with featured projects, and a strengths section that builds trust.",
         blocks: [
           {
             type: "module",
             tag: "Step 1",
             title: "A banner with real machining",
-            text: "A large photo of a metal part being machined, with the logo and a contact button, tells customers what the company does before they read a word.",
+            text: "A large photo of a metal part being machined, together with the logo and a contact button, tells customers what the company does before they read a word.",
             chips: [
               { k: "Before", v: "Small photos in a list" },
               { k: "After", v: "Real machining photo on the first screen" },
@@ -146,11 +148,11 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 3",
             title: "A strengths section that builds trust",
-            text: "Five short points around a photo of the team, such as on-time delivery, 24/7 support, fair price and made to order, explain why customers can rely on the company.",
+            text: "Five short points around a team photo, such as on-time delivery, 24/7 support, fair pricing and made-to-order production, explain why customers can rely on the company.",
             chips: [
               { k: "Before", v: "A long paragraph about the company" },
               { k: "After", v: "Five icon points around a team photo" },
-              { k: "Result", v: "Clear message, more contact" }
+              { k: "Result", v: "Clearer message, more enquiries" }
             ],
             img: "assets/img/QFcM3hVC-MECHANICAL-Mechanical-Assembly-outer.webp"
           }
@@ -161,17 +163,17 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a mechanical company website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next manufacturing and industrial websites.",
+        text: "The process moves from brand feeling to customer action, and can be reused for future manufacturing and industrial websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",
             items: [
               { k: "Main colors", v: "3", d: "Blue, red and white, used on every screen" },
-              { k: "Key actions", v: "2", d: "See the work, then ask for a quote" }
+              { k: "Key actions", v: "2", d: "See the work, then request a quote" }
             ]
           },
           { type: "image", src: "assets/img/s91j2FhR-MECHANICAL-Mechanical-Assembly-main1.webp", alt: "Final result" }

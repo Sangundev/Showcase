@@ -1,9 +1,13 @@
-// website beauty 3
+// website beauty 3 - Cao Nail Studio
+(function () {
+const FIGMA_URL = "https://www.figma.com/proto/eZynbuuarJRnjWQSrYGkXx/nail_caohongthom_1672224_t11?node-id=24-436&t=Trs4L2VxAO1dCJBa-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=24%3A436";
+const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "website-beauty-3",
   file: "website-beauty-3",
-  name: "Cao Nail Studio - Nail Salon Website",
+  name: "Cao Nail Studio - Website Tiệm Nail",
   imgs: [
     "assets/img/F4Kp36R9-BEAUTY-WELLNESS-Nail-main.webp",
     "assets/img/35fMqvQ0-BEAUTY-WELLNESS-Nail-main1.webp"
@@ -17,18 +21,30 @@ window.PRODUCTS.push({
   fit: "iPhone Duo",
   label: "Web design",
   field: "Beauty & Wellness",
+  year: "2025",
+
+  // Link Figma ở cấp sản phẩm (phòng khi renderer đọc ở đây)
+  figma: FIGMA_URL,
+  figmaUrl: FIGMA_URL,
+  figmaImg: FIGMA_IMG,
 
   detail: {
     popup: true,
     eyebrow: "CASE 13 · WEB DESIGN · BEAUTY & WELLNESS",
     title: "Cao Nail Studio",
-    lead: "A clean, minimal website that shows nail work as small pieces of art and makes booking a set feel simple.",
-    desc: "Website design for Cao Nail Studio: black, white and grey brand identity, nail gallery and a simple booking flow, designed mobile-first.",
+    lead: "Website tối giản, sạch sẽ, cho thấy mỗi bộ nail như một tác phẩm nhỏ và giúp việc đặt lịch trở nên đơn giản.",
+    desc: "Thiết kế website cho Cao Nail Studio: nhận diện đen, trắng và xám, bộ sưu tập mẫu nail và luồng đặt lịch đơn giản, thiết kế ưu tiên mobile.",
     meta: [
-      { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Vai trò", v: "UI/UX Designer" },
+      { k: "Thời gian", v: "2025" }
     ],
     hero: "assets/img/QjYmryJC-BEAUTY-WELLNESS-Nail-brand.webp",
+
+    // Link Figma ở cấp detail
+    figma: FIGMA_URL,
+    figmaUrl: FIGMA_URL,
+    figmaImg: FIGMA_IMG,
+
     duo: {
       src: "assets/duo/index.html",
       outer: "assets/img/F4HzFsQX-BEAUTY-WELLNESS-Nail-outer.webp",
@@ -46,24 +62,25 @@ window.PRODUCTS.push({
         standing: "Dựng máy hình chữ A để trưng bày hệ thống nhận diện: bảng màu xám và kiểu chữ nhìn rõ từ xa.",
         durability: "Đen, trắng và xám được dùng nhất quán trên mọi màn hình, từ logo CAO đến lời chào và bộ sưu tập mẫu nail."
       },
-      figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figma: FIGMA_URL,
+      figmaUrl: FIGMA_URL,
+      figmaImg: FIGMA_IMG
     },
+
     sections: [
       /* ---------- 01 ---------- */
       {
-        label: "Context & Challenge",
-        title: "A nail studio with a refined style, and a website that must show the work clearly",
-        text: "Cao Nail Studio offers nail care and nail art. The website had to show real nail designs, explain the services simply and make booking quick.",
+        label: "Bối cảnh & Thách thức",
+        title: "Một tiệm nail tinh tế, website phải cho thấy rõ từng mẫu nail",
+        text: "Cao Nail Studio cung cấp dịch vụ chăm sóc và vẽ nail nghệ thuật. Website cần cho thấy các mẫu nail thật, giải thích dịch vụ đơn giản và giúp đặt lịch nhanh.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "Nail designs are small details, so photos must be large and clear" },
-              { n: "02", t: "Many services and prices can make the page crowded" },
-              { n: "03", t: "A new studio needs to look professional and trustworthy fast" },
-              { n: "04", t: "Visitors should be guided to one action: book a set" }
+              { n: "01", t: "Mẫu nail là những chi tiết nhỏ, nên ảnh phải lớn và rõ" },
+              { n: "02", t: "Nhiều dịch vụ và mức giá dễ khiến trang rối" },
+              { n: "03", t: "Tiệm mới cần trông chuyên nghiệp và đáng tin thật nhanh" },
+              { n: "04", t: "Người xem cần được dẫn đến một hành động duy nhất: đặt lịch làm nail" }
             ]
           }
         ]
@@ -71,24 +88,24 @@ window.PRODUCTS.push({
 
       /* ---------- 02 ---------- */
       {
-        label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to booking, there are a few points where customers tend to stop.",
+        label: "Phân tích",
+        title: "Từ hành trình của khách, tìm ra điểm khách dễ rời đi",
+        text: "Nhìn từ lúc khách vào trang đến lúc đặt lịch, có vài điểm khách thường dừng lại.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: customers must see the studio style, real nail designs and how to book on the first screen." },
+          { type: "callout", text: "Nút thắt lớn nhất: khách phải thấy được phong cách của tiệm, mẫu nail thật và cách đặt lịch ngay ở màn hình đầu tiên." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",     d: "Search · social media · map",     c: 2, r: 1 },
-              { id: "b", t: "First screen",     d: "Welcome · logo · booking",        c: 2, r: 2 },
-              { id: "c", t: "Look at designs",  d: "Nail gallery · photos",           c: 1, r: 3 },
-              { id: "d", t: "Check services",   d: "Service list · prices",           c: 3, r: 3 },
-              { id: "e", t: "Book or message",  d: "Booking button · contact",        c: 2, r: 4, hl: true }
+              { id: "a", t: "Vào trang",        d: "Tìm kiếm · mạng xã hội · bản đồ", c: 2, r: 1 },
+              { id: "b", t: "Màn hình đầu",     d: "Lời chào · logo · đặt lịch",      c: 2, r: 2 },
+              { id: "c", t: "Xem mẫu nail",     d: "Bộ sưu tập · hình ảnh",           c: 1, r: 3 },
+              { id: "d", t: "Xem dịch vụ",      d: "Danh sách dịch vụ · giá",         c: 3, r: 3 },
+              { id: "e", t: "Đặt lịch / nhắn",  d: "Nút đặt lịch · liên hệ",          c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -96,17 +113,17 @@ window.PRODUCTS.push({
 
       /* ---------- 03 ---------- */
       {
-        label: "Brand System",
-        title: "Black, white and soft grey, used the same way on every screen",
-        text: "The identity grows from the bold CAO logo: strong black type, a neutral grey palette for a clean look and plenty of white space so the nail photos stay the hero. One simple type system keeps headings and service text readable.",
+        label: "Hệ thống thương hiệu",
+        title: "Đen, trắng và xám nhẹ, dùng đồng nhất trên mọi màn hình",
+        text: "Nhận diện phát triển từ logo CAO đậm nét: chữ đen mạnh mẽ, bảng màu xám trung tính cho cảm giác gọn gàng và nhiều khoảng trắng để ảnh nail luôn là nhân vật chính. Một hệ chữ đơn giản giúp tiêu đề và tên dịch vụ dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/67z1KjLr-BEAUTY-WELLNESS-Nail-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/67z1KjLr-BEAUTY-WELLNESS-Nail-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
-              { v: "Black and white for a clean, modern mood" },
-              { v: "Soft grey so photos stay in focus" },
-              { v: "Bold logo, light elegant headings" }
+              { v: "Đen và trắng tạo không khí hiện đại, gọn gàng" },
+              { v: "Xám nhẹ để ảnh luôn là tâm điểm" },
+              { v: "Logo đậm, tiêu đề mảnh và thanh lịch" }
             ]
           }
         ]
@@ -114,43 +131,43 @@ window.PRODUCTS.push({
 
       /* ---------- 04 ---------- */
       {
-        label: "Interface Design",
-        title: "Make the first screen show the studio's style, the designs and the next step",
-        text: "The layout is built in three steps: a calm welcome block with the brand voice, a gallery of nail designs, and a clear service list with a booking button.",
+        label: "Thiết kế giao diện",
+        title: "Để màn hình đầu tiên thể hiện phong cách tiệm, mẫu nail và bước tiếp theo",
+        text: "Bố cục được dựng theo ba bước: khối chào nhẹ nhàng mang giọng điệu thương hiệu, bộ sưu tập mẫu nail, và danh sách dịch vụ rõ ràng kèm nút đặt lịch.",
         blocks: [
           {
             type: "module",
-            tag: "Step 1",
-            title: "A welcome block with the brand voice",
-            text: "A large serif greeting beside the vertical studio name tells visitors what the place feels like before they scroll.",
+            tag: "Bước 1",
+            title: "Khối chào mang giọng điệu thương hiệu",
+            text: "Lời chào chữ serif lớn đặt cạnh tên tiệm viết dọc cho khách cảm nhận không khí nơi này ngay trước khi cuộn trang.",
             chips: [
-              { k: "Before", v: "Generic intro text" },
-              { k: "After", v: "Welcome block on the first screen" },
-              { k: "Result", v: "The style is clear right away" }
+              { k: "Trước", v: "Đoạn giới thiệu chung chung" },
+              { k: "Sau", v: "Khối chào ngay màn hình đầu" },
+              { k: "Kết quả", v: "Phong cách hiện rõ ngay lập tức" }
             ],
             img: "assets/img/F4HzFsQX-BEAUTY-WELLNESS-Nail-outer.webp"
           },
           {
             type: "module",
-            tag: "Step 2",
-            title: "A gallery of nail designs",
-            text: "Real photos of finished nails sit in a clean grid with short names, so customers can pick a style without reading long text.",
+            tag: "Bước 2",
+            title: "Bộ sưu tập mẫu nail",
+            text: "Ảnh thật các bộ nail đã hoàn thiện nằm trong lưới gọn gàng cùng tên ngắn, để khách chọn mẫu mà không cần đọc dài.",
             chips: [
-              { k: "Before", v: "Text-only service list" },
-              { k: "After", v: "Photo grid with short names" },
-              { k: "Result", v: "Easier to choose a design" }
+              { k: "Trước", v: "Danh sách dịch vụ chỉ có chữ" },
+              { k: "Sau", v: "Lưới ảnh kèm tên ngắn gọn" },
+              { k: "Kết quả", v: "Dễ chọn mẫu hơn" }
             ],
             img: "assets/img/4ZH0wrvC-BEAUTY-WELLNESS-Nail-inner.webp"
           },
           {
             type: "module",
-            tag: "Step 3",
-            title: "A real work photo that builds trust",
-            text: "A close photo of a technician working on a client's nails shows real skill and care, which helps new customers feel safe before booking.",
+            tag: "Bước 3",
+            title: "Ảnh làm việc thật tạo niềm tin",
+            text: "Ảnh cận cảnh kỹ thuật viên đang làm nail cho khách cho thấy tay nghề và sự tận tâm, giúp khách mới yên tâm hơn trước khi đặt lịch.",
             chips: [
-              { k: "Before", v: "Generic stock images" },
-              { k: "After", v: "Real photos of the work" },
-              { k: "Result", v: "More trust for new customers" }
+              { k: "Trước", v: "Ảnh stock chung chung" },
+              { k: "Sau", v: "Ảnh thật khi làm việc" },
+              { k: "Kết quả", v: "Khách mới tin tưởng hơn" }
             ],
             img: "assets/img/QjYmryJC-BEAUTY-WELLNESS-Nail-brand.webp"
           }
@@ -159,30 +176,32 @@ window.PRODUCTS.push({
 
       /* ---------- 05 ---------- */
       {
-        label: "Method & Result",
-        title: "A clear design process for a nail salon website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next beauty and wellness websites.",
+        label: "Quy trình & Kết quả",
+        title: "Quy trình thiết kế rõ ràng cho một website tiệm nail",
+        text: "Từ dự án này, quy trình đi từ cảm nhận thương hiệu đến hành động của khách, và có thể dùng lại cho các website làm đẹp, chăm sóc sức khoẻ tiếp theo.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Hiểu thương hiệu", "User flow & wireframe", "Thiết kế giao diện", "Kiểm tra trên mọi thiết bị", "Liên tục cải thiện"]
           },
           {
             type: "metrics",
             items: [
-              { k: "Main colors", v: "3", d: "Black, white and grey, used on every screen" },
-              { k: "Key actions", v: "2", d: "Look at designs, or book a set" }
+              { k: "Màu chủ đạo", v: "3", d: "Đen, trắng và xám, dùng trên mọi màn hình" },
+              { k: "Hành động chính", v: "2", d: "Xem mẫu nail hoặc đặt lịch làm nail" }
             ]
           },
-          { type: "image", src: "assets/img/35fMqvQ0-BEAUTY-WELLNESS-Nail-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/35fMqvQ0-BEAUTY-WELLNESS-Nail-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
+
     contact: {
       email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });
+})();

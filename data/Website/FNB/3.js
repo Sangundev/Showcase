@@ -1,9 +1,13 @@
-// website fnb 3
+// website fnb 3 - Chái Nhà Xanh
+(function () {
+const FIGMA_URL = "https://www.figma.com/proto/38DHneETDcdUeVzhL1fvFe/amthuc_nguyenthihien_1040525_t7?node-id=355-2&t=f3Hio9XilibiyjwF-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=355%3A2";
+const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "website-fnb-3",
   file: "website-fnb-3",
-  name: "Chái Nhà Xanh - Vegetarian Restaurant Website",
+  name: "Chái Nhà Xanh - Website Nhà Hàng Chay",
   imgs: [
     "assets/img/PZFPYSsm-Fn-B-vegetarian-restaurant-main.webp",
     "assets/img/0ySxgcDv-Fn-B-vegetarian-restaurant-main1.webp"
@@ -17,18 +21,30 @@ window.PRODUCTS.push({
   fit: "iPhone Duo",
   label: "Web design",
   field: "Food & Beverage",
+  year: "2025",
+
+  // Link Figma ở cấp sản phẩm (phòng khi renderer đọc ở đây)
+  figma: FIGMA_URL,
+  figmaUrl: FIGMA_URL,
+  figmaImg: FIGMA_IMG,
 
   detail: {
     popup: true,
     eyebrow: "CASE 15 · WEB DESIGN · FOOD & BEVERAGE",
     title: "Chái Nhà Xanh",
-    lead: "A warm, homely website that makes vegetarian dishes look rich and inviting, like a meal in a countryside house.",
-    desc: "Website design for Chái Nhà Xanh: earthy brown and mustard brand identity, menu showcase and a simple table booking flow, designed mobile-first.",
+    lead: "Website ấm áp, mộc mạc, khiến các món chay trông đậm đà và hấp dẫn như một bữa cơm trong căn nhà miền quê.",
+    desc: "Thiết kế website cho Chái Nhà Xanh: nhận diện nâu đất và vàng nghệ, khu vực giới thiệu thực đơn và luồng đặt bàn đơn giản, thiết kế ưu tiên mobile.",
     meta: [
-      { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Vai trò", v: "UI/UX Designer" },
+      { k: "Thời gian", v: "2025" }
     ],
     hero: "assets/img/7xWj6y10-Fn-B-vegetarian-restaurant-brand.webp",
+
+    // Link Figma ở cấp detail
+    figma: FIGMA_URL,
+    figmaUrl: FIGMA_URL,
+    figmaImg: FIGMA_IMG,
+
     duo: {
       src: "assets/duo/index.html",
       outer: "assets/img/YBnH9PVP-Fn-B-vegetarian-restaurant-outer.webp",
@@ -46,24 +62,25 @@ window.PRODUCTS.push({
         standing: "Dựng máy hình chữ A để trưng bày hệ thống nhận diện như một tấm menu đặt trên bàn: bảng màu nâu, vàng và kiểu chữ nhìn rõ từ xa.",
         durability: "Nâu đất, vàng nghệ và kem đào được dùng nhất quán trên mọi màn hình, từ logo chữ đến ảnh món ăn và form đặt bàn."
       },
-      figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figma: FIGMA_URL,
+      figmaUrl: FIGMA_URL,
+      figmaImg: FIGMA_IMG
     },
+
     sections: [
       /* ---------- 01 ---------- */
       {
-        label: "Context & Challenge",
-        title: "A vegetarian house with a homely feeling, and a website that must carry it",
-        text: "Chái Nhà Xanh serves vegetarian dishes in a warm, rustic space. The website had to show the place, the dishes and the address, and make people want to book a table.",
+        label: "Bối cảnh & Thách thức",
+        title: "Một ngôi nhà chay mang cảm giác thân quen, website phải chuyển tải được điều đó",
+        text: "Chái Nhà Xanh phục vụ các món chay trong một không gian mộc mạc, ấm áp. Website cần cho thấy quán, các món ăn và địa chỉ, để người xem muốn đặt bàn.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "Vegetarian food must look rich and appetizing, not plain" },
-              { n: "02", t: "The homely, countryside feel is hard to show on a screen" },
-              { n: "03", t: "A new place needs people to find the address and book fast" },
-              { n: "04", t: "Visitors should be guided to one action: book a table" }
+              { n: "01", t: "Món chay phải trông đậm đà và hấp dẫn, không được nhạt nhòa" },
+              { n: "02", t: "Cảm giác thân quen của ngôi nhà miền quê rất khó truyền tải qua màn hình" },
+              { n: "03", t: "Quán mới cần để khách tìm thấy địa chỉ và đặt bàn thật nhanh" },
+              { n: "04", t: "Người xem cần được dẫn đến một hành động duy nhất: đặt bàn" }
             ]
           }
         ]
@@ -71,24 +88,24 @@ window.PRODUCTS.push({
 
       /* ---------- 02 ---------- */
       {
-        label: "Analysis",
-        title: "From the visitor's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to booking a table, there are a few points where visitors tend to stop.",
+        label: "Phân tích",
+        title: "Từ hành trình của người xem, tìm ra điểm dễ rời đi",
+        text: "Nhìn từ lúc vào trang đến lúc đặt bàn, có vài điểm người xem thường dừng lại.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: visitors must see the place, the signature dishes and the address on the first screen." },
+          { type: "callout", text: "Nút thắt lớn nhất: người xem phải thấy được không gian quán, các món đặc trưng và địa chỉ ngay ở màn hình đầu tiên." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",     d: "Search · social media · map",      c: 2, r: 1 },
-              { id: "b", t: "First screen",     d: "Logo · space photo · address",     c: 2, r: 2 },
-              { id: "c", t: "Look at the menu", d: "Dishes · photos",                  c: 1, r: 3 },
-              { id: "d", t: "See the place",    d: "Interior · story · hours",         c: 3, r: 3 },
-              { id: "e", t: "Book a table",     d: "Booking form · directions",        c: 2, r: 4, hl: true }
+              { id: "a", t: "Vào trang",        d: "Tìm kiếm · mạng xã hội · bản đồ",  c: 2, r: 1 },
+              { id: "b", t: "Màn hình đầu",     d: "Logo · ảnh không gian · địa chỉ",  c: 2, r: 2 },
+              { id: "c", t: "Xem thực đơn",     d: "Món ăn · hình ảnh",                c: 1, r: 3 },
+              { id: "d", t: "Xem không gian",   d: "Nội thất · câu chuyện · giờ mở",   c: 3, r: 3 },
+              { id: "e", t: "Đặt bàn",          d: "Form đặt bàn · chỉ đường",         c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -96,17 +113,17 @@ window.PRODUCTS.push({
 
       /* ---------- 03 ---------- */
       {
-        label: "Brand System",
-        title: "Earthy brown with mustard yellow, used the same way on every screen",
-        text: "The identity follows the rustic feeling of the restaurant: deep brown for warmth, mustard yellow for appetite and soft peach cream for calm. A bold serif logo and one clear type system keep headings and menu text readable.",
+        label: "Hệ thống thương hiệu",
+        title: "Nâu đất cùng vàng nghệ, dùng đồng nhất trên mọi màn hình",
+        text: "Nhận diện bám theo cảm giác mộc mạc của nhà hàng: nâu đậm cho sự ấm áp, vàng nghệ gợi cảm giác thèm ăn và kem đào cho sự bình yên. Logo chữ có chân đậm nét cùng một hệ chữ rõ ràng giúp tiêu đề và thực đơn dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/gFJr9WGP-Fn-B-vegetarian-restaurant-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/gFJr9WGP-Fn-B-vegetarian-restaurant-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
-              { v: "Earthy brown for a warm, natural mood" },
-              { v: "Mustard yellow for appetite and key actions" },
-              { v: "Peach cream background so food photos stand out" }
+              { v: "Nâu đất tạo không khí ấm áp, tự nhiên" },
+              { v: "Vàng nghệ gợi cảm giác thèm ăn và dùng cho hành động chính" },
+              { v: "Nền kem đào để ảnh món ăn nổi bật" }
             ]
           }
         ]
@@ -114,43 +131,43 @@ window.PRODUCTS.push({
 
       /* ---------- 04 ---------- */
       {
-        label: "Interface Design",
-        title: "Make the first screen show the place, the dishes and the booking form",
-        text: "The layout is built in three steps: a banner with the restaurant story, a menu with rich food photos, and a simple booking form.",
+        label: "Thiết kế giao diện",
+        title: "Để màn hình đầu tiên thể hiện không gian quán, món ăn và form đặt bàn",
+        text: "Bố cục được dựng theo ba bước: banner kể câu chuyện nhà hàng, thực đơn với ảnh món ăn đậm đà, và một form đặt bàn đơn giản.",
         blocks: [
           {
             type: "module",
-            tag: "Step 1",
-            title: "A banner with the place and the brand story",
-            text: "A round food photo, the logo and the address tell visitors what the restaurant is like before they read a word.",
+            tag: "Bước 1",
+            title: "Banner với không gian quán và câu chuyện thương hiệu",
+            text: "Một bức ảnh món ăn hình tròn, logo và địa chỉ cho người xem biết quán mang không khí thế nào trước khi đọc bất kỳ chữ nào.",
             chips: [
-              { k: "Before", v: "Address buried at the bottom" },
-              { k: "After", v: "Logo and address on the first screen" },
-              { k: "Result", v: "Easier to find the place" }
+              { k: "Trước", v: "Địa chỉ nằm tận cuối trang" },
+              { k: "Sau", v: "Logo và địa chỉ ngay màn hình đầu" },
+              { k: "Kết quả", v: "Dễ tìm đến quán hơn" }
             ],
             img: "assets/img/YBnH9PVP-Fn-B-vegetarian-restaurant-outer.webp"
           },
           {
             type: "module",
-            tag: "Step 2",
-            title: "Menu with real food photos",
-            text: "Dishes are shown as large photos on a warm background with short names, so vegetarian food looks rich and easy to scan.",
+            tag: "Bước 2",
+            title: "Thực đơn với ảnh món ăn thật",
+            text: "Các món được trình bày bằng ảnh lớn trên nền ấm kèm tên ngắn gọn, để món chay trông đậm đà và dễ lướt xem.",
             chips: [
-              { k: "Before", v: "Text-only menu" },
-              { k: "After", v: "Photos plus short names" },
-              { k: "Result", v: "More appetizing, easier to scan" }
+              { k: "Trước", v: "Thực đơn chỉ có chữ" },
+              { k: "Sau", v: "Ảnh kèm tên ngắn gọn" },
+              { k: "Kết quả", v: "Hấp dẫn hơn và dễ lướt xem hơn" }
             ],
             img: "assets/img/7xWj6y10-Fn-B-vegetarian-restaurant-brand.webp"
           },
           {
             type: "module",
-            tag: "Step 3",
-            title: "A simple booking form",
-            text: "A short form with a few fields and one clear button lets visitors book a table without leaving the page.",
+            tag: "Bước 3",
+            title: "Form đặt bàn đơn giản",
+            text: "Một form ngắn với vài trường và một nút rõ ràng cho phép khách đặt bàn ngay trên trang mà không cần rời đi.",
             chips: [
-              { k: "Before", v: "Booking only by phone" },
-              { k: "After", v: "Short form on the page" },
-              { k: "Result", v: "Easier to book" }
+              { k: "Trước", v: "Chỉ đặt bàn qua điện thoại" },
+              { k: "Sau", v: "Form ngắn ngay trên trang" },
+              { k: "Kết quả", v: "Đặt bàn dễ hơn" }
             ],
             img: "assets/img/SwyBRpQz-Fn-B-vegetarian-restaurant-inner.webp"
           }
@@ -159,30 +176,32 @@ window.PRODUCTS.push({
 
       /* ---------- 05 ---------- */
       {
-        label: "Method & Result",
-        title: "A clear design process for a restaurant website",
-        text: "From this project, the process goes from brand feeling to the visitor's action, and can be reused for the next food and drink websites.",
+        label: "Quy trình & Kết quả",
+        title: "Quy trình thiết kế rõ ràng cho một website nhà hàng",
+        text: "Từ dự án này, quy trình đi từ cảm nhận thương hiệu đến hành động của người xem, và có thể dùng lại cho các website ăn uống tiếp theo.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Hiểu thương hiệu", "User flow & wireframe", "Thiết kế giao diện", "Kiểm tra trên mọi thiết bị", "Liên tục cải thiện"]
           },
           {
             type: "metrics",
             items: [
-              { k: "Main colors", v: "3", d: "Brown, mustard and peach cream, used on every screen" },
-              { k: "Key actions", v: "2", d: "View the menu, or book a table" }
+              { k: "Màu chủ đạo", v: "3", d: "Nâu, vàng nghệ và kem đào, dùng trên mọi màn hình" },
+              { k: "Hành động chính", v: "2", d: "Xem thực đơn hoặc đặt bàn" }
             ]
           },
-          { type: "image", src: "assets/img/0ySxgcDv-Fn-B-vegetarian-restaurant-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/0ySxgcDv-Fn-B-vegetarian-restaurant-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
+
     contact: {
       email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });
+})();

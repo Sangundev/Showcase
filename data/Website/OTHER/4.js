@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 27 · WEB DESIGN · OTHER FIELDS",
     title: "Tâm Sen",
     lead: "A fresh green website that brings farming, fertilizer and real estate together under one trusted name.",
-    desc: "Website design for Tâm Sen Corp: a green brand identity from the lotus logo, clear sections for each business area, real product and project photography, and a simple way to get in touch, designed mobile-first.",
+    desc: "Website design for Tâm Sen Corp, a company working in agriculture, fertilizer and real estate. A green brand identity taken from the lotus logo, clear sections for each business area, real product and project photography, and a simple way to get in touch, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/Zp8xsfyD-Other-fields-Multidisciplinary-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Xanh lá từ logo Tâm Sen được dùng nhất quán trên mọi màn hình, từ banner đến thẻ sản phẩm và nút liên hệ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/LHhtR4yvAy7FEHMWR7LQSA/dalinhvuc_tamsen2?node-id=3401-1424&t=9g2fciHkco4VpQrl-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3401%3A1424",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -63,7 +65,7 @@ window.PRODUCTS.push({
               { n: "01", t: "Several business fields can make a website feel scattered" },
               { n: "02", t: "Farmers, buyers and property investors look for very different information" },
               { n: "03", t: "Product and project photos need to feel real to build trust" },
-              { n: "04", t: "Visitors should be guided to one action: find their field and contact the team" }
+              { n: "04", t: "Visitors should be guided to one action: find their field, then contact the team" }
             ]
           }
         ]
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From each customer's journey, find where people may leave",
+        title: "Mapping each customer's journey to find where people drop off",
         text: "Looking at the path from landing on the page to contacting the company, there are a few points where different customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: visitors must see the brand and find their own field within the first screens." },
@@ -81,11 +83,11 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · referral",    c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Logo · promise · field menu",         c: 2, r: 2 },
-              { id: "c", t: "Pick a field",       d: "Agriculture · fertilizer · property", c: 1, r: 3 },
-              { id: "d", t: "See the proof",      d: "Products · projects · videos",        c: 3, r: 3 },
-              { id: "e", t: "Contact the team",   d: "Phone · message · hotline",           c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",     d: "Search · social media · referral",    c: 2, r: 1 },
+              { id: "b", t: "First screen",     d: "Logo · promise · field menu",         c: 2, r: 2 },
+              { id: "c", t: "Pick a field",     d: "Agriculture · fertilizer · property", c: 1, r: 3 },
+              { id: "d", t: "See the proof",    d: "Products · projects · videos",        c: 3, r: 3 },
+              { id: "e", t: "Contact the team", d: "Phone · message · hotline",           c: 2, r: 4, hl: true }
             ],
             edges: [
               ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Fresh green with a lotus accent, used the same way on every screen",
-        text: "The identity grows from the round Tâm Sen logo: fresh green for farming and growth, a warm orange and red lotus accent for energy, and a clean white base so photos of fruit, fields and buildings stay in focus. One clear type system keeps every field readable.",
+        title: "Fresh green with a lotus accent, applied consistently on every screen",
+        text: "The identity grows from the round Tâm Sen logo: fresh green for farming and growth, a warm orange and red lotus accent for energy, and a clean white base that keeps photos of fruit, fields and buildings in focus. A single type system keeps every field readable.",
         blocks: [
           { type: "image", src: "assets/img/3yhh59L9-Other-fields-Multidisciplinary-system.webp", alt: "Color and typography system" },
           {
@@ -115,8 +117,8 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show the brand, each field and the proof",
-        text: "The layout is built in three steps: a banner that shows the main business with the logo, a clear grid for each field, and a proof section with real products and projects.",
+        title: "The first screens show the brand, each field and the proof",
+        text: "The layout is built in three steps: a banner with a real project and the logo, a clear grid for each field, and a proof section with real products and videos.",
         blocks: [
           {
             type: "module",
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a multi-sector company website",
-        text: "From this project, the process goes from brand feeling to each customer's action, and can be reused for the next corporate websites that cover several fields.",
+        text: "The process moves from brand feeling to each customer's action, and can be reused for future corporate websites that cover several fields.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

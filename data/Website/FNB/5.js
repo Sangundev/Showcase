@@ -1,9 +1,13 @@
-// website fnb 5
+// website fnb 5 - Gia Khang Coffee & Tea
+(function () {
+const FIGMA_URL = "https://www.figma.com/proto/I8MogJJSzykmDrCZMtxyqz/nuocuongbanhkeo_ledotrongkhoa?node-id=3655-1298&t=MNVgnfWIT9cWU0FW-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3655%3A1298";
+const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "website-fnb-5",
   file: "website-fnb-5",
-  name: "Gia Khang - Coffee & Tea Website",
+  name: "Gia Khang - Website Cà Phê & Trà",
   imgs: [
     "assets/img/ZpS7wHkK-Fn-B-coffee-main.webp",
     "assets/img/5xvQVKzz-Fn-B-coffee-main1.webp"
@@ -17,18 +21,30 @@ window.PRODUCTS.push({
   fit: "iPhone Duo",
   label: "Web design",
   field: "Food & Beverage",
+  year: "2025",
+
+  // Link Figma ở cấp sản phẩm (phòng khi renderer đọc ở đây)
+  figma: FIGMA_URL,
+  figmaUrl: FIGMA_URL,
+  figmaImg: FIGMA_IMG,
 
   detail: {
     popup: true,
     eyebrow: "CASE 21 · WEB DESIGN · FOOD & BEVERAGE",
     title: "Gia Khang",
-    lead: "A warm, welcoming website that makes a neighborhood coffee and tea shop feel cozy and easy to order from.",
-    desc: "Website design for Gia Khang Coffee & Tea: a brown and red brand identity taken from the shop sign, a cozy space gallery, a menu with drink photos and a simple flow to choose a drink and visit, designed mobile-first.",
+    lead: "Website ấm áp, thân thiện, khiến một quán cà phê và trà trong khu phố trở nên ấm cúng và dễ gọi món.",
+    desc: "Thiết kế website cho Gia Khang Coffee & Tea: nhận diện nâu và đỏ lấy từ bảng hiệu quán, bộ sưu tập không gian ấm cúng, thực đơn có ảnh món nước và luồng chọn món rồi ghé quán đơn giản, thiết kế ưu tiên mobile.",
     meta: [
-      { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Vai trò", v: "UI/UX Designer" },
+      { k: "Thời gian", v: "2025" }
     ],
     hero: "assets/img/FbqDqY0B-Fn-B-coffee-brand.webp",
+
+    // Link Figma ở cấp detail
+    figma: FIGMA_URL,
+    figmaUrl: FIGMA_URL,
+    figmaImg: FIGMA_IMG,
+
     duo: {
       src: "assets/duo/index.html",
       outer: "assets/img/qFMvKp40-Fn-B-coffee-outer.webp",
@@ -46,24 +62,25 @@ window.PRODUCTS.push({
         standing: "Dựng máy hình chữ A để trưng bày hệ thống nhận diện: bảng màu nâu và đỏ, kiểu chữ và logo tròn nhìn rõ từ xa.",
         durability: "Nâu và đỏ từ bảng hiệu Gia Khang được dùng nhất quán trên mọi màn hình, từ banner đến thẻ món nước và nút chọn món."
       },
-      figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figma: FIGMA_URL,
+      figmaUrl: FIGMA_URL,
+      figmaImg: FIGMA_IMG
     },
+
     sections: [
       /* ---------- 01 ---------- */
       {
-        label: "Context & Challenge",
-        title: "A neighborhood coffee and tea shop with a friendly feel, and a website that must feel just as warm",
-        text: "Gia Khang Coffee & Tea serves coffee and tea in a cozy corner space. The website had to show the shop's personality, present the menu clearly and make people want to visit.",
+        label: "Bối cảnh & Thách thức",
+        title: "Một quán cà phê và trà thân thiện trong khu phố, website cũng phải ấm áp như vậy",
+        text: "Gia Khang Coffee & Tea phục vụ cà phê và trà trong một góc quán ấm cúng. Website cần cho thấy cá tính của quán, trình bày thực đơn rõ ràng và khiến người xem muốn ghé thăm.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "The cozy feel of the shop is hard to show on a screen" },
-              { n: "02", t: "A paper-style menu can feel dense and hard to scan on a phone" },
-              { n: "03", t: "Customers look for offers and prices before they decide to visit" },
-              { n: "04", t: "Visitors should be guided to one action: pick a drink and come to the shop" }
+              { n: "01", t: "Cảm giác ấm cúng của quán rất khó truyền tải qua màn hình" },
+              { n: "02", t: "Thực đơn giấy dạng dày đặc chữ khó lướt xem trên điện thoại" },
+              { n: "03", t: "Khách tìm ưu đãi và giá trước khi quyết định ghé quán" },
+              { n: "04", t: "Người xem cần được dẫn đến một hành động duy nhất: chọn món và ghé quán" }
             ]
           }
         ]
@@ -71,24 +88,24 @@ window.PRODUCTS.push({
 
       /* ---------- 02 ---------- */
       {
-        label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to visiting the shop, there are a few points where customers tend to stop.",
+        label: "Phân tích",
+        title: "Từ hành trình của khách, tìm ra điểm khách dễ rời đi",
+        text: "Nhìn từ lúc khách vào trang đến lúc ghé quán, có vài điểm khách thường dừng lại.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: customers must see the shop's mood, an offer and the drinks on the first screens." },
+          { type: "callout", text: "Nút thắt lớn nhất: khách phải thấy được không khí quán, một ưu đãi và các món nước ngay ở những màn hình đầu tiên." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · map",         c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Logo · offer · drink photo",          c: 2, r: 2 },
-              { id: "c", t: "Browse the menu",    d: "Coffee · tea · photos · prices",      c: 1, r: 3 },
-              { id: "d", t: "See the space",      d: "Gallery · address · opening hours",   c: 3, r: 3 },
-              { id: "e", t: "Order or visit",     d: "Order button · directions",           c: 2, r: 4, hl: true }
+              { id: "a", t: "Vào trang",        d: "Tìm kiếm · mạng xã hội · bản đồ",       c: 2, r: 1 },
+              { id: "b", t: "Màn hình đầu",     d: "Logo · ưu đãi · ảnh món nước",          c: 2, r: 2 },
+              { id: "c", t: "Xem thực đơn",     d: "Cà phê · trà · hình ảnh · giá",         c: 1, r: 3 },
+              { id: "d", t: "Xem không gian",   d: "Thư viện ảnh · địa chỉ · giờ mở cửa",   c: 3, r: 3 },
+              { id: "e", t: "Gọi món / ghé quán", d: "Nút gọi món · chỉ đường",             c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -96,17 +113,17 @@ window.PRODUCTS.push({
 
       /* ---------- 03 ---------- */
       {
-        label: "Brand System",
-        title: "Coffee brown with a warm red, used the same way on every screen",
-        text: "The identity grows from the round Gia Khang sign: deep brown for coffee and comfort, warm red for energy and offers, and a soft cream base so drink photos stay in focus. One clear type system keeps drink names and prices readable.",
+        label: "Hệ thống thương hiệu",
+        title: "Nâu cà phê cùng đỏ ấm, dùng đồng nhất trên mọi màn hình",
+        text: "Nhận diện phát triển từ bảng hiệu tròn của Gia Khang: nâu đậm cho cà phê và sự dễ chịu, đỏ ấm cho năng lượng và ưu đãi, cùng nền kem nhẹ để ảnh món nước luôn là tâm điểm. Một hệ chữ rõ ràng giúp tên món và giá dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/wFPCqtKX-Fn-B-coffee-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/wFPCqtKX-Fn-B-coffee-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
-              { v: "Brown for coffee and comfort" },
-              { v: "Red for energy and offers" },
-              { v: "Cream base so drink photos stand out" }
+              { v: "Nâu gợi cà phê và sự dễ chịu" },
+              { v: "Đỏ tạo năng lượng và làm nổi bật ưu đãi" },
+              { v: "Nền kem để ảnh món nước nổi bật" }
             ]
           }
         ]
@@ -114,43 +131,43 @@ window.PRODUCTS.push({
 
       /* ---------- 04 ---------- */
       {
-        label: "Interface Design",
-        title: "Make the first screens show the shop, the offer and the drinks",
-        text: "The layout is built in three steps: a banner with the shop's welcome and a clear offer, a menu with drink photos, and a gallery of the cozy space.",
+        label: "Thiết kế giao diện",
+        title: "Để những màn hình đầu tiên thể hiện quán, ưu đãi và các món nước",
+        text: "Bố cục được dựng theo ba bước: banner với lời chào của quán kèm ưu đãi rõ ràng, thực đơn có ảnh món nước, và thư viện ảnh không gian ấm cúng.",
         blocks: [
           {
             type: "module",
-            tag: "Step 1",
-            title: "A banner with a welcome and an offer",
-            text: "A warm welcome, a bold offer price and a photo of a cold drink tell visitors what the shop offers before they read a word.",
+            tag: "Bước 1",
+            title: "Banner với lời chào và ưu đãi",
+            text: "Lời chào ấm áp, giá ưu đãi nổi bật và ảnh một ly nước mát cho người xem biết quán có gì trước khi đọc bất kỳ chữ nào.",
             chips: [
-              { k: "Before", v: "Offers hidden in the menu" },
-              { k: "After", v: "Offer on the first screen" },
-              { k: "Result", v: "Interest built right away" }
+              { k: "Trước", v: "Ưu đãi nằm lẫn trong thực đơn" },
+              { k: "Sau", v: "Ưu đãi ngay màn hình đầu" },
+              { k: "Kết quả", v: "Sự quan tâm có ngay lập tức" }
             ],
             img: "assets/img/FbqDqY0B-Fn-B-coffee-brand.webp"
           },
           {
             type: "module",
-            tag: "Step 2",
-            title: "A menu with drink photos",
-            text: "Drinks sit in clean cards with a photo, a short name and a price, so customers can compare and choose quickly.",
+            tag: "Bước 2",
+            title: "Thực đơn có ảnh món nước",
+            text: "Các món nước nằm trong thẻ gọn gàng kèm ảnh, tên ngắn và giá, để khách so sánh và chọn thật nhanh.",
             chips: [
-              { k: "Before", v: "Text-only paper menu" },
-              { k: "After", v: "Photo cards with prices" },
-              { k: "Result", v: "More appetizing, easier to scan" }
+              { k: "Trước", v: "Menu giấy chỉ có chữ" },
+              { k: "Sau", v: "Thẻ ảnh kèm giá" },
+              { k: "Kết quả", v: "Hấp dẫn hơn và dễ lướt xem hơn" }
             ],
             img: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp"
           },
           {
             type: "module",
-            tag: "Step 3",
-            title: "A gallery of the cozy space",
-            text: "Photos of the shop's seats, plants and corners show the atmosphere, so customers can picture themselves sitting there.",
+            tag: "Bước 3",
+            title: "Thư viện ảnh không gian ấm cúng",
+            text: "Ảnh những chỗ ngồi, cây xanh và góc nhỏ của quán cho thấy không khí nơi này, để khách hình dung được mình ngồi ở đó.",
             chips: [
-              { k: "Before", v: "A single photo of the shop" },
-              { k: "After", v: "A gallery with carousel" },
-              { k: "Result", v: "Stronger reason to visit" }
+              { k: "Trước", v: "Chỉ một ảnh duy nhất của quán" },
+              { k: "Sau", v: "Thư viện ảnh dạng băng chuyền" },
+              { k: "Kết quả", v: "Lý do ghé quán mạnh hơn" }
             ],
             img: "assets/img/qFMvKp40-Fn-B-coffee-outer.webp"
           }
@@ -159,30 +176,32 @@ window.PRODUCTS.push({
 
       /* ---------- 05 ---------- */
       {
-        label: "Method & Result",
-        title: "A clear design process for a coffee and tea shop website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next cafe and drink websites.",
+        label: "Quy trình & Kết quả",
+        title: "Quy trình thiết kế rõ ràng cho một website quán cà phê và trà",
+        text: "Từ dự án này, quy trình đi từ cảm nhận thương hiệu đến hành động của khách, và có thể dùng lại cho các website quán cà phê, đồ uống tiếp theo.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Hiểu thương hiệu", "User flow & wireframe", "Thiết kế giao diện", "Kiểm tra trên mọi thiết bị", "Liên tục cải thiện"]
           },
           {
             type: "metrics",
             items: [
-              { k: "Main colors", v: "3", d: "Brown, red and cream, used on every screen" },
-              { k: "Key actions", v: "2", d: "Choose a drink, or visit the shop" }
+              { k: "Màu chủ đạo", v: "3", d: "Nâu, đỏ và kem, dùng trên mọi màn hình" },
+              { k: "Hành động chính", v: "2", d: "Chọn món nước hoặc ghé quán" }
             ]
           },
-          { type: "image", src: "assets/img/5xvQVKzz-Fn-B-coffee-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/5xvQVKzz-Fn-B-coffee-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
+
     contact: {
       email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });
+})();

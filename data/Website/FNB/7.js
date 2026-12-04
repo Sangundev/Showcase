@@ -23,10 +23,10 @@ window.PRODUCTS.push({
     eyebrow: "CASE 41 · WEB DESIGN · F&B BEER",
     title: "Bảo Anh",
     lead: "A warm yellow and red website that brings the lively feeling of Hanoi draft beer to every screen.",
-    desc: "Website design for Bảo Anh Bia Hơi Hà Nội, a draft beer restaurant of Habeco: a golden yellow and red identity taken from the round logo, large photos of beer and Hanoi-style dishes, a food corner with a clear menu, promotions, and a simple way to find the restaurant and book a table, designed mobile-first.",
+    desc: "Website design for Bảo Anh Bia Hơi Hà Nội, a draft beer restaurant of Habeco. The golden yellow and red identity comes from the round logo, backed by large photos of beer and Hanoi-style dishes, a food corner with a clear menu, promotions, and a simple way to find the restaurant and book a table. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Year", v: "2025" }
     ],
     hero: "assets/img/zVgTfYRd-Fn-B-beer-brand.webp",
     duo: {
@@ -47,8 +47,8 @@ window.PRODUCTS.push({
         durability: "Vàng và đỏ từ logo Bảo Anh được dùng nhất quán trên mọi màn hình, từ banner đến thẻ món ăn và nút đặt bàn."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+        "https://www.figma.com/proto/p06yrWVlYtWGYPVqydEArV/amthuc_tranquangnam?node-id=1734-278&t=P7zk7oWGrMaNVrcO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1734%3A278",
+      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -72,7 +72,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "From the customer’s journey, find where people may leave",
         text: "Looking at the path from landing on the page to booking a table, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see tempting food and beer, plus where the restaurant is, on the first screens." },
@@ -81,14 +81,14 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",        d: "Search · social media · referral",       c: 2, r: 1 },
-              { id: "b", t: "First screen",        d: "Logo · beer photo · booking button",     c: 2, r: 2 },
-              { id: "c", t: "Browse the menu",     d: "Dishes · beer · prices",                 c: 1, r: 3 },
-              { id: "d", t: "Check promotions",    d: "Offers · events · location",             c: 3, r: 3 },
-              { id: "e", t: "Book a table",        d: "Booking button · map · message",         c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",     d: "Search · social media · referral",   c: 2, r: 1 },
+              { id: "b", t: "First screen",     d: "Logo · beer photo · booking button", c: 2, r: 2 },
+              { id: "c", t: "Browse the menu",  d: "Dishes · beer · prices",             c: 1, r: 3 },
+              { id: "d", t: "Check promotions", d: "Offers · events · location",         c: 3, r: 3 },
+              { id: "e", t: "Book a table",     d: "Booking button · map · message",     c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Golden yellow with red and brown, used the same way on every screen",
         text: "The identity grows from the round Bảo Anh logo: a golden yellow for beer and cheerfulness, a red accent for key highlights, and warm browns for a classic Hanoi feeling. One clear type system keeps dish names and headings easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/nqzqXXsV-Fn-B-beer-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/nqzqXXsV-Fn-B-beer-system.webp", alt: "Color and typography system of the Bảo Anh website" },
           {
             type: "chips",
             items: [
@@ -146,7 +146,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 3",
             title: "A food corner with a clear menu",
-            text: "A framed \"Food corner\" shows the dishes as a neat grid with photos and names, followed by a lively banner with the brand characters.",
+            text: "A framed “Food corner” shows the dishes as a neat grid with photos and names, followed by a lively banner with the brand characters.",
             chips: [
               { k: "Before", v: "A text-only menu list" },
               { k: "After", v: "A photo grid of dishes in one frame" },
@@ -161,7 +161,7 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a restaurant website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next restaurant and beer garden websites.",
+        text: "From this project, the process goes from brand feeling to the customer’s action, and can be reused for the next restaurant and beer garden websites.",
         blocks: [
           {
             type: "flow",
@@ -174,15 +174,15 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a dish, then book a table" }
             ]
           },
-          { type: "image", src: "assets/img/9m3c7T5p-Fn-B-beer-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/9m3c7T5p-Fn-B-beer-main1.webp", alt: "Final result of the Bảo Anh website" }
         ]
       }
     ],
     contact: {
-      email: "nguyenngocsang1682@email.com",
+      email: "nguyenngocsang1682@gmail.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });

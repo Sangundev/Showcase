@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 03 · WEB DESIGN · RETAIL",
     title: "The Fairy Tale",
     lead: "A sweet, playful online shop that makes accessories and plush gifts easy to browse and hard to resist.",
-    desc: "Website design for The Fairy Tale: pastel brand identity, product showcase and a simple shopping flow, designed mobile-first.",
+    desc: "Website design for The Fairy Tale, an online shop for fashion accessories and plush gifts. A pastel pink brand identity, a clear product showcase and a simple shopping flow, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Tông hồng pastel và nét vẽ dễ thương được dùng nhất quán trên mọi màn hình, từ banner đến thẻ sản phẩm và mục cam kết."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/Z0DavSAK0WkHh7EvW6dkHI/phukien_lethengocluan_1711224_t11_lt?node-id=2003-2740&t=IY1FlIhAPCvBhRVV-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2003%3A2740",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -62,7 +64,7 @@ window.PRODUCTS.push({
             items: [
               { n: "01", t: "A playful, girly brand feeling is hard to keep consistent across many pages" },
               { n: "02", t: "Many product types can make the page crowded and hard to scan" },
-              { n: "03", t: "New customers need reasons to trust an online shop: delivery, quality, returns" },
+              { n: "03", t: "New customers need reasons to trust an online shop: delivery, quality and returns" },
               { n: "04", t: "Promotions should be seen early without hiding the products" }
             ]
           }
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the shopper's journey, find where people may leave",
+        title: "Mapping the shopper's journey to find where people drop off",
         text: "Looking at the path from landing on the page to placing an order, there are a few points where shoppers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: shoppers must see the brand, the current offers and the main product groups on the first screen." },
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Soft pink pastel, used the same way on every screen",
-        text: "The identity is built around a pink palette from light blush to hot pink, with a soft neutral base. A playful script logo with flower details and one clear type system keep headings and product text readable.",
+        title: "Soft pink pastel, applied consistently on every screen",
+        text: "The identity is built around a pink palette from light blush to hot pink, with a soft neutral base. A playful script logo with flower details and a single type system keep headings and product text readable.",
         blocks: [
           { type: "image", src: "assets/img/zVxQknLF-RETAIL-Fashion-accessories-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screen show the brand, the offers and the product groups",
+        title: "The first screen shows the brand, the offers and the product groups",
         text: "The layout is built in three steps: a banner with the brand mood, product cards grouped by category, and a row of service promises that builds trust.",
         blocks: [
           {
@@ -146,7 +148,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 3",
             title: "Service promises that build trust",
-            text: "A row of five icons — home delivery, many offers, trusted quality, wide range and free checking — answers the shopper's doubts before they ask.",
+            text: "A row of five icons (home delivery, many offers, trusted quality, wide range and free checking) answers the shopper's doubts before they ask.",
             chips: [
               { k: "Before", v: "Policies hidden in the footer" },
               { k: "After", v: "Five promises on the home page" },
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a retail website",
-        text: "From this project, the process goes from brand feeling to the shopper's action, and can be reused for the next retail websites.",
+        text: "The process moves from brand feeling to the shopper's action, and can be reused for future retail websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

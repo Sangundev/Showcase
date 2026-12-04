@@ -23,10 +23,10 @@ window.PRODUCTS.push({
     eyebrow: "CASE 36 · WEB DESIGN · DESIGN & CONSTRUCTION",
     title: "Thacons",
     lead: "A solid charcoal and gold website that presents design and construction as reliable, durable and professional.",
-    desc: "Website design for Thacons, the design and construction brand of Tha Holdings: a charcoal and gold identity taken from the logo, large photos of finished villas and houses, a clear working process, featured projects, and a simple way to ask for advice, designed mobile-first.",
+    desc: "Website design for Thacons, the design and construction brand of Tha Holdings. The charcoal and gold identity comes from the logo, backed by large photos of finished villas and houses, a clear working process, featured projects, and a simple way to ask for advice. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Year", v: "2025" }
     ],
     hero: "assets/img/rfTLDDp6-IINTERIOR-CONSTRUCTION-design-construction-brand.webp",
     duo: {
@@ -47,8 +47,8 @@ window.PRODUCTS.push({
         durability: "Xám than và vàng từ logo Thacons được dùng nhất quán trên mọi màn hình, từ banner đến thẻ dự án và nút tư vấn."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+        "https://www.figma.com/proto/wfNdCFoOzVLPNyzuClxcTg/xaydung_thaholdings?node-id=3770-1461&t=31XTECl1OdfV6ddH-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3770%3A1461",
+      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -72,7 +72,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "From the customer’s journey, find where people may leave",
         text: "Looking at the path from landing on the page to asking for advice, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see real projects and a clear working process on the first screens." },
@@ -81,14 +81,14 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · referral",         c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Logo · project photo · consult button",    c: 2, r: 2 },
-              { id: "c", t: "Read the introduction", d: "Mission · experience · values",         c: 1, r: 3 },
-              { id: "d", t: "Check the process and projects", d: "Steps · featured projects",    c: 3, r: 3 },
-              { id: "e", t: "Ask for advice",     d: "Call button · message",                    c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",                   d: "Search · social media · referral",      c: 2, r: 1 },
+              { id: "b", t: "First screen",                   d: "Logo · project photo · consult button", c: 2, r: 2 },
+              { id: "c", t: "Read the introduction",          d: "Mission · experience · values",         c: 1, r: 3 },
+              { id: "d", t: "Check the process and projects", d: "Steps · featured projects",             c: 3, r: 3 },
+              { id: "e", t: "Ask for advice",                 d: "Call button · message",                 c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Charcoal with a gold accent, used the same way on every screen",
         text: "The identity grows from the THACONS logo: a charcoal gray for strength and stability, a warm gold accent for key highlights, and a white base so photos of buildings stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/whVp2Ftm-INTERIOR-CONSTRUCTION-design-construction-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/whVp2Ftm-INTERIOR-CONSTRUCTION-design-construction-system.webp", alt: "Color and typography system of the Thacons website" },
           {
             type: "chips",
             items: [
@@ -146,7 +146,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 3",
             title: "A short introduction of the company",
-            text: "An \"About the company\" section with a large title, a short paragraph and a \"Discover more\" button explains who Tha Holdings is and invites customers to learn more.",
+            text: "An “About the company” section with a large title, a short paragraph and a “Discover more” button explains who Tha Holdings is and invites customers to learn more.",
             chips: [
               { k: "Before", v: "A long, dense company profile" },
               { k: "After", v: "A short introduction with one button" },
@@ -161,7 +161,7 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a construction company website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next design and construction websites.",
+        text: "From this project, the process goes from brand feeling to the customer’s action, and can be reused for the next design and construction websites.",
         blocks: [
           {
             type: "flow",
@@ -174,15 +174,15 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the projects, then ask for advice" }
             ]
           },
-          { type: "image", src: "assets/img/vC1Gksw6-INTERIOR-CONSTRUCTION-design-construction.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/vC1Gksw6-INTERIOR-CONSTRUCTION-design-construction.webp", alt: "Final result of the Thacons website" }
         ]
       }
     ],
     contact: {
-      email: "nguyenngocsang1682@email.com",
+      email: "nguyenngocsang1682@gmail.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });

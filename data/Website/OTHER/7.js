@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 30 · WEB DESIGN · OTHER FIELDS",
     title: "Gia Nguyên Garden",
     lead: "A fresh green website that shows a garden restaurant, camping area and event space in one easy place to book.",
-    desc: "Website design for Gia Nguyên Garden, a camping and event center: a green identity taken from the tree logo, large photos of the garden and outdoor seating, a featured dishes section, and clear paths to book a table, a campsite or an event, designed mobile-first.",
+    desc: "Website design for Gia Nguyên Garden, a camping and event center. A green identity taken from the tree logo, large photos of the garden and outdoor seating, a featured dishes section, and clear paths to book a table, a campsite or an event, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/DgLX0N7w-Other-fields-garden-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Màu xanh lá từ logo Gia Nguyên Garden được dùng nhất quán trên mọi màn hình, từ banner đến thẻ món ăn và nút đặt chỗ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/Ybq1pDsPmCmhDUq2Ulq09X/dalinhvuc_gianguyenviet?node-id=1697-2158&t=s3UTCMpg0CFczuNV-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1697%3A2158",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "Mapping the customer's journey to find where people drop off",
         text: "Looking at the path from landing on the page to booking, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see the real garden and a clear way to book on the first screens." },
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Fresh greens from the tree logo, used the same way on every screen",
-        text: "The identity grows from the tree in the logo: a range of greens for nature and calm, with a warm accent from the red umbrellas and food photos, on a white base so the garden stays the hero. One clear type system keeps dish names and headings easy to read.",
+        title: "Fresh greens from the tree logo, applied consistently on every screen",
+        text: "The identity grows from the tree in the logo: a range of greens for nature and calm, with a warm accent from the red umbrellas and food photos, on a white base so the garden stays the hero. A single type system keeps dish names and headings easy to read.",
         blocks: [
           { type: "image", src: "assets/img/kFvtCrM-Other-fields-garden-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show the garden, the dishes and how to book",
+        title: "The first screens show the garden, the dishes and how to book",
         text: "The layout is built in three steps: a banner with the real garden, a section for camping and events, and a featured dishes menu.",
         blocks: [
           {
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a restaurant and event website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next restaurant, resort and event websites.",
+        text: "The process moves from brand feeling to the customer's action, and can be reused for future restaurant, resort and event websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

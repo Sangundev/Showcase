@@ -1,9 +1,13 @@
-// website fnb 6
+// website fnb 6 - YeeTea Milk Tea
+(function () {
+const FIGMA_URL = "https://www.figma.com/proto/QuAlx7LVVjPdC3DEoJ7Mgp/trasua_vothihanhvi_1653524_t11_lt?node-id=13-411&t=F5E4lYxh1LOHWYxJ-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=13%3A411";
+const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "website-fnb-6",
   file: "website-fnb-6",
-  name: "YeeTea - Milk Tea Website",
+  name: "YeeTea - Website Trà Sữa",
   imgs: [
     "assets/img/1GXHCLgZ-Fn-B-Milk-tea-drinks-main.webp",
     "assets/img/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp"
@@ -17,18 +21,30 @@ window.PRODUCTS.push({
   fit: "iPhone Duo",
   label: "Web design",
   field: "Food & Beverage",
+  year: "2025",
+
+  // Link Figma ở cấp sản phẩm (phòng khi renderer đọc ở đây)
+  figma: FIGMA_URL,
+  figmaUrl: FIGMA_URL,
+  figmaImg: FIGMA_IMG,
 
   detail: {
     popup: true,
     eyebrow: "CASE 22 · WEB DESIGN · FOOD & BEVERAGE",
     title: "YeeTea",
-    lead: "A fresh, playful blue website that makes milk tea look cool, fun and easy to choose.",
-    desc: "Website design for YeeTea milk tea: a blue brand identity with a friendly mascot, a menu with drink photos by category and a simple flow to pick a drink and sign up for offers, designed mobile-first.",
+    lead: "Website xanh tươi mát, vui nhộn, khiến trà sữa trông thật chất và dễ chọn.",
+    desc: "Thiết kế website cho trà sữa YeeTea: nhận diện xanh dương cùng linh vật thân thiện, thực đơn có ảnh món nước theo nhóm và luồng chọn món rồi đăng ký nhận ưu đãi đơn giản, thiết kế ưu tiên mobile.",
     meta: [
-      { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Vai trò", v: "UI/UX Designer" },
+      { k: "Thời gian", v: "2025" }
     ],
     hero: "assets/img/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp",
+
+    // Link Figma ở cấp detail
+    figma: FIGMA_URL,
+    figmaUrl: FIGMA_URL,
+    figmaImg: FIGMA_IMG,
+
     duo: {
       src: "assets/duo/index.html",
       outer: "assets/img/KckqMWLf-Fn-B-Milk-tea-drinks-outer.webp",
@@ -46,24 +62,25 @@ window.PRODUCTS.push({
         standing: "Dựng máy hình chữ A để trưng bày hệ thống nhận diện: bảng màu xanh dương, kiểu chữ và logo YeeTea nhìn rõ từ xa.",
         durability: "Xanh dương từ logo YeeTea được dùng nhất quán trên mọi màn hình, từ banner đến thẻ món nước và nút khám phá."
       },
-      figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figma: FIGMA_URL,
+      figmaUrl: FIGMA_URL,
+      figmaImg: FIGMA_IMG
     },
+
     sections: [
       /* ---------- 01 ---------- */
       {
-        label: "Context & Challenge",
-        title: "A milk tea brand full of fun, and a website that must feel as fresh as the drinks",
-        text: "YeeTea serves milk tea and fruit drinks to a young crowd. The website had to show the colorful drinks, keep the friendly personality of the brand and make choosing a drink quick.",
+        label: "Bối cảnh & Thách thức",
+        title: "Một thương hiệu trà sữa tràn niềm vui, website phải tươi mát như chính ly nước",
+        text: "YeeTea phục vụ trà sữa và đồ uống trái cây cho giới trẻ. Website cần cho thấy những ly nước nhiều màu sắc, giữ được cá tính thân thiện của thương hiệu và giúp việc chọn món thật nhanh.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "The freshness and color of the drinks are hard to show on a screen" },
-              { n: "02", t: "Many drinks and toppings can make the menu long and confusing" },
-              { n: "03", t: "Young customers expect a fun brand, not a plain price list" },
-              { n: "04", t: "Visitors should be guided to one action: choose a drink and visit the shop" }
+              { n: "01", t: "Độ tươi mát và màu sắc của ly nước rất khó truyền tải qua màn hình" },
+              { n: "02", t: "Nhiều món và nhiều loại topping dễ khiến thực đơn dài và khó chọn" },
+              { n: "03", t: "Khách trẻ mong đợi một thương hiệu vui nhộn, không chỉ là bảng giá khô khan" },
+              { n: "04", t: "Người xem cần được dẫn đến một hành động duy nhất: chọn món và ghé quán" }
             ]
           }
         ]
@@ -71,24 +88,24 @@ window.PRODUCTS.push({
 
       /* ---------- 02 ---------- */
       {
-        label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to choosing a drink, there are a few points where customers tend to stop.",
+        label: "Phân tích",
+        title: "Từ hành trình của khách, tìm ra điểm khách dễ rời đi",
+        text: "Nhìn từ lúc khách vào trang đến lúc chọn món, có vài điểm khách thường dừng lại.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: customers must see the brand, a tempting drink and a way into the menu on the first screen." },
+          { type: "callout", text: "Nút thắt lớn nhất: khách phải thấy được thương hiệu, một ly nước hấp dẫn và lối vào thực đơn ngay ở màn hình đầu tiên." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · events",     c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Logo · hero drink · explore button", c: 2, r: 2 },
-              { id: "c", t: "Browse the menu",    d: "Categories · photos · prices",       c: 1, r: 3 },
-              { id: "d", t: "Meet the brand",     d: "Mascot · team · promotions",         c: 3, r: 3 },
-              { id: "e", t: "Order or follow",    d: "Order · sign up for news",           c: 2, r: 4, hl: true }
+              { id: "a", t: "Vào trang",          d: "Tìm kiếm · mạng xã hội · sự kiện",     c: 2, r: 1 },
+              { id: "b", t: "Màn hình đầu",       d: "Logo · ly nước chính · nút khám phá",  c: 2, r: 2 },
+              { id: "c", t: "Xem thực đơn",       d: "Nhóm món · hình ảnh · giá",            c: 1, r: 3 },
+              { id: "d", t: "Làm quen thương hiệu", d: "Linh vật · đội ngũ · khuyến mãi",    c: 3, r: 3 },
+              { id: "e", t: "Gọi món / theo dõi", d: "Gọi món · đăng ký nhận tin",           c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -96,17 +113,17 @@ window.PRODUCTS.push({
 
       /* ---------- 03 ---------- */
       {
-        label: "Brand System",
-        title: "Fresh blue with soft light tints, used the same way on every screen",
-        text: "The identity grows from the YeeTea logo: a confident blue for freshness and trust, light blue tints for a cool, airy feel, and a clean white base so colorful drink photos stay in focus. One bold type system keeps drink names and prices readable.",
+        label: "Hệ thống thương hiệu",
+        title: "Xanh dương tươi mát cùng các sắc nhạt nhẹ nhàng, dùng đồng nhất trên mọi màn hình",
+        text: "Nhận diện phát triển từ logo YeeTea: xanh dương tự tin cho sự tươi mát và tin cậy, các sắc xanh nhạt cho cảm giác mát lành, thoáng đãng, cùng nền trắng sạch để ảnh ly nước nhiều màu luôn là tâm điểm. Một hệ chữ đậm nét giúp tên món và giá dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/Gf58c9q9-Fn-B-Milk-tea-drinks-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/Gf58c9q9-Fn-B-Milk-tea-drinks-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
-              { v: "Blue for freshness and trust" },
-              { v: "Light tints for a cool, airy feel" },
-              { v: "White base so drink photos stand out" }
+              { v: "Xanh dương tạo sự tươi mát và tin cậy" },
+              { v: "Các sắc nhạt tạo cảm giác mát lành, thoáng đãng" },
+              { v: "Nền trắng để ảnh ly nước nổi bật" }
             ]
           }
         ]
@@ -114,43 +131,43 @@ window.PRODUCTS.push({
 
       /* ---------- 04 ---------- */
       {
-        label: "Interface Design",
-        title: "Make the first screen show the brand, the drinks and a way to explore",
-        text: "The layout is built in three steps: a banner with a hero drink and a clear explore button, a menu grid with real drink photos, and a friendly section with the mascot and team.",
+        label: "Thiết kế giao diện",
+        title: "Để màn hình đầu tiên thể hiện thương hiệu, món nước và lối khám phá",
+        text: "Bố cục được dựng theo ba bước: banner với ly nước chính và nút khám phá rõ ràng, lưới thực đơn với ảnh món nước thật, và một phần thân thiện giới thiệu linh vật cùng đội ngũ.",
         blocks: [
           {
             type: "module",
-            tag: "Step 1",
-            title: "A banner with a hero drink",
-            text: "A big photo of a splashing milk tea on a soft blue background tells visitors what the brand is about before they read a word.",
+            tag: "Bước 1",
+            title: "Banner với ly nước chính",
+            text: "Ảnh lớn một ly trà sữa tung tóe trên nền xanh nhạt cho người xem biết thương hiệu là gì trước khi đọc bất kỳ chữ nào.",
             chips: [
-              { k: "Before", v: "Drink photos mixed in the menu" },
-              { k: "After", v: "Hero drink on the first screen" },
-              { k: "Result", v: "Thirst built right away" }
+              { k: "Trước", v: "Ảnh món nước lẫn trong thực đơn" },
+              { k: "Sau", v: "Ly nước chính ngay màn hình đầu" },
+              { k: "Kết quả", v: "Cảm giác thèm uống có ngay" }
             ],
             img: "assets/img/KckqMWLf-Fn-B-Milk-tea-drinks-outer.webp"
           },
           {
             type: "module",
-            tag: "Step 2",
-            title: "A menu grid with real drink photos",
-            text: "Drinks sit in clean cards with a photo, a short name and a price, grouped by category, so customers can compare and choose quickly.",
+            tag: "Bước 2",
+            title: "Lưới thực đơn với ảnh món nước thật",
+            text: "Các món nằm trong thẻ gọn gàng kèm ảnh, tên ngắn và giá, nhóm theo danh mục, để khách so sánh và chọn thật nhanh.",
             chips: [
-              { k: "Before", v: "Text-only menu board" },
-              { k: "After", v: "Photo cards with prices" },
-              { k: "Result", v: "More appetizing, easier to scan" }
+              { k: "Trước", v: "Bảng menu chỉ có chữ" },
+              { k: "Sau", v: "Thẻ ảnh kèm giá" },
+              { k: "Kết quả", v: "Hấp dẫn hơn và dễ lướt xem hơn" }
             ],
             img: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp"
           },
           {
             type: "module",
-            tag: "Step 3",
-            title: "A friendly section with the mascot and team",
-            text: "A photo of the real team with the YeeTea mascot and an event banner gives the brand a human face and invites visitors to explore more.",
+            tag: "Bước 3",
+            title: "Phần thân thiện với linh vật và đội ngũ",
+            text: "Ảnh đội ngũ thật cùng linh vật YeeTea và banner sự kiện mang đến cho thương hiệu một gương mặt gần gũi, mời người xem khám phá thêm.",
             chips: [
-              { k: "Before", v: "Brand story as plain text" },
-              { k: "After", v: "Team photo with the mascot" },
-              { k: "Result", v: "A warmer, more memorable brand" }
+              { k: "Trước", v: "Câu chuyện thương hiệu chỉ là chữ" },
+              { k: "Sau", v: "Ảnh đội ngũ cùng linh vật" },
+              { k: "Kết quả", v: "Thương hiệu ấm áp và dễ nhớ hơn" }
             ],
             img: "assets/img/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp"
           }
@@ -159,30 +176,32 @@ window.PRODUCTS.push({
 
       /* ---------- 05 ---------- */
       {
-        label: "Method & Result",
-        title: "A clear design process for a milk tea website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next food and drink websites.",
+        label: "Quy trình & Kết quả",
+        title: "Quy trình thiết kế rõ ràng cho một website trà sữa",
+        text: "Từ dự án này, quy trình đi từ cảm nhận thương hiệu đến hành động của khách, và có thể dùng lại cho các website ăn uống tiếp theo.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Hiểu thương hiệu", "User flow & wireframe", "Thiết kế giao diện", "Kiểm tra trên mọi thiết bị", "Liên tục cải thiện"]
           },
           {
             type: "metrics",
             items: [
-              { k: "Main colors", v: "3", d: "Blue, light blue and white, used on every screen" },
-              { k: "Key actions", v: "2", d: "Explore the menu, or sign up for news" }
+              { k: "Màu chủ đạo", v: "3", d: "Xanh dương, xanh nhạt và trắng, dùng trên mọi màn hình" },
+              { k: "Hành động chính", v: "2", d: "Khám phá thực đơn hoặc đăng ký nhận tin" }
             ]
           },
-          { type: "image", src: "assets/img/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
+
     contact: {
       email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
-});s
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
+});
+})();

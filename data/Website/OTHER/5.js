@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 28 · WEB DESIGN · OTHER FIELDS",
     title: "Đồng Tiền Window",
     lead: "A clean, bright website that makes aluminum and glass work look precise, modern and easy to order.",
-    desc: "Website design for Đồng Tiền Window: a blue brand identity taken from the ĐT logo, large project photos of glass partitions and stairs, clear service cards with prices to call for, and a simple way to contact the workshop, designed mobile-first.",
+    desc: "Website design for Đồng Tiền Window, an aluminum and glass workshop. A blue brand identity taken from the ĐT logo, large project photos of glass partitions and stairs, clear service cards, and a simple way to call the workshop for a quote, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/spdcbN9n-Other-fields-glass-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Xanh dương từ logo Đồng Tiền được dùng nhất quán trên mọi màn hình, từ banner đến thẻ dịch vụ và nút gọi báo giá."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/EhrtBvmueKt6s1nwTBI12K/nhomkinh_dongvangiang?node-id=2311-2150&t=idAIfqhfdZVFGGDA-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2311%3A2150",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -55,14 +57,14 @@ window.PRODUCTS.push({
       {
         label: "Context & Challenge",
         title: "An aluminum and glass workshop, and a website that must show clean, precise work",
-        text: "Đồng Tiền Window installs glass partitions, shower rooms, glass stairs and aluminum doors. The website had to show real projects clearly, explain each service simply and make asking for a quote easy.",
+        text: "Đồng Tiền Window installs glass partitions, shower rooms, glass stairs and aluminum doors. The website had to show real projects clearly, explain each service simply and make requesting a quote easy.",
         blocks: [
           {
             type: "cards",
             items: [
               { n: "01", t: "Glass work looks similar in photos, so every project needs a clear name and category" },
               { n: "02", t: "Customers want proof that the workshop can do neat, safe installation" },
-              { n: "03", t: "Prices depend on size, so the site must lead people to ask for a quote" },
+              { n: "03", t: "Prices depend on size, so the site must lead visitors to request a quote" },
               { n: "04", t: "Visitors should be guided to one action: pick a service and call the workshop" }
             ]
           }
@@ -72,8 +74,8 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to asking for a quote, there are a few points where customers tend to stop.",
+        title: "Mapping the customer's journey to find where people drop off",
+        text: "Looking at the path from landing on the page to requesting a quote, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see real projects and a phone number to call on the first screens." },
           {
@@ -81,11 +83,11 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · referral",    c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Logo · project photo · hotline",      c: 2, r: 2 },
-              { id: "c", t: "Browse the services", d: "Partitions · stairs · shower rooms", c: 1, r: 3 },
-              { id: "d", t: "Check the projects", d: "Photos · locations · details",        c: 3, r: 3 },
-              { id: "e", t: "Call for a quote",   d: "Call button · message",               c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",        d: "Search · social media · referral",    c: 2, r: 1 },
+              { id: "b", t: "First screen",        d: "Logo · project photo · hotline",      c: 2, r: 2 },
+              { id: "c", t: "Browse the services", d: "Partitions · stairs · shower rooms",  c: 1, r: 3 },
+              { id: "d", t: "Check the projects",  d: "Photos · locations · details",        c: 3, r: 3 },
+              { id: "e", t: "Call for a quote",    d: "Call button · message",               c: 2, r: 4, hl: true }
             ],
             edges: [
               ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Clear blue with a soft pink accent, used the same way on every screen",
-        text: "The identity grows from the ĐT logo: confident blue for trust and clean glass, a soft pink accent for friendly highlights, and a white base so photos of glass and light stay in focus. One clear type system keeps service names and numbers easy to read.",
+        title: "Clear blue with a soft pink accent, applied consistently on every screen",
+        text: "The identity grows from the ĐT logo: confident blue for trust and clean glass, a soft pink accent for friendly highlights, and a white base that keeps photos of glass and light in focus. A single type system keeps service names and numbers easy to read.",
         blocks: [
           { type: "image", src: "assets/img/twW21GbS-Other-fields-glass-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show real projects, the services and a number to call",
+        title: "The first screens show real projects, the services and a number to call",
         text: "The layout is built in three steps: a banner with a real glass project, a service grid with clear photos, and a project gallery with a visible phone number.",
         blocks: [
           {
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a construction service website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next construction and installation websites.",
+        text: "The process moves from brand feeling to the customer's action, and can be reused for future construction and installation websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

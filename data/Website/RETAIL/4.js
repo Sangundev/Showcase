@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 10 · WEB DESIGN · RETAIL",
     title: "An Bình Hưng Food",
     lead: "A fresh, trustworthy website that helps families choose clean, safe food with confidence.",
-    desc: "Website design for An Bình Hưng Food: green and yellow brand identity, product showcase by category and a clear path to learn more or order, designed mobile-first.",
+    desc: "Website design for An Bình Hưng Food, a supplier of meat and fresh food for families. A green and yellow brand identity, a product showcase by category and a clear path to learn more or order, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/dwr8crgG-RETAIL-Food-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Xanh lá và vàng từ logo ABH được dùng nhất quán trên mọi màn hình, từ banner đến khối giới thiệu và nút xem chi tiết."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/JFxPwPWpMHTNXnThPRRgLP/thucpham_vuminhquang?node-id=11-2135&t=qxM89wn9TXV3rTcJ-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A2135",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the buyer's journey, find where people may leave",
+        title: "Mapping the buyer's journey to find where people drop off",
         text: "Looking at the path from landing on the page to deciding to order, there are a few points where buyers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: buyers must see the brand, fresh products and a safety message on the first screen." },
@@ -81,11 +83,11 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",      d: "Search · social media · referral", c: 2, r: 1 },
-              { id: "b", t: "First screen",      d: "Banner · logo · fresh products",   c: 2, r: 2 },
-              { id: "c", t: "Browse products",   d: "Categories · photos",              c: 1, r: 3 },
-              { id: "d", t: "Learn about us",    d: "Quality · safety · story",         c: 3, r: 3 },
-              { id: "e", t: "View details or order", d: "Detail page · hotline",        c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",          d: "Search · social media · referral", c: 2, r: 1 },
+              { id: "b", t: "First screen",          d: "Banner · logo · fresh products",   c: 2, r: 2 },
+              { id: "c", t: "Browse products",       d: "Categories · photos",              c: 1, r: 3 },
+              { id: "d", t: "Learn about us",        d: "Quality · safety · story",         c: 3, r: 3 },
+              { id: "e", t: "View details or order", d: "Detail page · hotline",            c: 2, r: 4, hl: true }
             ],
             edges: [
               ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Fresh green with warm yellow, used the same way on every screen",
-        text: "The identity grows from the green ABH logo: green for freshness and safety, yellow for warmth and action. One clear type system keeps product names and the brand story readable.",
+        title: "Fresh green with warm yellow, applied consistently on every screen",
+        text: "The identity grows from the green ABH logo: green for freshness and safety, yellow for warmth and action. A single type system keeps product names and the brand story readable.",
         blocks: [
           { type: "image", src: "assets/img/4ndKrr5C-RETAIL-Food-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screen show the brand, the fresh products and the next step",
+        title: "The first screen shows the brand, the fresh products and the next step",
         text: "The layout is built in three steps: a banner with real food, a product block grouped by category, and a short brand story that builds trust.",
         blocks: [
           {
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a fresh food website",
-        text: "From this project, the process goes from brand feeling to the buyer's action, and can be reused for the next food retail websites.",
+        text: "The process moves from brand feeling to the buyer's action, and can be reused for future food retail websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

@@ -1,9 +1,13 @@
-// website fnb 4
+// website fnb 4 - Seoul One
+(function () {
+const FIGMA_URL = "https://www.figma.com/proto/9c7VeJNtJOMW0tsANN3Tf3/amthuc_ledinhtoan_0892625_t7?node-id=3676-1704&t=4WLOrHxImc1GU2FA-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3676%3A1704";
+const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "website-fnb-4",
   file: "website-fnb-4",
-  name: "Seoul One - Spicy Noodle Website",
+  name: "Seoul One - Website Mì Cay Hàn Quốc",
   imgs: [
     "assets/img/Z1RWDBzx-Fn-B-Fast-Food-main.webp",
     "assets/img/wrhfWzgx-Fn-B-Fast-Food-main1.webp"
@@ -17,18 +21,30 @@ window.PRODUCTS.push({
   fit: "iPhone Duo",
   label: "Web design",
   field: "Food & Beverage",
+  year: "2025",
+
+  // Link Figma ở cấp sản phẩm (phòng khi renderer đọc ở đây)
+  figma: FIGMA_URL,
+  figmaUrl: FIGMA_URL,
+  figmaImg: FIGMA_IMG,
 
   detail: {
     popup: true,
     eyebrow: "CASE 16 · WEB DESIGN · FOOD & BEVERAGE",
     title: "Seoul One",
-    lead: "A bold, fiery website that makes Korean spicy noodles look hot, fun and easy to order.",
-    desc: "Website design for Seoul One: red and yellow brand identity, menu by spice level and a simple search and ordering flow, designed mobile-first.",
+    lead: "Website đậm chất, rực lửa, khiến món mì cay Hàn Quốc trông nóng hổi, vui nhộn và dễ gọi.",
+    desc: "Thiết kế website cho Seoul One: nhận diện đỏ và vàng, thực đơn theo cấp độ cay cùng luồng tìm kiếm và gọi món đơn giản, thiết kế ưu tiên mobile.",
     meta: [
-      { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Vai trò", v: "UI/UX Designer" },
+      { k: "Thời gian", v: "2025" }
     ],
     hero: "assets/img/nq3Xjn9R-Fn-B-Fast-Food-brand.webp",
+
+    // Link Figma ở cấp detail
+    figma: FIGMA_URL,
+    figmaUrl: FIGMA_URL,
+    figmaImg: FIGMA_IMG,
+
     duo: {
       src: "assets/duo/index.html",
       outer: "assets/img/zVWNkLfb-Fn-B-Fast-Food-outer.webp",
@@ -46,24 +62,25 @@ window.PRODUCTS.push({
         standing: "Dựng máy hình chữ A để trưng bày hệ thống nhận diện như một tấm menu đặt trên bàn: bảng màu đỏ, vàng và kiểu chữ nhìn rõ từ xa.",
         durability: "Đỏ lửa và vàng từ logo Seoul One được dùng nhất quán trên mọi màn hình, từ banner đến thẻ món ăn và ô tìm kiếm."
       },
-      figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figma: FIGMA_URL,
+      figmaUrl: FIGMA_URL,
+      figmaImg: FIGMA_IMG
     },
+
     sections: [
       /* ---------- 01 ---------- */
       {
-        label: "Context & Challenge",
-        title: "A spicy noodle brand full of energy, and a website that must feel as hot as the food",
-        text: "Seoul One serves Korean spicy noodles in seven spice levels. The website had to show the dishes, the branches and the fun personality of the brand, and make ordering quick.",
+        label: "Bối cảnh & Thách thức",
+        title: "Một thương hiệu mì cay tràn năng lượng, website phải nóng bỏng như chính món ăn",
+        text: "Seoul One phục vụ mì cay Hàn Quốc với bảy cấp độ cay. Website cần cho thấy các món ăn, hệ thống chi nhánh và cá tính vui nhộn của thương hiệu, đồng thời giúp việc gọi món thật nhanh.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "The heat and energy of the food are hard to show on a screen" },
-              { n: "02", t: "Many dishes and spice levels can make the menu long and confusing" },
-              { n: "03", t: "Customers need to find a nearby branch and its hotline fast" },
-              { n: "04", t: "Visitors should be guided to one action: choose a dish and order" }
+              { n: "01", t: "Độ nóng và năng lượng của món ăn rất khó truyền tải qua màn hình" },
+              { n: "02", t: "Nhiều món và nhiều cấp độ cay dễ khiến thực đơn dài và khó chọn" },
+              { n: "03", t: "Khách cần tìm chi nhánh gần nhất và hotline thật nhanh" },
+              { n: "04", t: "Người xem cần được dẫn đến một hành động duy nhất: chọn món và gọi" }
             ]
           }
         ]
@@ -71,24 +88,24 @@ window.PRODUCTS.push({
 
       /* ---------- 02 ---------- */
       {
-        label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to placing an order, there are a few points where customers tend to stop.",
+        label: "Phân tích",
+        title: "Từ hành trình của khách, tìm ra điểm khách dễ rời đi",
+        text: "Nhìn từ lúc khách vào trang đến lúc gọi món, có vài điểm khách thường dừng lại.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: customers must see the brand, the signature dishes and a way to search the menu on the first screen." },
+          { type: "callout", text: "Nút thắt lớn nhất: khách phải thấy được thương hiệu, các món đặc trưng và cách tìm món trong thực đơn ngay ở màn hình đầu tiên." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",      d: "Search · social media · map",    c: 2, r: 1 },
-              { id: "b", t: "First screen",      d: "Logo · hot dish · search bar",   c: 2, r: 2 },
-              { id: "c", t: "Browse the menu",   d: "Noodles · hotpot · photos",      c: 1, r: 3 },
-              { id: "d", t: "Find a branch",     d: "Address · hotline",              c: 3, r: 3 },
-              { id: "e", t: "Order or call",     d: "Order button · hotline",         c: 2, r: 4, hl: true }
+              { id: "a", t: "Vào trang",        d: "Tìm kiếm · mạng xã hội · bản đồ",   c: 2, r: 1 },
+              { id: "b", t: "Màn hình đầu",     d: "Logo · món nóng · ô tìm kiếm",      c: 2, r: 2 },
+              { id: "c", t: "Xem thực đơn",     d: "Mì cay · lẩu · hình ảnh",           c: 1, r: 3 },
+              { id: "d", t: "Tìm chi nhánh",    d: "Địa chỉ · hotline",                 c: 3, r: 3 },
+              { id: "e", t: "Gọi món / gọi",    d: "Nút gọi món · hotline",             c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -96,17 +113,17 @@ window.PRODUCTS.push({
 
       /* ---------- 03 ---------- */
       {
-        label: "Brand System",
-        title: "Fiery red with sunny yellow, used the same way on every screen",
-        text: "The identity grows from the cheerful Seoul One mascot: bright red for heat and appetite, yellow for fun and energy, and a warm cream base so food photos stay in focus. One bold type system keeps dish names and prices readable.",
+        label: "Hệ thống thương hiệu",
+        title: "Đỏ lửa cùng vàng rực nắng, dùng đồng nhất trên mọi màn hình",
+        text: "Nhận diện phát triển từ chú linh vật vui nhộn của Seoul One: đỏ rực cho độ nóng và cảm giác thèm ăn, vàng cho niềm vui và năng lượng, cùng nền kem ấm để ảnh món ăn luôn là tâm điểm. Một hệ chữ đậm nét giúp tên món và giá dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/XrRdstpH-Fn-B-Fast-Food-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/XrRdstpH-Fn-B-Fast-Food-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
-              { v: "Red for heat and appetite" },
-              { v: "Yellow for energy and highlights" },
-              { v: "Cream base so food photos stand out" }
+              { v: "Đỏ gợi độ nóng và cảm giác thèm ăn" },
+              { v: "Vàng tạo năng lượng và điểm nhấn" },
+              { v: "Nền kem để ảnh món ăn nổi bật" }
             ]
           }
         ]
@@ -114,43 +131,43 @@ window.PRODUCTS.push({
 
       /* ---------- 04 ---------- */
       {
-        label: "Interface Design",
-        title: "Make the first screen show the brand, the dishes and a way to search",
-        text: "The layout is built in three steps: a banner with the hot dish and the mascot, a search bar with quick categories, and a menu grid with real food photos.",
+        label: "Thiết kế giao diện",
+        title: "Để màn hình đầu tiên thể hiện thương hiệu, món ăn và cách tìm món",
+        text: "Bố cục được dựng theo ba bước: banner với món nóng và linh vật, thanh tìm kiếm kèm các danh mục nhanh, và lưới thực đơn với ảnh món ăn thật.",
         blocks: [
           {
             type: "module",
-            tag: "Step 1",
-            title: "A banner with the hot dish and the mascot",
-            text: "A big photo of a steaming hotpot, a red background and the cheerful mascot tell visitors what the brand is about before they read a word.",
+            tag: "Bước 1",
+            title: "Banner với món nóng và linh vật",
+            text: "Ảnh lớn nồi lẩu nghi ngút khói, nền đỏ và chú linh vật vui nhộn cho người xem biết thương hiệu là gì trước khi đọc bất kỳ chữ nào.",
             chips: [
-              { k: "Before", v: "Dish photos mixed in the menu" },
-              { k: "After", v: "Hero dish on the first screen" },
-              { k: "Result", v: "Appetite built right away" }
+              { k: "Trước", v: "Ảnh món ăn lẫn trong thực đơn" },
+              { k: "Sau", v: "Món chủ lực ngay màn hình đầu" },
+              { k: "Kết quả", v: "Cảm giác thèm ăn có ngay" }
             ],
             img: "assets/img/nq3Xjn9R-Fn-B-Fast-Food-brand.webp"
           },
           {
             type: "module",
-            tag: "Step 2",
-            title: "A search bar with quick categories",
-            text: "A large search bar and category buttons like spicy kimchi noodles and Thai hotpot let customers jump straight to what they want.",
+            tag: "Bước 2",
+            title: "Thanh tìm kiếm kèm danh mục nhanh",
+            text: "Thanh tìm kiếm lớn cùng các nút danh mục như mì cay kim chi và lẩu Thái giúp khách đến thẳng món mình muốn.",
             chips: [
-              { k: "Before", v: "Long scroll to find a dish" },
-              { k: "After", v: "Search and quick categories" },
-              { k: "Result", v: "Faster to find a dish" }
+              { k: "Trước", v: "Phải cuộn dài để tìm món" },
+              { k: "Sau", v: "Tìm kiếm và danh mục nhanh" },
+              { k: "Kết quả", v: "Tìm món nhanh hơn" }
             ],
             img: "assets/img/zVWNkLfb-Fn-B-Fast-Food-outer.webp"
           },
           {
             type: "module",
-            tag: "Step 3",
-            title: "A menu grid with real food photos",
-            text: "Dishes sit in clean cards on a red background with a photo, a short name and a price, so customers can compare and choose quickly.",
+            tag: "Bước 3",
+            title: "Lưới thực đơn với ảnh món ăn thật",
+            text: "Các món nằm trong thẻ gọn gàng trên nền đỏ, mỗi thẻ có ảnh, tên ngắn và giá, để khách so sánh và chọn thật nhanh.",
             chips: [
-              { k: "Before", v: "Text-only menu" },
-              { k: "After", v: "Photo cards with prices" },
-              { k: "Result", v: "More appetizing, easier to scan" }
+              { k: "Trước", v: "Thực đơn chỉ có chữ" },
+              { k: "Sau", v: "Thẻ ảnh kèm giá" },
+              { k: "Kết quả", v: "Hấp dẫn hơn và dễ lướt xem hơn" }
             ],
             img: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp"
           }
@@ -159,30 +176,32 @@ window.PRODUCTS.push({
 
       /* ---------- 05 ---------- */
       {
-        label: "Method & Result",
-        title: "A clear design process for a fast food website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next food and drink websites.",
+        label: "Quy trình & Kết quả",
+        title: "Quy trình thiết kế rõ ràng cho một website đồ ăn nhanh",
+        text: "Từ dự án này, quy trình đi từ cảm nhận thương hiệu đến hành động của khách, và có thể dùng lại cho các website ăn uống tiếp theo.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Hiểu thương hiệu", "User flow & wireframe", "Thiết kế giao diện", "Kiểm tra trên mọi thiết bị", "Liên tục cải thiện"]
           },
           {
             type: "metrics",
             items: [
-              { k: "Main colors", v: "3", d: "Red, yellow and cream, used on every screen" },
-              { k: "Key actions", v: "2", d: "Search for a dish, or order and call a branch" }
+              { k: "Màu chủ đạo", v: "3", d: "Đỏ, vàng và kem, dùng trên mọi màn hình" },
+              { k: "Hành động chính", v: "2", d: "Tìm món hoặc gọi món và gọi chi nhánh" }
             ]
           },
-          { type: "image", src: "assets/img/wrhfWzgx-Fn-B-Fast-Food-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/wrhfWzgx-Fn-B-Fast-Food-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
+
     contact: {
       email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });
+})();

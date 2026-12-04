@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 04 · WEB DESIGN · RETAIL",
     title: "DKTechs",
     lead: "A clear, trustworthy online store that helps people choose cameras, smart locks and tech devices with confidence.",
-    desc: "Website design for DKTechs: blue brand identity, category showcase and service promises, designed mobile-first.",
+    desc: "Website design for DKTechs, an online store for cameras, smart locks, alarms and other tech devices. A blue brand identity with orange accents, a clear category showcase and a row of service promises, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/XvR80w5-RETAIL-Fashion-accessories-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Xanh dương chủ đạo và điểm nhấn cam được dùng nhất quán trên mọi màn hình, từ banner đến mục cam kết dịch vụ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/SSPEkg4IkrAScliM1X7M12/thuongmaidientu_luongdienky?node-id=1434-858&t=lAmbkjpCRD1MhW4V-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1434%3A858",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -62,7 +64,7 @@ window.PRODUCTS.push({
             items: [
               { n: "01", t: "Technical products are hard to compare when the page is crowded" },
               { n: "02", t: "Many product groups need a clear way to browse by need" },
-              { n: "03", t: "Customers need trust signals: fast delivery, installation, warranty, installments" },
+              { n: "03", t: "Customers need trust signals: fast delivery, installation, warranty and installments" },
               { n: "04", t: "Promotions should stand out without hiding the product categories" }
             ]
           }
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the shopper's journey, find where people may leave",
+        title: "Mapping the shopper's journey to find where people drop off",
         text: "Looking at the path from landing on the page to placing an order, there are a few points where shoppers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: shoppers must see the brand, current offers and the product groups they care about on the first screen." },
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Technology blue with orange accents, used the same way on every screen",
-        text: "The identity is built around a strong blue for trust and technology, with orange accents to highlight offers and actions. A bold logo mark and one clear type system keep headings and product text readable.",
+        title: "Technology blue with orange accents, applied consistently on every screen",
+        text: "The identity is built around a strong blue for trust and technology, with orange accents to highlight offers and actions. A bold logo mark and a single type system keep headings and product text readable.",
         blocks: [
           { type: "image", src: "assets/img/NgHgT2hw-RETAIL-Electronics-Technology-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screen show the brand, the offers and the product groups",
+        title: "The first screen shows the brand, the offers and the product groups",
         text: "The layout is built in three steps: a promotional banner, category blocks that guide shoppers by need, and a row of service promises that builds trust.",
         blocks: [
           {
@@ -146,7 +148,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 3",
             title: "Service promises that build trust",
-            text: "Four promises — fast delivery, professional installation, wide range and installment policy — answer the shopper's doubts before they ask.",
+            text: "Four promises (fast delivery, professional installation, wide range and installment policy) answer the shopper's doubts before they ask.",
             chips: [
               { k: "Before", v: "Policies hidden in the footer" },
               { k: "After", v: "Four promises on the home page" },
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a technology retail website",
-        text: "From this project, the process goes from brand feeling to the shopper's action, and can be reused for the next retail websites.",
+        text: "The process moves from brand feeling to the shopper's action, and can be reused for future retail websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

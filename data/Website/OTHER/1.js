@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 24 · WEB DESIGN · OTHER FIELDS",
     title: "NBI Mechanical",
     lead: "A sharp, industrial website that makes a steel mesh manufacturer look strong, reliable and easy to contact.",
-    desc: "Website design for NBI Mechanical (Nguyễn Bình): a red and charcoal brand identity from the NBI logo, close-up photos of steel mesh, a clear product section and a simple working process, designed mobile-first.",
+    desc: "Website design for NBI Mechanical (Nguyễn Bình). A red and charcoal brand identity taken from the NBI logo, close-up photos of steel mesh, a clear product section and a simple working process, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/rGjZYt4k-Other-fields-steel-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Đỏ và xám than từ logo NBI được dùng nhất quán trên mọi màn hình, từ banner đến thẻ sản phẩm và nút liên hệ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/HJVULILAmIUoIlbBc4GlDT/cokhi_nguyenquocvu?node-id=3842-1414&t=hoibtKUmru0i1hbL-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3842%3A1414",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -55,7 +57,7 @@ window.PRODUCTS.push({
       {
         label: "Context & Challenge",
         title: "A steel mesh manufacturer built on quality, and a website that must look as solid as the product",
-        text: "Công ty TNHH Sản Xuất Thương Mại Nguyễn Bình makes and supplies many kinds of steel mesh for construction, mechanics, industry and agriculture. The website had to show the products clearly and build trust with business buyers.",
+        text: "Nguyễn Bình Production & Trading Co., Ltd. makes and supplies many kinds of steel mesh for construction, mechanics, industry and agriculture. The website had to show the products clearly and build trust with business buyers.",
         blocks: [
           {
             type: "cards",
@@ -72,8 +74,8 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the buyer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to asking for a quote, there are a few points where business buyers tend to stop.",
+        title: "Mapping the buyer's journey to find where people drop off",
+        text: "Looking at the path from landing on the page to requesting a quote, there are a few points where business buyers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: buyers must see who the company is, what mesh it makes and how to contact it on the first screens." },
           {
@@ -81,11 +83,11 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · referral · email",           c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Logo · mesh photo · promise",         c: 2, r: 2 },
-              { id: "c", t: "View the products",  d: "Mesh types · close-up photos",        c: 1, r: 3 },
-              { id: "d", t: "Check the process",  d: "Steps · quality · delivery",          c: 3, r: 3 },
-              { id: "e", t: "Request a quote",    d: "Phone · email · contact form",        c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",      d: "Search · referral · email",    c: 2, r: 1 },
+              { id: "b", t: "First screen",      d: "Logo · mesh photo · promise",  c: 2, r: 2 },
+              { id: "c", t: "View the products", d: "Mesh types · close-up photos", c: 1, r: 3 },
+              { id: "d", t: "Check the process", d: "Steps · quality · delivery",   c: 3, r: 3 },
+              { id: "e", t: "Request a quote",   d: "Phone · email · contact form", c: 2, r: 4, hl: true }
             ],
             edges: [
               ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Strong red on a charcoal base, used the same way on every screen",
-        text: "The identity grows from the NBI logo: charcoal black for strength and precision, bold red for energy and highlights, and clean white space so product photos stay in focus. One structured type system keeps product names and details easy to read.",
+        title: "Strong red on a charcoal base, applied consistently on every screen",
+        text: "The identity grows from the NBI logo: charcoal black for strength and precision, bold red for energy and highlights, and clean white space that keeps product photos in focus. A single structured type system keeps product names and details easy to read.",
         blocks: [
           { type: "image", src: "assets/img/v6Z52k2K-Other-fields-steel-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show the company, the products and the process",
+        title: "The first screens show the company, the products and the process",
         text: "The layout is built in three steps: a banner with a real steel mesh photo, an about section with the company promise, and a product grid with a clear working process.",
         blocks: [
           {
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a manufacturing company website",
-        text: "From this project, the process goes from brand feeling to the buyer's action, and can be reused for the next industrial and B2B websites.",
+        text: "The process moves from brand feeling to the buyer's action, and can be reused for future industrial and B2B websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

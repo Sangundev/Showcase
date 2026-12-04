@@ -23,10 +23,10 @@ window.PRODUCTS.push({
     eyebrow: "CASE 38 · WEB DESIGN · DECORATE",
     title: "Gia Khang Corp",
     lead: "A warm brown and gold website that shows decoration and furniture as elegant, comfortable and easy to choose.",
-    desc: "Website design for Gia Khang Corp, a decoration and furniture company: a warm brown and gold identity taken from the logo, large photos of classic interior spaces, clear best-selling product cards with a contact price, a short company introduction, and a simple way to ask for advice, designed mobile-first.",
+    desc: "Website design for Gia Khang Corp, a decoration and furniture company. The warm brown and gold identity comes from the logo, backed by large photos of classic interior spaces, clear best-selling product cards with a contact price, a short company introduction, and a simple way to ask for advice. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Year", v: "2025" }
     ],
     hero: "assets/img/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp",
     duo: {
@@ -47,8 +47,8 @@ window.PRODUCTS.push({
         durability: "Nâu be và vàng gold từ logo Gia Khang Corp được dùng nhất quán trên mọi màn hình, từ banner đến thẻ sản phẩm và nút liên hệ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+        "https://www.figma.com/proto/BeQBxxSHZQthltLxbcd3rK/noithat_giakhangcorp?node-id=835-1861&t=FIsYn72O41WTRjxy-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=835%3A1861",
+      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -72,7 +72,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "From the customer’s journey, find where people may leave",
         text: "Looking at the path from landing on the page to asking for a price, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see beautiful real spaces and a clear way to ask for a price on the first screens." },
@@ -81,14 +81,14 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",          d: "Search · social media · referral",         c: 2, r: 1 },
-              { id: "b", t: "First screen",          d: "Logo · interior photo · contact button",   c: 2, r: 2 },
-              { id: "c", t: "Browse best sellers",   d: "Products · photos · contact price",        c: 1, r: 3 },
-              { id: "d", t: "Read about the company", d: "Who we are · services · values",          c: 3, r: 3 },
-              { id: "e", t: "Ask for a price",       d: "Call button · message",                    c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",           d: "Search · social media · referral",       c: 2, r: 1 },
+              { id: "b", t: "First screen",           d: "Logo · interior photo · contact button", c: 2, r: 2 },
+              { id: "c", t: "Browse best sellers",    d: "Products · photos · contact price",      c: 1, r: 3 },
+              { id: "d", t: "Read about the company", d: "Who we are · services · values",         c: 3, r: 3 },
+              { id: "e", t: "Ask for a price",        d: "Call button · message",                  c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Warm beige and brown with a gold accent, used the same way on every screen",
         text: "The identity grows from the Gia Khang Corp logo: warm beiges and browns for comfort and calm, a gold accent for an elegant touch, and soft light tones so photos of interiors stay in focus. One clear type system keeps product names and headings easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/jvzvHCBB-INTERIOR-CONSTRUCTION-decorate-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/jvzvHCBB-INTERIOR-CONSTRUCTION-decorate-system.webp", alt: "Color and typography system of the Gia Khang Corp website" },
           {
             type: "chips",
             items: [
@@ -146,7 +146,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 3",
             title: "Best-selling products with a contact price",
-            text: "Each product card shows a clear photo, a name and \"Price: Contact\" in a visible color, so a customer who likes a product knows exactly what to do next.",
+            text: "Each product card shows a clear photo, a name and “Price: Contact” in a visible color, so a customer who likes a product knows exactly what to do next.",
             chips: [
               { k: "Before", v: "Products listed without a clear next step" },
               { k: "After", v: "Photo cards with a contact price" },
@@ -161,7 +161,7 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a decoration and furniture website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next furniture and decoration websites.",
+        text: "From this project, the process goes from brand feeling to the customer’s action, and can be reused for the next furniture and decoration websites.",
         blocks: [
           {
             type: "flow",
@@ -174,15 +174,15 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a product, then ask for a price" }
             ]
           },
-          { type: "image", src: "assets/img/7tSZFqNH-INTERIOR-CONSTRUCTION-decorate-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/7tSZFqNH-INTERIOR-CONSTRUCTION-decorate-main1.webp", alt: "Final result of the Gia Khang Corp website" }
         ]
       }
     ],
     contact: {
-      email: "nguyenngocsang1682@email.com",
+      email: "nguyenngocsang1682@gmail.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });

@@ -23,10 +23,10 @@ window.PRODUCTS.push({
     eyebrow: "CASE 35 · WEB DESIGN · DESIGN & BUILD",
     title: "Nguyễn Lê Architecture",
     lead: "A dark, refined website with copper details that presents architecture and interior building as lasting, high-end work.",
-    desc: "Website design for Nguyễn Lê Architecture, a design and construction company: a dark identity with copper accents taken from the logo, large photos of modern buildings, a story section that explains the company's approach, and a simple way to ask for a consultation, designed mobile-first.",
+    desc: "Website design for Nguyễn Lê Architecture, a design and construction company. The dark identity with copper accents comes from the logo, backed by large photos of modern buildings, a story section that explains the company’s approach, and a simple way to ask for a consultation. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Year", v: "2025" }
     ],
     hero: "assets/img/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp",
     duo: {
@@ -47,15 +47,15 @@ window.PRODUCTS.push({
         durability: "Màu đồng copper từ logo Nguyễn Lê Architecture được dùng nhất quán trên mọi màn hình, từ banner đến tiêu đề và nút tư vấn."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+        "https://www.figma.com/proto/RKU3uLN1DSHYTFhQEBi0LK/Xaydung_nguyenlearchitechture?node-id=2009-1935&t=XR3lir0jIalmMnzR-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2009%3A1935&show-proto-sidebar=1",
+      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
       {
         label: "Context & Challenge",
         title: "A design and build company, and a website that must feel refined and trustworthy",
-        text: "Nguyễn Lê Architecture designs and builds houses and interiors. Customers invest a lot and want lasting quality, so the website had to show real buildings, tell the company's story clearly and make asking for a consultation easy.",
+        text: "Nguyễn Lê Architecture designs and builds houses and interiors. Customers invest a lot and want lasting quality, so the website had to show real buildings, tell the company’s story clearly and make asking for a consultation easy.",
         blocks: [
           {
             type: "cards",
@@ -72,7 +72,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "From the customer’s journey, find where people may leave",
         text: "Looking at the path from landing on the page to asking for a consultation, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see a real building and the reasons to trust the company on the first screens." },
@@ -81,14 +81,14 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",           d: "Search · social media · referral",        c: 2, r: 1 },
-              { id: "b", t: "First screen",           d: "Logo · building photo · consult button",  c: 2, r: 2 },
-              { id: "c", t: "Read the story",         d: "Approach · values · experience",          c: 1, r: 3 },
-              { id: "d", t: "Check the projects",     d: "Buildings · interiors · details",         c: 3, r: 3 },
-              { id: "e", t: "Ask for a consultation", d: "Call button · message",                   c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",           d: "Search · social media · referral",       c: 2, r: 1 },
+              { id: "b", t: "First screen",           d: "Logo · building photo · consult button", c: 2, r: 2 },
+              { id: "c", t: "Read the story",         d: "Approach · values · experience",         c: 1, r: 3 },
+              { id: "d", t: "Check the projects",     d: "Buildings · interiors · details",        c: 3, r: 3 },
+              { id: "e", t: "Ask for a consultation", d: "Call button · message",                  c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Copper on a dark base, used the same way on every screen",
         text: "The identity grows from the logo: a warm copper for a premium, crafted feeling, a dark base for depth and focus, and soft peach tints for supporting areas. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/qY2W1mGX-INTERIOR-CONSTRUCTION-design-buil-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/qY2W1mGX-INTERIOR-CONSTRUCTION-design-buil-system.webp", alt: "Color and typography system of the Nguyễn Lê Architecture website" },
           {
             type: "chips",
             items: [
@@ -134,7 +134,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 2",
             title: "A story section that explains the approach",
-            text: "A \"Story of the company\" block with a short quote and a clear paragraph explains the company's values in a confident, calm voice.",
+            text: "A “Story of the company” block with a short quote and a clear paragraph explains the company’s values in a confident, calm voice.",
             chips: [
               { k: "Before", v: "A long, dense company profile" },
               { k: "After", v: "A short quote and a clear paragraph" },
@@ -161,7 +161,7 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for an architecture website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next architecture and construction websites.",
+        text: "From this project, the process goes from brand feeling to the customer’s action, and can be reused for the next architecture and construction websites.",
         blocks: [
           {
             type: "flow",
@@ -174,15 +174,15 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the work, then ask for a consultation" }
             ]
           },
-          { type: "image", src: "assets/img/DDcg7bkk-INTERIOR-CONSTRUCTION-design-buil-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/DDcg7bkk-INTERIOR-CONSTRUCTION-design-buil-main1.webp", alt: "Final result of the Nguyễn Lê Architecture website" }
         ]
       }
     ],
     contact: {
-      email: "nguyenngocsang1682@email.com",
+      email: "nguyenngocsang1682@gmail.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });

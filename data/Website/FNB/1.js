@@ -1,9 +1,13 @@
-// website fnb 1
+// website fnb 1 - 666 Bottled Water
+(function () {
+const FIGMA_URL = "https://www.figma.com/proto/o8ddX4tPVJYJmC3JEGesyD/nuockhoang_nuoctinhkhiet666_1927224_t12?node-id=3-738&starting-point-node-id=3%3A738&t=KQYza0xNjaq0ETFE-1";
+const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "website-fnb-1",
   file: "website-fnb-1",
-  name: "666 - Bottled Water Website",
+  name: "666 - Website Nước Đóng Chai",
   imgs: [
     "assets/img/hRXc0xcx-Fn-B-Bottled-Beverages-main.webp",
     "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp"
@@ -17,18 +21,30 @@ window.PRODUCTS.push({
   fit: "iPhone Duo",
   label: "Web design",
   field: "Food & Beverage",
+  year: "2025",
+
+  // Link Figma ở cấp sản phẩm (phòng khi renderer đọc ở đây)
+  figma: FIGMA_URL,
+  figmaUrl: FIGMA_URL,
+  figmaImg: FIGMA_IMG,
 
   detail: {
     popup: true,
     eyebrow: "CASE 06 · WEB DESIGN · FOOD & BEVERAGE",
     title: "666",
-    lead: "A clean, fresh website that makes bottled water feel pure, trustworthy and easy to order for families and offices.",
-    desc: "Website design for 666 Bottled Water: blue and red brand identity, product list by bottle size and a simple ordering flow, designed mobile-first.",
+    lead: "Website sạch sẽ, tươi mát, khiến nước đóng chai trở nên tinh khiết, đáng tin và dễ đặt cho gia đình lẫn văn phòng.",
+    desc: "Thiết kế website cho nước đóng chai 666: nhận diện xanh dương và đỏ, danh sách sản phẩm theo dung tích bình và luồng đặt hàng đơn giản, thiết kế ưu tiên mobile.",
     meta: [
-      { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Vai trò", v: "UI/UX Designer" },
+      { k: "Thời gian", v: "2025" }
     ],
     hero: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
+
+    // Link Figma ở cấp detail
+    figma: FIGMA_URL,
+    figmaUrl: FIGMA_URL,
+    figmaImg: FIGMA_IMG,
+
     duo: {
       src: "assets/duo/index.html",
       outer: "assets/img/XZgSC6Rc-Fn-B-Bottled-Beverages-outer.webp",
@@ -46,24 +62,25 @@ window.PRODUCTS.push({
         standing: "Dựng máy hình chữ A để trưng bày hệ thống nhận diện: bảng màu xanh, đỏ và kiểu chữ nhìn rõ từ xa.",
         durability: "Xanh dương tươi mát và đỏ nổi bật từ logo 666 được dùng nhất quán trên mọi màn hình, từ banner đến nút đặt hàng."
       },
-      figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figma: FIGMA_URL,
+      figmaUrl: FIGMA_URL,
+      figmaImg: FIGMA_IMG
     },
+
     sections: [
       /* ---------- 01 ---------- */
       {
-        label: "Context & Challenge",
-        title: "A brand of pure water, and a website that must feel as fresh as the product",
-        text: "666 sells bottled water in many sizes, from small bottles to 20-liter bottles. The website had to show the range clearly, build trust in water quality and make ordering simple.",
+        label: "Bối cảnh & Thách thức",
+        title: "Một thương hiệu nước tinh khiết, website phải tươi mát như chính sản phẩm",
+        text: "666 bán nước đóng chai nhiều dung tích, từ chai nhỏ đến bình 20 lít. Website cần cho thấy rõ danh mục sản phẩm, tạo niềm tin về chất lượng nước và giúp việc đặt hàng đơn giản.",
         blocks: [
           {
             type: "cards",
             items: [
-              { n: "01", t: "Water looks alike across brands, so the page must show freshness and quality" },
-              { n: "02", t: "Many bottle sizes and prices can make the product list long and confusing" },
-              { n: "03", t: "Families and offices need to find the right size and order fast" },
-              { n: "04", t: "A company introduction must build trust without slowing the visitor down" }
+              { n: "01", t: "Nước giữa các thương hiệu trông giống nhau, nên trang phải thể hiện được độ tươi mát và chất lượng" },
+              { n: "02", t: "Nhiều dung tích và mức giá dễ khiến danh sách sản phẩm dài và khó chọn" },
+              { n: "03", t: "Gia đình và văn phòng cần tìm đúng loại bình và đặt hàng thật nhanh" },
+              { n: "04", t: "Phần giới thiệu công ty phải tạo niềm tin mà không làm người xem chậm lại" }
             ]
           }
         ]
@@ -71,24 +88,24 @@ window.PRODUCTS.push({
 
       /* ---------- 02 ---------- */
       {
-        label: "Analysis",
-        title: "From the buyer's journey, find where people may leave",
-        text: "Looking at the path from landing on the page to placing an order, there are a few points where buyers tend to stop.",
+        label: "Phân tích",
+        title: "Từ hành trình của người mua, tìm ra điểm dễ rời đi",
+        text: "Nhìn từ lúc vào trang đến lúc đặt hàng, có vài điểm người mua thường dừng lại.",
         blocks: [
-          { type: "callout", text: "Biggest bottleneck: buyers must see the brand, the water quality message and the main bottle sizes on the first screen." },
+          { type: "callout", text: "Nút thắt lớn nhất: người mua phải thấy được thương hiệu, thông điệp chất lượng nước và các dung tích chính ngay ở màn hình đầu tiên." },
           {
             type: "graph",
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",     d: "Search · social media · referral", c: 2, r: 1 },
-              { id: "b", t: "First screen",     d: "Banner · brand · quality message", c: 2, r: 2 },
-              { id: "c", t: "Choose a product", d: "Bottle sizes · prices",            c: 1, r: 3 },
-              { id: "d", t: "Learn about us",   d: "Company · water source",           c: 3, r: 3 },
-              { id: "e", t: "Order or call",    d: "Order button · hotline",           c: 2, r: 4, hl: true }
+              { id: "a", t: "Vào trang",       d: "Tìm kiếm · mạng xã hội · giới thiệu",  c: 2, r: 1 },
+              { id: "b", t: "Màn hình đầu",    d: "Banner · thương hiệu · chất lượng",    c: 2, r: 2 },
+              { id: "c", t: "Chọn sản phẩm",   d: "Dung tích bình · giá",                 c: 1, r: 3 },
+              { id: "d", t: "Tìm hiểu công ty", d: "Công ty · nguồn nước",                c: 3, r: 3 },
+              { id: "e", t: "Đặt hàng / gọi",  d: "Nút đặt hàng · hotline",               c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -96,17 +113,17 @@ window.PRODUCTS.push({
 
       /* ---------- 03 ---------- */
       {
-        label: "Brand System",
-        title: "Fresh blue with a bold red, used the same way on every screen",
-        text: "The identity builds on the red 666 logo with its yellow flower. Blue shades bring the feeling of clean water, and red is kept for the logo and the order buttons. One simple type system keeps product names and prices readable.",
+        label: "Hệ thống thương hiệu",
+        title: "Xanh dương tươi mát cùng đỏ nổi bật, dùng đồng nhất trên mọi màn hình",
+        text: "Nhận diện phát triển từ logo 666 màu đỏ với bông hoa vàng. Các sắc xanh mang lại cảm giác nước sạch, còn màu đỏ chỉ dành cho logo và nút đặt hàng. Một hệ chữ đơn giản giúp tên sản phẩm và giá dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/KxMYBJ3F-Fn-B-Bottled-Beverages-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/KxMYBJ3F-Fn-B-Bottled-Beverages-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
-              { v: "Blue shades for purity and freshness" },
-              { v: "Red for the logo and order buttons" },
-              { v: "Clean white space so products stay in focus" }
+              { v: "Các sắc xanh tạo cảm giác tinh khiết và tươi mát" },
+              { v: "Màu đỏ dành cho logo và nút đặt hàng" },
+              { v: "Khoảng trắng thoáng để sản phẩm luôn là tâm điểm" }
             ]
           }
         ]
@@ -114,43 +131,43 @@ window.PRODUCTS.push({
 
       /* ---------- 04 ---------- */
       {
-        label: "Interface Design",
-        title: "Make the first screen show the brand, the quality and the main products",
-        text: "The layout is built in three steps: a fresh banner with the quality message, a product list grouped by bottle size, and real photos that make the brand feel close to families.",
+        label: "Thiết kế giao diện",
+        title: "Để màn hình đầu tiên thể hiện thương hiệu, chất lượng và các sản phẩm chính",
+        text: "Bố cục được dựng theo ba bước: banner tươi mát với thông điệp chất lượng, danh sách sản phẩm nhóm theo dung tích bình, và ảnh thật giúp thương hiệu gần gũi với các gia đình.",
         blocks: [
           {
             type: "module",
-            tag: "Step 1",
-            title: "A banner with the quality message",
-            text: "A bright blue banner with the 666 logo, a clear water message and product bottles tells visitors what the brand offers before they scroll.",
+            tag: "Bước 1",
+            title: "Banner với thông điệp chất lượng",
+            text: "Banner xanh dương rực rỡ với logo 666, thông điệp về nước rõ ràng và các chai sản phẩm cho người xem biết thương hiệu mang lại điều gì trước khi cuộn trang.",
             chips: [
-              { k: "Before", v: "Quality message hidden below the products" },
-              { k: "After", v: "Banner with message on the first screen" },
-              { k: "Result", v: "Trust built from the first look" }
+              { k: "Trước", v: "Thông điệp chất lượng nằm bên dưới sản phẩm" },
+              { k: "Sau", v: "Banner kèm thông điệp ngay màn hình đầu" },
+              { k: "Kết quả", v: "Niềm tin có ngay từ cái nhìn đầu tiên" }
             ],
             img: "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp"
           },
           {
             type: "module",
-            tag: "Step 2",
-            title: "Product list grouped by bottle size",
-            text: "Small bottles and 20-liter bottles sit in clean cards on white, each with a short name, a price and a red order button, so buyers can compare sizes quickly.",
+            tag: "Bước 2",
+            title: "Danh sách sản phẩm nhóm theo dung tích",
+            text: "Chai nhỏ và bình 20 lít nằm trong các thẻ gọn gàng trên nền trắng, mỗi thẻ có tên ngắn, giá và nút đặt hàng màu đỏ, để người mua so sánh dung tích thật nhanh.",
             chips: [
-              { k: "Before", v: "One long, mixed list" },
-              { k: "After", v: "Groups by size with price and button" },
-              { k: "Result", v: "Easier to compare and order" }
+              { k: "Trước", v: "Một danh sách dài, lẫn lộn" },
+              { k: "Sau", v: "Nhóm theo dung tích, có giá và nút" },
+              { k: "Kết quả", v: "Dễ so sánh và đặt hàng hơn" }
             ],
             img: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp"
           },
           {
             type: "module",
-            tag: "Step 3",
-            title: "Real photos that bring the brand close to people",
-            text: "Photos of a family sharing water and a woman drinking from a bottle show how the product fits daily life, which makes the brand feel warm and trustworthy.",
+            tag: "Bước 3",
+            title: "Ảnh thật đưa thương hiệu đến gần mọi người",
+            text: "Ảnh gia đình sum vầy bên chai nước và ảnh người phụ nữ uống nước cho thấy sản phẩm gắn với cuộc sống hằng ngày, khiến thương hiệu trở nên ấm áp và đáng tin.",
             chips: [
-              { k: "Before", v: "Product photos only" },
-              { k: "After", v: "Product plus real-life photos" },
-              { k: "Result", v: "A friendlier, more trusted brand" }
+              { k: "Trước", v: "Chỉ có ảnh sản phẩm" },
+              { k: "Sau", v: "Ảnh sản phẩm kèm ảnh đời thường" },
+              { k: "Kết quả", v: "Thương hiệu thân thiện và đáng tin hơn" }
             ],
             img: "assets/img/hRXc0xcx-Fn-B-Bottled-Beverages-main.webp"
           }
@@ -159,30 +176,32 @@ window.PRODUCTS.push({
 
       /* ---------- 05 ---------- */
       {
-        label: "Method & Result",
-        title: "A clear design process for a bottled beverage website",
-        text: "From this project, the process goes from brand feeling to the buyer's action, and can be reused for the next food and beverage websites.",
+        label: "Quy trình & Kết quả",
+        title: "Quy trình thiết kế rõ ràng cho một website đồ uống đóng chai",
+        text: "Từ dự án này, quy trình đi từ cảm nhận thương hiệu đến hành động của người mua, và có thể dùng lại cho các website ngành ăn uống tiếp theo.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Hiểu thương hiệu", "User flow & wireframe", "Thiết kế giao diện", "Kiểm tra trên mọi thiết bị", "Liên tục cải thiện"]
           },
           {
             type: "metrics",
             items: [
-              { k: "Main colors", v: "2", d: "Blue and red, used on every screen" },
-              { k: "Key actions", v: "2", d: "Choose a bottle size, or order and call the hotline" }
+              { k: "Màu chủ đạo", v: "2", d: "Xanh dương và đỏ, dùng trên mọi màn hình" },
+              { k: "Hành động chính", v: "2", d: "Chọn dung tích bình hoặc đặt hàng và gọi hotline" }
             ]
           },
-          { type: "image", src: "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
+
     contact: {
       email: "nguyenngocsang1682@email.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });
+})();

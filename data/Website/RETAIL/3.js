@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 09 · WEB DESIGN · RETAIL",
     title: "Long Watch",
     lead: "A refined, trustworthy website that makes genuine watches feel premium and easy to choose online.",
-    desc: "Website design for Long Watch: gold and black brand identity, watch collection by brand and a clear path to buy or consult, designed mobile-first.",
+    desc: "Website design for Long Watch, a shop selling genuine watches from famous brands. A gold and black brand identity, a watch collection organized by brand and a clear path to buy or consult, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/8g6sDXhn-RETAIL-Fashion-accessories-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Vàng gold, đen và kem được dùng nhất quán trên mọi màn hình, từ logo Long Watch đến banner và thẻ sản phẩm."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/g3IFLDjZFDSwigrg8iyC8H/dongho_nguyendoanthanhlong_0783525_t6?node-id=3313-461&t=WmBOB2NR5vSaxyui-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3313%3A461",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the buyer's journey, find where people may leave",
+        title: "Mapping the buyer's journey to find where people drop off",
         text: "Looking at the path from landing on the page to placing an order, there are a few points where buyers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: buyers must see the brand promise, famous watch brands and trust signals on the first screen." },
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Gold, black and warm cream, used the same way on every screen",
-        text: "The identity grows from the gold Long Watch logo: gold for quality and trust, black for a premium feel and warm cream for softness. One refined type system keeps watch names and prices readable.",
+        title: "Gold, black and warm cream, applied consistently on every screen",
+        text: "The identity grows from the gold Long Watch logo: gold for quality and trust, black for a premium feel and warm cream for softness. A single refined type system keeps watch names and prices readable.",
         blocks: [
           { type: "image", src: "assets/img/bjkkvN5F-RETAIL-Jewelry-watches-system.webp", alt: "Color and typography system" },
           {
@@ -115,8 +117,8 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screen show the brand, the watches and the proof of authenticity",
-        text: "The layout is built in three steps: a premium banner with featured watches, a brand wall of famous names, and a row of service promises that builds trust.",
+        title: "The first screen shows the brand, the watches and the proof of authenticity",
+        text: "The layout is built in three steps: a premium banner with featured watches, a wall of famous brands, and clean product cards that are easy to compare.",
         blocks: [
           {
             type: "module",
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a watch retail website",
-        text: "From this project, the process goes from brand feeling to the buyer's action, and can be reused for the next premium retail websites.",
+        text: "The process moves from brand feeling to the buyer's action, and can be reused for future premium retail websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

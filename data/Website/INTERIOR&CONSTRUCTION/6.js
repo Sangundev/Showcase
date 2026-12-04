@@ -23,10 +23,10 @@ window.PRODUCTS.push({
     eyebrow: "CASE 39 · WEB DESIGN · CONSTRUCTION",
     title: "Thành Phát",
     lead: "A bright orange and teal website that shows turnkey home building as clear, honest and easy to trust.",
-    desc: "Website design for Thành Phát, a turnkey house construction company in Hồ Chí Minh City and Bình Dương: an orange and teal identity taken from the house logo, real photos of building sites, a short company introduction, featured projects, a \"why choose us\" section and news, with a simple way to ask for advice, designed mobile-first.",
+    desc: "Website design for Thành Phát, a turnkey house construction company in Hồ Chí Minh City and Bình Dương. The orange and teal identity comes from the house logo, backed by real photos of building sites, a short company introduction, featured projects, a “why choose us” section and news, with a simple way to ask for advice. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Year", v: "2025" }
     ],
     hero: "assets/img/M51GNTfM-INTERIOR-CONSTRUCTION-CONSTRUCTION-brand.webp",
     duo: {
@@ -47,8 +47,8 @@ window.PRODUCTS.push({
         durability: "Cam và xanh teal từ logo Thành Phát được dùng nhất quán trên mọi màn hình, từ banner đến thẻ công trình và nút liên hệ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+        "https://www.figma.com/proto/ZX0LmPHwsxGcsIzIqoi2sr/xaydung_phamminhthu_1605124_t11_LT?node-id=6-1516&t=3OOKyVkxA1DQZEsI-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A1516",
+      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -72,7 +72,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "From the customer’s journey, find where people may leave",
         text: "Looking at the path from landing on the page to asking for advice, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see real building work and a short, clear introduction on the first screens." },
@@ -81,14 +81,14 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",           d: "Search · social media · referral",         c: 2, r: 1 },
-              { id: "b", t: "First screen",           d: "Logo · building site photo · contact button", c: 2, r: 2 },
-              { id: "c", t: "Read the introduction",  d: "Who we are · area · promise",              c: 1, r: 3 },
-              { id: "d", t: "Check the projects",     d: "Featured projects · why choose us",        c: 3, r: 3 },
-              { id: "e", t: "Ask for advice",         d: "Call button · message",                    c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",          d: "Search · social media · referral",            c: 2, r: 1 },
+              { id: "b", t: "First screen",          d: "Logo · building site photo · contact button", c: 2, r: 2 },
+              { id: "c", t: "Read the introduction", d: "Who we are · area · promise",                 c: 1, r: 3 },
+              { id: "d", t: "Check the projects",    d: "Featured projects · why choose us",           c: 3, r: 3 },
+              { id: "e", t: "Ask for advice",        d: "Call button · message",                       c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Warm orange with a teal accent, used the same way on every screen",
         text: "The identity grows from the house logo: a warm orange for energy and a friendly welcome, a teal accent for calm and reliability, and a white base so photos of building sites stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/pvnzdPy6-INTERIOR-CONSTRUCTION-CONSTRUCTION-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/pvnzdPy6-INTERIOR-CONSTRUCTION-CONSTRUCTION-system.webp", alt: "Color and typography system of the Thành Phát website" },
           {
             type: "chips",
             items: [
@@ -134,7 +134,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 2",
             title: "A short company introduction",
-            text: "An \"About Thành Phát\" section with a centered title and a short paragraph explains who the company is and what it promises.",
+            text: "An “About Thành Phát” section with a centered title and a short paragraph explains who the company is and what it promises.",
             chips: [
               { k: "Before", v: "A long, dense company text" },
               { k: "After", v: "A short introduction with a clear title" },
@@ -161,7 +161,7 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a home construction website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next construction and home-building websites.",
+        text: "From this project, the process goes from brand feeling to the customer’s action, and can be reused for the next construction and home-building websites.",
         blocks: [
           {
             type: "flow",
@@ -174,15 +174,15 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the projects, then ask for advice" }
             ]
           },
-          { type: "image", src: "assets/img/DP4L49c7-i-Phone-Duo-Mockup.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/DP4L49c7-i-Phone-Duo-Mockup.webp", alt: "Final result of the Thành Phát website" }
         ]
       }
     ],
     contact: {
-      email: "nguyenngocsang1682@email.com",
+      email: "nguyenngocsang1682@gmail.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });

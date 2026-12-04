@@ -23,10 +23,10 @@ window.PRODUCTS.push({
     eyebrow: "CASE 37 · WEB DESIGN · CONSULTING & CONSTRUCTION",
     title: "Đồng Tâm",
     lead: "A clear blue and yellow website that shows a local construction company as dedicated, trustworthy and well built.",
-    desc: "Website design for Xây Dựng Đồng Tâm in Cần Thơ: a blue and yellow identity taken from the ĐT logo, large photos of finished houses, a section of real construction projects, a short company introduction, and a simple way to ask for advice, designed mobile-first.",
+    desc: "Website design for Xây Dựng Đồng Tâm in Cần Thơ. The blue and yellow identity comes from the ĐT logo, backed by large photos of finished houses, a section of real construction projects, a short company introduction, and a simple way to ask for advice. Designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Year", v: "2025" }
     ],
     hero: "assets/img/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp",
     duo: {
@@ -47,15 +47,15 @@ window.PRODUCTS.push({
         durability: "Xanh dương và vàng từ logo Đồng Tâm được dùng nhất quán trên mọi màn hình, từ banner đến thẻ công trình và nút liên hệ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+        "https://www.figma.com/proto/Hy1GvREEsd7Ff7gaT4uRkf/xaydung_buithientinh_3169220_25_t7?node-id=141-1351&t=Wn4fCJ0pgsYZqtQF-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=141%3A1351&show-proto-sidebar=1",
+      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
       {
         label: "Context & Challenge",
         title: "A local construction company, and a website that must feel dedicated and reliable",
-        text: "Đồng Tâm designs and builds houses in Cần Thơ and the Mekong Delta. Customers entrust their home to the builder, so the website had to show real projects, explain the company's values and make asking for advice easy.",
+        text: "Đồng Tâm designs and builds houses in Cần Thơ and the Mekong Delta. Customers entrust their home to the builder, so the website had to show real projects, explain the company’s values and make asking for advice easy.",
         blocks: [
           {
             type: "cards",
@@ -72,7 +72,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "From the customer’s journey, find where people may leave",
         text: "Looking at the path from landing on the page to asking for advice, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see real finished houses and a short, clear introduction on the first screens." },
@@ -81,14 +81,14 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",          d: "Search · social media · referral",         c: 2, r: 1 },
-              { id: "b", t: "First screen",          d: "Logo · house photo · contact button",      c: 2, r: 2 },
-              { id: "c", t: "Read the introduction", d: "Who we are · area · values",               c: 1, r: 3 },
-              { id: "d", t: "Check the projects",    d: "Houses · locations · details",             c: 3, r: 3 },
-              { id: "e", t: "Ask for advice",        d: "Call button · message",                    c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",          d: "Search · social media · referral",    c: 2, r: 1 },
+              { id: "b", t: "First screen",          d: "Logo · house photo · contact button", c: 2, r: 2 },
+              { id: "c", t: "Read the introduction", d: "Who we are · area · values",          c: 1, r: 3 },
+              { id: "d", t: "Check the projects",    d: "Houses · locations · details",        c: 3, r: 3 },
+              { id: "e", t: "Ask for advice",        d: "Call button · message",               c: 2, r: 4, hl: true }
             ],
             edges: [
-              ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
+              ["a", "b"], ["b", "c"], ["b", "d"], ["c", "e"], ["d", "e"]
             ]
           }
         ]
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Trustworthy blue with a warm yellow accent, used the same way on every screen",
         text: "The identity grows from the ĐT logo: a deep blue for trust and stability, a warm yellow accent for friendly highlights, and a white base so photos of houses stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/gFmp8k0k-INTERIOR-CONSTRUCTION-consulting-construction-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/gFmp8k0k-INTERIOR-CONSTRUCTION-consulting-construction-system.webp", alt: "Color and typography system of the Đồng Tâm website" },
           {
             type: "chips",
             items: [
@@ -134,7 +134,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 2",
             title: "A grid of real construction projects",
-            text: "Finished houses are shown as photo cards under \"Real construction projects\", so customers can compare styles and see the quality of the work.",
+            text: "Finished houses are shown as photo cards under “Real construction projects”, so customers can compare styles and see the quality of the work.",
             chips: [
               { k: "Before", v: "Projects hidden in a long page" },
               { k: "After", v: "A clear photo grid of projects" },
@@ -146,7 +146,7 @@ window.PRODUCTS.push({
             type: "module",
             tag: "Step 3",
             title: "A short company introduction",
-            text: "An \"About us\" section with a large title, a short paragraph and a \"Discover more\" button explains who the company is, where it works and what it values.",
+            text: "An “About us” section with a large title, a short paragraph and a “Discover more” button explains who the company is, where it works and what it values.",
             chips: [
               { k: "Before", v: "A long, dense company profile" },
               { k: "After", v: "A short introduction with one button" },
@@ -161,7 +161,7 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a local construction website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next construction and consulting websites.",
+        text: "From this project, the process goes from brand feeling to the customer’s action, and can be reused for the next construction and consulting websites.",
         blocks: [
           {
             type: "flow",
@@ -174,15 +174,15 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the projects, then ask for advice" }
             ]
           },
-          { type: "image", src: "assets/img/nhDCkn8-INTERIOR-CONSTRUCTION-consulting-construction-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/nhDCkn8-INTERIOR-CONSTRUCTION-consulting-construction-main1.webp", alt: "Final result of the Đồng Tâm website" }
         ]
       }
     ],
     contact: {
-      email: "nguyenngocsang1682@email.com",
+      email: "nguyenngocsang1682@gmail.com",
       chatLabel: "Zalo",
       chat: "037 405 9466",
-      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
-    },
-  },
+      cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view"
+    }
+  }
 });

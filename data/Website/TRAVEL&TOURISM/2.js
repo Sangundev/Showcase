@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 18 · WEB DESIGN · TRAVEL & TOURISM",
     title: "Nụ Cười Việt",
     lead: "A bright, friendly website that turns tours, car rental and flight tickets into one easy journey.",
-    desc: "Website design for Nụ Cười Việt Tourism & Transport: a blue and red brand identity, destination cards that inspire, and one clear flow to pick a tour, rent a car or book a ticket, designed mobile-first.",
+    desc: "Website design for Nụ Cười Việt Tourism & Transport. A blue and red brand identity, destination cards that inspire, and one clear flow to pick a tour, rent a car or book a ticket, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Xanh dương và đỏ từ logo Nụ Cười Việt được dùng nhất quán trên mọi màn hình, từ banner đến thẻ tour và nút đặt chỗ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/FkmKpycJMqx5SSR2i43pLG/dulich_nucuoiviet?node-id=5-6401&t=cMl81MzvNzmyYuPW-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A6401",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the customer's journey, find where people may leave",
+        title: "Mapping the customer's journey to find where people drop off",
         text: "Looking at the path from landing on the page to booking a trip, there are a few points where customers tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: customers must see the brand, a beautiful destination and the three services on the first screens." },
@@ -81,11 +83,11 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",      d: "Search · social media · ads",        c: 2, r: 1 },
-              { id: "b", t: "First screen",      d: "Logo · destination photo · services", c: 2, r: 2 },
-              { id: "c", t: "Explore tours",     d: "Destinations · prices · photos",     c: 1, r: 3 },
-              { id: "d", t: "Learn about us",    d: "Story · team · promise",             c: 3, r: 3 },
-              { id: "e", t: "Book or contact",   d: "Book button · hotline",              c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",    d: "Search · social media · ads",         c: 2, r: 1 },
+              { id: "b", t: "First screen",    d: "Logo · destination photo · services", c: 2, r: 2 },
+              { id: "c", t: "Explore tours",   d: "Destinations · prices · photos",      c: 1, r: 3 },
+              { id: "d", t: "Learn about us",  d: "Story · team · promise",              c: 3, r: 3 },
+              { id: "e", t: "Book or contact", d: "Book button · hotline",               c: 2, r: 4, hl: true }
             ],
             edges: [
               ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Friendly blue with a warm red, used the same way on every screen",
-        text: "The identity grows from the Nụ Cười Việt logo: blue for trust and open skies, red for warmth and the smile, and a clean white base so destination photos stay in focus. One clear type system keeps tour names and prices easy to read.",
+        title: "Friendly blue with a warm red, applied consistently on every screen",
+        text: "The identity grows from the Nụ Cười Việt logo: blue for trust and open skies, red for warmth and the smile, and a clean white base that keeps destination photos in focus. A single type system keeps tour names and prices easy to read.",
         blocks: [
           { type: "image", src: "assets/img/Z1RBW6gD-TRAVEL-TOURISM-Travel-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show the brand, the destinations and a way to book",
+        title: "The first screens show the brand, the destinations and a way to book",
         text: "The layout is built in three steps: a banner with a real destination, a grid of tours and services, and an about section that builds trust.",
         blocks: [
           {
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a travel brand website",
-        text: "From this project, the process goes from brand feeling to the customer's action, and can be reused for the next travel and tourism websites.",
+        text: "The process moves from brand feeling to the customer's action, and can be reused for future travel and tourism websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",

@@ -23,10 +23,12 @@ window.PRODUCTS.push({
     eyebrow: "CASE 20 · WEB DESIGN · TRAVEL & TOURISM",
     title: "Ngôi Sao Phương Nam",
     lead: "An elegant gold and dark website that makes a hotel feel calm, welcoming and easy to book.",
-    desc: "Website design for the hotel Ngôi Sao Phương Nam: a golden star identity, a green garden entrance that sets the mood, a room gallery and a short contact form to book a room, designed mobile-first.",
+    desc: "Website design for the hotel Ngôi Sao Phương Nam. A golden star identity, a green garden entrance that sets the mood, a room gallery and a short contact form to book a room, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
+      { k: "Tool", v: "Figma" },
+      { k: "Platform", v: "Website · Mobile-first" }
     ],
     hero: "assets/img/Zz06ZgtR-TRAVEL-TOURISM-holtel-brand.webp",
     duo: {
@@ -47,7 +49,7 @@ window.PRODUCTS.push({
         durability: "Vàng gold từ logo ngôi sao được dùng nhất quán trên mọi màn hình, từ banner đến thư viện ảnh và nút liên hệ."
       },
       figma:
-        "https://www.figma.com/proto/TODO",
+        "https://www.figma.com/proto/z45wWIbualf7yqZLbQCajF/khachsan_phuongnam?node-id=1-1350&t=6nt1xhtVMZTEoIST-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1350",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
@@ -72,7 +74,7 @@ window.PRODUCTS.push({
       /* ---------- 02 ---------- */
       {
         label: "Analysis",
-        title: "From the guest's journey, find where people may leave",
+        title: "Mapping the guest's journey to find where people drop off",
         text: "Looking at the path from landing on the page to contacting the hotel, there are a few points where guests tend to stop.",
         blocks: [
           { type: "callout", text: "Biggest bottleneck: guests must see the hotel, a real room photo and a way to contact the team on the first screens." },
@@ -81,11 +83,11 @@ window.PRODUCTS.push({
             dark: true,
             cols: 3,
             nodes: [
-              { id: "a", t: "Land on page",       d: "Search · social media · map",       c: 2, r: 1 },
-              { id: "b", t: "First screen",       d: "Entrance photo · logo · contact",   c: 2, r: 2 },
-              { id: "c", t: "View the rooms",     d: "Gallery · room types",              c: 1, r: 3 },
-              { id: "d", t: "Check the hotel",    d: "Location · services · story",       c: 3, r: 3 },
-              { id: "e", t: "Contact to book",    d: "Name · phone · book now",           c: 2, r: 4, hl: true }
+              { id: "a", t: "Land on page",    d: "Search · social media · map",       c: 2, r: 1 },
+              { id: "b", t: "First screen",    d: "Entrance photo · logo · contact",   c: 2, r: 2 },
+              { id: "c", t: "View the rooms",  d: "Gallery · room types",              c: 1, r: 3 },
+              { id: "d", t: "Check the hotel", d: "Location · services · story",       c: 3, r: 3 },
+              { id: "e", t: "Contact to book", d: "Name · phone · book now",           c: 2, r: 4, hl: true }
             ],
             edges: [
               ["a","b"], ["b","c"], ["b","d"], ["c","e"], ["d","e"]
@@ -97,8 +99,8 @@ window.PRODUCTS.push({
       /* ---------- 03 ---------- */
       {
         label: "Brand System",
-        title: "Golden star on a dark base, used the same way on every screen",
-        text: "The identity grows from the golden star logo: gold for quality and welcome, deep dark tones for calm and focus, and soft warm browns that match the hotel's rooms. A classic serif type gives headlines an elegant feel, while a clean sans keeps details readable.",
+        title: "Golden star on a dark base, applied consistently on every screen",
+        text: "The identity grows from the golden star logo: gold for quality and welcome, deep dark tones for calm and focus, and soft warm browns that match the hotel's rooms. A classic serif gives headlines an elegant feel, while a clean sans keeps details readable.",
         blocks: [
           { type: "image", src: "assets/img/pvn8stwY-TRAVEL-TOURISM-holtel-system.webp", alt: "Color and typography system" },
           {
@@ -115,7 +117,7 @@ window.PRODUCTS.push({
       /* ---------- 04 ---------- */
       {
         label: "Interface Design",
-        title: "Make the first screens show the hotel, the rooms and a way to book",
+        title: "The first screens show the hotel, the rooms and a way to book",
         text: "The layout is built in three steps: a banner with the garden entrance and the golden star, a photo gallery of rooms, and a dark contact section with a short form.",
         blocks: [
           {
@@ -161,11 +163,11 @@ window.PRODUCTS.push({
       {
         label: "Method & Result",
         title: "A clear design process for a hotel website",
-        text: "From this project, the process goes from brand feeling to the guest's action, and can be reused for the next hotel and stay websites.",
+        text: "The process moves from brand feeling to the guest's action, and can be reused for future hotel and stay websites.",
         blocks: [
           {
             type: "flow",
-            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Check on all devices", "Keep improving"]
+            items: ["Understand the brand", "User flow & wireframe", "Visual design", "Test on all devices", "Keep improving"]
           },
           {
             type: "metrics",
