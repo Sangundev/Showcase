@@ -11,6 +11,7 @@ const state = { page: 1, sort: "featured", filters: {}, folder: null }; // folde
 function prepare() {
   PRODUCTS.forEach((p, i) => {
     p.order = i;
+    p._r = Math.random(); // số ngẫu nhiên để xáo trộn mục Other
     p._hay = [p.name, p.fit, p.brand, p.kind, p.type, p.colorName, p.material]
       .flat()
       .filter(Boolean)
@@ -44,9 +45,10 @@ function getView() {
       const have = toArr(p[field]).map((x) => String(x).trim());
       return vals.some((v) => have.includes(v));
     });
-  const list = PRODUCTS.filter((p) => (!state.folder || p.folder === state.folder) && ok(p)).sort(
-    SORT_FN[state.sort] || SORT_FN.featured,
-  );
+  // tab Other + sắp xếp "Nổi bật": xáo trộn theo số ngẫu nhiên (đổi mỗi lần tải trang)
+  const shuffle = state.folder === "Other" && state.sort === "featured";
+  const cmp = shuffle ? (a, b) => a._r - b._r : SORT_FN[state.sort] || SORT_FN.featured;
+  const list = PRODUCTS.filter((p) => (!state.folder || p.folder === state.folder) && ok(p)).sort(cmp);
   view = { list, filtered: act.length > 0 || !!state.folder };
   return view;
 }
@@ -103,7 +105,14 @@ function art(p) {
   const base = /strap|wallet|glass/.test(p.kind) ? "" : "case";
   return `<div class="art ${base} ${p.kind}" style="--c:${p.color}">${p.kind.includes("mag") ? "<span></span>" : ""}</div>`;
 }
- function card(p, wide) {
+function card(p, wide) {
+  // mục Other: chỉ hiện ảnh, bấm vào mở popup (xử lý ở other-popup.js)
+  if (p.folder === "Other") {
+    return `<article class="card${wide ? " wide" : ""}" tabindex="0" data-other="${p.order}">
+    <div class="img">${art(p)}</div>
+  </article>`;
+  }
+
   const d = p.detail || {};
   const parts = d.eyebrow ? d.eyebrow.split(" · ") : [];
   const year = (d.meta || []).find((m) => m.k === "Thời gian")?.v || "";

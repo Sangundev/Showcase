@@ -31,9 +31,22 @@
     "INTERIOR&CONSTRUCTION": 6,
     "MECHANICAL": 2,
   };
-  const SUB_FILES = Object.entries(SUB_COUNT).flatMap(([dir, n]) =>
-    Array.from({ length: n }, (_, i) => `Website/${dir}/${i + 1}`),
-  );
+  // dự án Other: data/Other/<phân mục>/<số>.js, thêm file mới thì tăng số ở đây
+  const OTHER_SUB_COUNT = {
+    "Banner": 1,
+    "Social": 1,
+    "Catalogue": 1,
+    // "Logo": 1,       // bật khi đã tạo data/Other/Logo/1.js
+    // "Billboard": 1,  // bật khi đã tạo data/Other/Billboard/1.js
+  };
+  const SUB_FILES = [
+    ...Object.entries(SUB_COUNT).flatMap(([dir, n]) =>
+      Array.from({ length: n }, (_, i) => `Website/${dir}/${i + 1}`),
+    ),
+    ...Object.entries(OTHER_SUB_COUNT).flatMap(([dir, n]) =>
+      Array.from({ length: n }, (_, i) => `Other/${dir}/${i + 1}`),
+    ),
+  ];
 
   // mở sẵn kết nối tới host ảnh (DNS + TLS), ảnh đầu tiên không phải chờ bắt tay
   ["https://wsrv.nl", "https://i.ibb.co"].forEach((href) =>
@@ -66,7 +79,10 @@
     })),
   ];
 
-  const VER = "20261202b";
+  // máy local (Live Server): mỗi lần tải lại trang là một số mới, không bao giờ dính cache.
+  // Khi deploy (GitHub Pages): dùng số cố định để trình duyệt vẫn cache được.
+  const IS_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  const VER = IS_LOCAL ? String(Date.now()) : "20261204d";
 
   // thông tin liên hệ dùng chung cho mọi dự án
   const CONTACT = {

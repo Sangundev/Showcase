@@ -3,6 +3,7 @@ import path from "node:path";
 import sharp from "sharp";
 
 const OUT_DIR = "assets/img";
+const OTHER_DIR = "assets/Other"; // ảnh của data/Other/ lưu riêng ở đây
 const MAX_W = 1600;   // bề rộng tối đa
 const QUALITY = 78;   // chữ mờ thì tăng lên 82
 const RE = /https:\/\/i\.ibb\.co\/[^\s"'`)]+\.(?:png|jpe?g|webp)/gi;
@@ -42,16 +43,22 @@ async function download(url, tries = 6) {
 }
 
 await mkdir(OUT_DIR, { recursive: true });
+await mkdir(OTHER_DIR, { recursive: true });
 const files = await walk("data");
-const done = new Map(); // url -> đường dẫn local
+const done = new Map(); // "thư mục|url" -> đường dẫn local
 
 for (const file of files) {
+  // file trong data/Other/ -> assets/Other/, còn lại -> assets/img/
+  const isOther = file.split(path.sep).includes("Other");
+  const outDir = isOther ? OTHER_DIR : OUT_DIR;
+
   let code = await readFile(file, "utf8");
   const urls = [...new Set(code.match(RE) || [])];
   for (const url of urls) {
-    if (!done.has(url)) {
+    const key = outDir + "|" + url;
+    if (!done.has(key)) {
       const name = url.split("/").slice(-2).join("-").replace(/\.\w+$/, "") + ".webp";
-      const local = `${OUT_DIR}/${name}`;
+      const local = `${outDir}/${name}`;
       try {
         if (!(await exists(local))) {
           const buf = await download(url);
@@ -63,13 +70,13 @@ for (const file of files) {
           const kb = Math.round((await stat(local)).size / 1024);
           console.log(`OK  ${kb} KB  ${local}`);
         }
-        done.set(url, local);
+        done.set(key, local);
       } catch (err) {
         console.warn(`LỖI ${url} (${err.message}), giữ link cũ`);
         continue;
       }
     }
-    code = code.split(url).join(done.get(url));
+    code = code.split(url).join(done.get(key));
   }
   await writeFile(file, code);
 }

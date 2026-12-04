@@ -64,6 +64,12 @@ function enrichProducts() {
     if (p._enriched) return;
     p._enriched = true;
 
+    // mục Other: Loại Dự Án = Banner / Social / Catalogue, bỏ Hạng Mục (trùng Lĩnh Vực)
+    if (p.folder === "Other") {
+      if (p.sub) p.label = p.sub;
+      p.field = "";
+    }
+
     if (!p.industry) p.industry = SUB_LABEL[p.sub] || p.field || "";
 
     const meta = (p.detail && p.detail.meta) || [];
@@ -193,6 +199,15 @@ function closePanel() {
 }
 
 function drawSort() {
+  // tab Other: ảnh không có giá/ngày nên ẩn ô sắp xếp, luôn để "Nổi bật" (xáo trộn)
+  const noSort = state.folder === "Other";
+  const box = sortBtn.closest(".sort");
+  if (box) box.style.display = noSort ? "none" : "";
+  if (noSort && state.sort !== "featured") {
+    state.sort = "featured";
+    invalidate();
+  }
+
   sortList.innerHTML = SORTS.map(
     ([v, t]) => `<li role="option" data-v="${v}" aria-selected="${state.sort === v}">${t}</li>`,
   ).join("");
@@ -233,6 +248,7 @@ function resetFilterUI() {
   closeSort();
   drawPills();
   drawFilterState();
+  drawSort();
 }
 // nút tròn mũi tên cuộn ngang danh mục (mobile)
 function initSubnavArrow() {
