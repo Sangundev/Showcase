@@ -208,6 +208,12 @@
     const url = new URL(duo.src, document.baseURI);
     if (duo.outer) url.searchParams.set("outer", new URL(duo.outer, document.baseURI).href);
     if (duo.inner) url.searchParams.set("inner", new URL(duo.inner, document.baseURI).href);
+    ["portrait", "seated", "standing", "durability", "figmaImg"].forEach((k) => {
+      if (duo[k]) url.searchParams.set(k, new URL(duo[k], document.baseURI).href);
+    });
+    ["portrait", "seated", "standing", "durability", "figmaImg"].forEach((k) => {
+      if (duo[k]) url.searchParams.set(k, new URL(duo[k], document.baseURI).href);
+    });
     if (duo.figma) url.searchParams.set("figma", duo.figma);
     return `<div class="hero hero-duo"><iframe src="${esc(url.href)}" title="${esc(title || "iPhone Duo")}" loading="lazy"></iframe></div>`;
   }

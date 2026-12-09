@@ -2,7 +2,7 @@ import { readdir, readFile, writeFile, mkdir, stat } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
-const OUT_DIR = "assets/img";
+const OUT_DIR = "assets/img/Details";
 const OTHER_DIR = "assets/Other"; // ảnh của data/Other/ lưu riêng ở đây
 const MAX_W = 1600;   // bề rộng tối đa
 const QUALITY = 78;   // chữ mờ thì tăng lên 82
