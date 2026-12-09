@@ -17,7 +17,7 @@ const DESC_GROUPS = new Set(["Năm"]);
 
 // tên thư mục con -> tên lĩnh vực hiển thị
 const SUB_LABEL = {
-  beauty: "Làm Đẹp & Sức Khỏe",
+  details: "Làm Đẹp & Sức Khỏe",
   "BEAUTY&WELLNESS": "Làm Đẹp & Sức Khỏe",
   RETAIL: "Bán Lẻ",
   EDUCATION: "Giáo Dục",

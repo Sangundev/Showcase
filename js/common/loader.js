@@ -21,7 +21,7 @@
   // dự án Website nằm trong thư mục con: data/Website/<lĩnh vực>/<số>.js
   // thêm file mới thì chỉ cần tăng số lượng ở đây
   const SUB_COUNT = {
-    "beauty": 1,
+    "details": 1,
     "BEAUTY&WELLNESS": 4,
     "RETAIL": 4,
     "EDUCATION": 2,
