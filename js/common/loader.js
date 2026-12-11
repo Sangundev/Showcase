@@ -19,7 +19,7 @@
   const DATA_DIR = "data";
   const COUNT = { Mobbile: 0, Branding: 0, Other: 0, Website: 0 };
   // dự án Mini app: data/app/<số>.js, thêm file mới thì tăng số ở đây
-  const APP_COUNT = 1;
+  const APP_COUNT = 3;
   const APP_FILES = Array.from({ length: APP_COUNT }, (_, i) => ({
     src: `${DATA_DIR}/app/${i + 1}.js`,
     folder: "Mobbile", // giữ đúng giá trị mà tab "Mini app" đang lọc
@@ -130,6 +130,27 @@
   };
   const loadScripts = async (srcs) => { for (const src of srcs) await load(src); };
 
+  // dự án có pinned luôn đứng đầu, giữ nguyên thứ tự còn lại
+   let shuffled = false;
+  const pinFirst = () => {
+    const P = window.PRODUCTS;
+    const pinned = P.filter((p) => p.pinned);
+    const rest = P.filter((p) => !p.pinned);
+    // xáo ngẫu nhiên các Mini app không ghim, chỉ xáo 1 lần mỗi lần tải trang
+    if (!shuffled) {
+      shuffled = true;
+      const pos = [];
+      const apps = [];
+      rest.forEach((p, i) => { if (p.folder === "Mobbile") { pos.push(i); apps.push(p); } });
+      for (let i = apps.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [apps[i], apps[j]] = [apps[j], apps[i]];
+      }
+      pos.forEach((k, n) => { rest[k] = apps[n]; });
+    }
+    P.splice(0, P.length, ...pinned, ...rest);
+  };
+
   (async () => {
     window.PRODUCTS ||= [];
     await loadScripts(list(cfg.before));
@@ -139,8 +160,10 @@
     if (cfg.single !== undefined && one) {
       await loadData([one]);
       await loadScripts(list(cfg.after));
+      pinFirst();
       document.dispatchEvent(new Event("products:ready"));
       await loadData(dataFiles.filter((f) => f !== one));
+      pinFirst();
       document.dispatchEvent(new Event("products:all"));
       return;
     }
@@ -148,6 +171,7 @@
     // Trang danh sách (hoặc chi tiết không có ?p= hợp lệ): nạp tất cả
     await loadData(dataFiles);
     await loadScripts(list(cfg.after));
+    pinFirst();
     document.dispatchEvent(new Event("products:ready"));
     document.dispatchEvent(new Event("products:all"));
   })();

@@ -13,8 +13,12 @@ const SUBNAV_ITEMS = [
 
 const HOME = "home";
 
-// link của 1 mục: /home hoặc /home/<slug>
+// máy local (Live Server) không có rewrite nên dùng #slug; khi deploy vẫn dùng /home/<slug>
+const IS_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+
+// link của 1 mục: /home hoặc /home/<slug> (local: #<slug>)
 function urlFor(it) {
+  if (IS_LOCAL) return location.pathname + (it.slug === "all" ? "" : "#" + it.slug);
   return new URL(HOME + (it.slug === "all" ? "" : "/" + it.slug), document.baseURI).pathname;
 }
 
@@ -42,7 +46,7 @@ function selectSubnav(key, push) {
   if (push) {
     const it = SUBNAV_ITEMS.find((i) => i.key === key);
     const url = urlFor(it);
-    if (url !== location.pathname) history.pushState(null, "", url);
+    if (url !== location.pathname + location.hash) history.pushState(null, "", url);
   }
   document.dispatchEvent(new CustomEvent("subnav:select", { detail: { key } }));
 }

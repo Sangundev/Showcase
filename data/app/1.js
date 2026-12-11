@@ -20,6 +20,7 @@ const TMARK_IMG = {
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
   id: "app-zalo-tmark",
+  pinned: 1,
   file: "zalo-tmark",
   name: "Tmark - Zalo Mini App",
   imgs: [TMARK_IMG.ai2],

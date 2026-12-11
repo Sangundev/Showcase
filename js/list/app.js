@@ -7,11 +7,17 @@ const nf = new Intl.NumberFormat("vi-VN");
 const vnd = (n) => nf.format(n) + "đ";
 const state = { page: 1, sort: "featured", filters: {}, folder: null }; // folder: Mobbile | Other | Website
 
+// dự án luôn đứng đầu (ô lớn 2/3) khi sắp xếp "Nổi bật"; nhận ra bằng tên hoặc thương hiệu
+const PIN_FIRST = /coem/i;
+
 // ---------- chuẩn bị dữ liệu ----------
+let enriched = false; // enrichProducts() chỉ chạy 1 lần sau mỗi lần nạp dữ liệu
 function prepare() {
+  enriched = false;
   PRODUCTS.forEach((p, i) => {
     p.order = i;
     p._r = Math.random(); // số ngẫu nhiên để xáo trộn mục Other
+    p._pin = PIN_FIRST.test(`${p.brand || ""} ${p.name || ""}`) ? 1 : 0; // tính 1 lần, khỏi chạy regex khi sắp xếp
     p._hay = [p.name, p.fit, p.brand, p.kind, p.type, p.colorName, p.material]
       .flat()
       .filter(Boolean)
@@ -33,21 +39,34 @@ const SORT_FN = {
 let view = null;
 const invalidate = () => (view = null);
 
+// cache regex tương thích để không tạo lại cho từng sản phẩm
+const compatReCache = new Map();
+const getRe = (v) => {
+  let re = compatReCache.get(v);
+  if (!re) compatReCache.set(v, (re = compatRe(v)));
+  return re;
+};
+
 function getView() {
   if (view) return view;
-  enrichProducts(); // đảm bảo industry, year, colorName, status đã được bổ sung
+  if (!enriched) {
+    enrichProducts(); // đảm bảo industry, year, colorName, status đã được bổ sung
+    enriched = true;
+  }
   const act = Object.entries(state.filters).filter(([, vals]) => vals.length);
   const ok = (p) =>
     act.every(([group, vals]) => {
-      if (group === COMPAT) return vals.some((v) => compatRe(v).test(p._fitName));
+      if (group === COMPAT) return vals.some((v) => getRe(v).test(p._fitName));
       const field = GROUP_FIELD[group];
       if (!field) return true;
       const have = toArr(p[field]).map((x) => String(x).trim());
       return vals.some((v) => have.includes(v));
     });
-  // tab Other + sắp xếp "Nổi bật": xáo trộn theo số ngẫu nhiên (đổi mỗi lần tải trang)
-  const shuffle = state.folder === "Other" && state.sort === "featured";
-  const cmp = shuffle ? (a, b) => a._r - b._r : SORT_FN[state.sort] || SORT_FN.featured;
+  // sắp xếp "Nổi bật": dự án ghim đứng đầu, còn lại xáo trộn theo số ngẫu nhiên (đổi mỗi lần tải trang)
+  const featured = state.sort === "featured";
+  const cmp = featured
+    ? (a, b) => b._pin - a._pin || a._r - b._r
+    : SORT_FN[state.sort] || SORT_FN.featured;
   const list = PRODUCTS.filter((p) => (!state.folder || p.folder === state.folder) && ok(p)).sort(cmp);
   view = { list, filtered: act.length > 0 || !!state.folder };
   return view;
@@ -228,7 +247,10 @@ function render(scroll) {
   state.page = Math.min(Math.max(1, state.page), pages);
   const start = (state.page - 1) * PAGE_SIZE;
   const slice = list.slice(start, start + PAGE_SIZE);
-  const hero = state.sort === "featured" && state.page === 1 && !filtered;
+  // ô lớn 2/3: tab "Tất Cả" (không lọc) và tab Mini app; các tab khác giữ lưới thường
+  const HERO_FOLDERS = ["Mobbile"];
+  const heroOk = !filtered || (state.folder && HERO_FOLDERS.includes(state.folder) && !Object.values(state.filters).some((v) => v.length));
+  const hero = state.sort === "featured" && state.page === 1 && heroOk;
 
   grid.classList.remove("web");
   document.body.classList.remove("is-web");
@@ -260,7 +282,9 @@ document.addEventListener("products:ready", () => {
   state.page = 1;
   state.sort = "featured";
   state.filters = {};
-  state.folder = null; // mặc định "Tất Cả"
+  // giữ đúng tab đang chọn trên subnav (mở link #website thì không bị reset về "Tất Cả")
+  const cur = document.querySelector('#subnav a[aria-current="page"]')?.dataset.key;
+  state.folder = cur && cur !== "all" ? cur : null;
   invalidate();
   resetFilterUI(); // vẽ lại pill theo dữ liệu mới
   render();

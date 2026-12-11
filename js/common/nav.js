@@ -21,7 +21,7 @@ const FCOLS = {
 
 // ---------- vẽ nav + footer ----------
 const here = location.pathname.split("/").pop() || "index.html";
-const onList = here === "index.html";
+const onList = here === "index.html" || /\/home(\/|$)/.test(location.pathname);
 const subTab = (key) => document.querySelector(`#subnav a[data-key="${key}"]`);
 
 document.querySelector("#navlinks").innerHTML = NAV.map((n) =>
