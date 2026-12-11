@@ -17,7 +17,14 @@
   };
 
   const DATA_DIR = "data";
-  const COUNT = { Mobbile: 7, Branding: 0, Other: 0, Website: 0 };
+  const COUNT = { Mobbile: 0, Branding: 0, Other: 0, Website: 0 };
+  // dự án Mini app: data/app/<số>.js, thêm file mới thì tăng số ở đây
+  const APP_COUNT = 1;
+  const APP_FILES = Array.from({ length: APP_COUNT }, (_, i) => ({
+    src: `${DATA_DIR}/app/${i + 1}.js`,
+    folder: "Mobbile", // giữ đúng giá trị mà tab "Mini app" đang lọc
+    file: `app-${i + 1}`,
+  }));
   // dự án Website nằm trong thư mục con: data/Website/<lĩnh vực>/<số>.js
   // thêm file mới thì chỉ cần tăng số lượng ở đây
   const SUB_COUNT = {
@@ -77,6 +84,7 @@
       sub: path.split("/")[1], // tên thư mục lĩnh vực: FNB, OTHER, MECHANICAL...
       file: path.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""),
     })),
+    ...APP_FILES,
   ];
 
   // máy local (Live Server): mỗi lần tải lại trang là một số mới, không bao giờ dính cache.

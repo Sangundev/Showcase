@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "beauty-1",
   name: "CoEm de T Beauty & More - Website Spa",
   imgs: [
-    "https://i.ibb.co/TDKjRrMq/main.png",
-    "https://i.ibb.co/gbnpr7D2/main1.png"
+    "assets/img/Details/TDKjRrMq-main.webp",
+    "assets/img/Details/gbnpr7D2-main1.webp"
   ],
   price: 0,
   color: "#8d8268",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Phạm vi", v: "Landing Page / Brand Look / Responsive" },
       { k: "Phối hợp", v: "Nasani / Khách hàng spa" },
     ],
-    hero: "https://i.ibb.co/Swj3HSy6/img.png",
+    hero: "assets/img/Details/Swj3HSy6-img.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "https://i.ibb.co/S4KzYphB/Frame-1000002375.png",
-      inner: "https://i.ibb.co/Kj23fPDM/lamdep-lethithaotam-1156625-t8.png",
-      portrait: "https://i.ibb.co/Kj23fPDM/lamdep-lethithaotam-1156625-t8.png",
-      seated: "https://i.ibb.co/Kj23fPDM/lamdep-lethithaotam-1156625-t8.png",
-      standing: "https://i.ibb.co/rRVvzJYp/system.png",
-      durability: "https://i.ibb.co/1t2838Vz/brand.png",
+      outer: "assets/img/Details/S4KzYphB-Frame-1000002375.webp",
+      inner: "assets/img/Details/Kj23fPDM-lamdep-lethithaotam-1156625-t8.webp",
+      portrait: "assets/img/Details/Kj23fPDM-lamdep-lethithaotam-1156625-t8.webp",
+      seated: "assets/img/Details/Kj23fPDM-lamdep-lethithaotam-1156625-t8.webp",
+      standing: "assets/img/Details/rRVvzJYp-system.webp",
+      durability: "assets/img/Details/1t2838Vz-brand.webp",
       figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
       figma:
         "https://www.figma.com/proto/B4XDPIhd9fSuokhomNzm3s/lamdep_lethithaotam_1156625_t8?node-id=979-411&t=zKwL0oNg0ZWnDrf6-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=979%3A411",
@@ -334,7 +334,7 @@ window.PRODUCTS.push({
               ["g", "h"],
             ],
           },
-          // { type: "image", src: "https://i.ibb.co/Kj23fPDM/lamdep-lethithaotam-1156625-t8.png", alt: "Toàn bộ trang chủ" }
+          // { type: "image", src: "assets/img/Details/Kj23fPDM-lamdep-lethithaotam-1156625-t8.webp", alt: "Toàn bộ trang chủ" }
         ],
       },
 
@@ -416,7 +416,7 @@ window.PRODUCTS.push({
         blocks: [
           {
             type: "image",
-            src: "https://i.ibb.co/d0QPTTdQ/wireframe.png",
+            src: "assets/img/Details/d0QPTTdQ-wireframe.webp",
             alt: "Wireframe giao diện mobile",
             trim: true,
           },
@@ -440,7 +440,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Bố cục lệch nhịp + tagline" },
               { k: "Kết quả", v: "Dễ cảm nhận không gian" },
             ],
-            img: "https://i.ibb.co/Swj3HSy6/img.png",
+            img: "assets/img/Details/Swj3HSy6-img.webp",
           },
           {
             type: "module",
@@ -453,8 +453,8 @@ window.PRODUCTS.push({
               { k: "Kết quả", v: "Tăng độ tin cậy" },
             ],
             imgs: [
-              "https://i.ibb.co/NdNnYYJr/Video.png",
-              "https://i.ibb.co/LdxKQMtQ/feedback.png",
+              "assets/img/Details/NdNnYYJr-Video.webp",
+              "assets/img/Details/LdxKQMtQ-feedback.webp",
             ],
           },
           {
@@ -467,7 +467,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Form + bản đồ một chỗ" },
               { k: "Kết quả", v: "Gửi thông tin dễ hơn" },
             ],
-            img: "https://i.ibb.co/3Y4bfvvJ/register.png",
+            img: "assets/img/Details/3Y4bfvvJ-register.webp",
           },
         ],
       },
@@ -487,7 +487,7 @@ window.PRODUCTS.push({
                 label: "Desktop",
                 title: "Desktop.",
                 desc: "Ba ảnh vòm xếp hàng ngang, đủ chỗ cho dịch vụ, ưu đãi và bản đồ trong một màn hình.",
-                src: "https://i.ibb.co/Rk1Xg8Nb/Property-1-Default.png",
+                src: "assets/img/Details/Rk1Xg8Nb-Property-1-Default.webp",
                 alt: "Giao diện trên laptop",
               },
               {
@@ -495,7 +495,7 @@ window.PRODUCTS.push({
                 label: "Tablet",
                 title: "Tablet.",
                 desc: "Bố cục thu gọn dần, vẫn giữ nhịp: cảm xúc trước, bằng chứng ở giữa, hành động ở cuối.",
-                src: "https://i.ibb.co/YFPWwnr4/Property-1-Variant2.png",
+                src: "assets/img/Details/YFPWwnr4-Property-1-Variant2.webp",
                 alt: "Giao diện trên tablet",
               },
               {
@@ -503,7 +503,7 @@ window.PRODUCTS.push({
                 label: "Mobile",
                 title: "Mobile.",
                 desc: "Một cột, nút gọi và biểu mẫu đặt ở vị trí dễ chạm. Đây là bản được thiết kế trước.",
-                src: "https://i.ibb.co/zTCr7JZ7/Property-1-Variant3.png",
+                src: "assets/img/Details/zTCr7JZ7-Property-1-Variant3.webp",
                 alt: "Giao diện trên điện thoại",
               },
             ],

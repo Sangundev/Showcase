@@ -1,12 +1,11 @@
-import { readdir, readFile, writeFile, mkdir, stat } from "node:fs/promises";
+import { readdir, readFile, writeFile, mkdir, stat, unlink } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
-const OUT_DIR = "assets/img/Details";
+const OUT_DIR = "assets/img/Miniapp";
 const OTHER_DIR = "assets/Other"; // ảnh của data/Other/ lưu riêng ở đây
-const MAX_W = 1600;   // bề rộng tối đa
-const QUALITY = 78;   // chữ mờ thì tăng lên 82
-const RE = /https:\/\/i\.ibb\.co\/[^\s"'`)]+\.(?:png|jpe?g|webp)/gi;
+
+const RE = /https:\/\/i\.ibb\.co\/[^\s"'`)]+\.(?:png|jpe?g|webp)|assets\/[^"'`\n]+\.(?:png|jpe?g)/gi;
 
 async function walk(dir) {
   const out = [];
@@ -57,16 +56,21 @@ for (const file of files) {
   for (const url of urls) {
     const key = outDir + "|" + url;
     if (!done.has(key)) {
-      const name = url.split("/").slice(-2).join("-").replace(/\.\w+$/, "") + ".webp";
-      const local = `${outDir}/${name}`;
+      const isWeb = url.startsWith("http");
+      const base = isWeb ? url.split("/").slice(-2).join("-") : path.basename(url);
+      const name = base.replace(/\.\w+$/, "")
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "") // bỏ dấu
+        .replace(/đ/g, "d").replace(/Đ/g, "D")
+        .replace(/\s+/g, "-") + ".webp";
+      const local = `${isWeb ? outDir : path.posix.dirname(url)}/${name}`;
       try {
         if (!(await exists(local))) {
-          const buf = await download(url);
+          const buf = isWeb ? await download(url) : await readFile(url);
           await sharp(buf, { failOn: "none", limitInputPixels: false })
-            .resize({ width: MAX_W, withoutEnlargement: true })
-            .webp({ quality: QUALITY })
+            .resize({ width: 1920, withoutEnlargement: true })
+            .webp({ quality: 80 }) // chữ mờ thì tăng lên 85-90
             .toFile(local);
-          await sleep(500); // nghỉ một chút để ibb không chặn
+          if (isWeb) await sleep(500); // nghỉ một chút để ibb không chặn
           const kb = Math.round((await stat(local)).size / 1024);
           console.log(`OK  ${kb} KB  ${local}`);
         }
@@ -79,5 +83,23 @@ for (const file of files) {
     code = code.split(url).join(done.get(key));
   }
   await writeFile(file, code);
+}
+// xoá ảnh gốc đã có bản webp
+const allData = (await Promise.all(files.map((f) => readFile(f, "utf8")))).join("\n");
+
+for (const dir of [OUT_DIR, OTHER_DIR]) {
+  for (const f of await readdir(dir)) {
+    if (!/\.(png|jpe?g)$/i.test(f)) continue;
+    const webp = path.parse(f).name
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/đ/g, "d").replace(/Đ/g, "D")
+      .replace(/\s+/g, "-") + ".webp";
+
+    if (!(await exists(`${dir}/${webp}`))) continue; // chưa chuyển thì giữ
+    if (allData.includes(`${dir}/${f}`)) continue;   // data còn dùng thì giữ
+
+    await unlink(`${dir}/${f}`);
+    console.log(`Đã xoá ${dir}/${f}`);
+  }
 }
 console.log("Xong. Đã thay link trong data/ bằng ảnh local.");
