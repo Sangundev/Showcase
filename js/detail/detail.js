@@ -33,17 +33,17 @@
     return /details/.test(id) || /(^|[^a-z0-9])app[-_\/]?1(?![0-9])/.test(id);
   };
   // tab của trang danh sách mà dự án thuộc về, để nút back quay đúng tab
-  const TAB_HASH = { app: "#miniapp", website: "#website", other: "#other" };
+  const TAB_HASH = { app: "#mini-app", website: "#website", other: "#other" };
   const listHash = (x) => {
-    const slug = String(window.projectSlug(x) || x.file || "").toLowerCase();
-    if (/^(app|mini)/.test(slug)) return TAB_HASH.app;
-    if (/^website/.test(slug)) return TAB_HASH.website;
-    if (/^other/.test(slug)) return TAB_HASH.other;
+    if (x.folder === "Mobbile") return TAB_HASH.app;
+    if (x.folder === "Other") return TAB_HASH.other;
     return TAB_HASH.website;
   };
   // dự án có trang chi tiết -> detail.html, chỉ có popup -> về trang danh sách rồi mở popup
   const moreHref = (x) =>
-    (hasDetail(x) ? "detail.html?p=" : "index.html?p=") + encodeURIComponent(window.projectSlug(x));
+    hasDetail(x)
+      ? "detail.html?p=" + encodeURIComponent(window.projectSlug(x))
+      : "index.html?p=" + encodeURIComponent(window.projectSlug(x)) + listHash(x);
   // mỗi dự án bắt một số ngẫu nhiên một lần: đổi thứ tự mỗi lần tải trang, nhưng giữ nguyên khi đổi VI/EN
   const moreHTML = (p) =>
     (window.PRODUCTS || [])
@@ -51,7 +51,7 @@
       .map((x) => ((x._rk = x._rk || Math.random()), x))
       .sort((a, b) => a._rk - b._rk)
       .slice(0, 12)
-      .map((x) => `<a href="${moreHref(x)}">${imgTag(thumb(x), x.name)}<span>${esc(x.name)}</span></a>`)
+      .map((x) => `<a href="${moreHref(x)}"${hasDetail(x) ? "" : ` data-open="${esc(window.projectSlug(x))}"`}>${imgTag(thumb(x), x.name)}<span>${esc(x.name)}</span></a>`)
       .join("");
   const moreSection = (html) =>
     `<section class="more">
@@ -355,7 +355,7 @@
         <div class="nodetail">
           <h1>${esc(p.name)}</h1>
           <p>${esc(msg)}</p>
-          <a class="nodetail__btn" href="index.html?p=${encodeURIComponent(window.projectSlug(p))}">${esc(tr("← Portfolio"))}</a>
+          <a class="nodetail__btn" href="index.html?p=${encodeURIComponent(window.projectSlug(p))}${listHash(p)}" data-open="${esc(window.projectSlug(p))}">${esc(tr("← Portfolio"))}</a>
         </div>
       </div>`;
       window.scrollTo(0, 0);
@@ -373,7 +373,7 @@
 
     root.innerHTML = `
       <div class="wrap">
-        <p class="crumb"><a href="index.html">${esc(tr("← Portfolio"))}</a></p>
+        <p class="crumb"><a href="index.html${listHash(p)}">${esc(tr("← Portfolio"))}</a></p>
         <p class="eyebrow">${esc(d.eyebrow)}</p>
         <h1 class="dtitle">${esc(d.title || p.name)}</h1>
         ${d.lead ? `<p class="dlead">${esc(d.lead)}</p>` : ""}
@@ -394,7 +394,7 @@
     }
     labelFx();
     drawGraphs();
-    backBar(d.title || p.name);
+    backBar(d.title || p.name, false, "index.html" + listHash(p));
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => drawGraphs());
   }
 
@@ -427,6 +427,13 @@
     });
   }
   devicesFx();
+
+  // bấm link dự án chỉ có popup: ghi nhớ slug để trang danh sách mở popup (đề phòng ?p= bị xóa khi chuyển tab)
+  root.addEventListener("click", (e) => {
+    const a = e.target.closest("a[data-open]");
+    if (!a) return;
+    try { sessionStorage.setItem("openProject", a.dataset.open + "|" + Date.now()); } catch (err) {}
+  });
 
   // nút ‹ › của hàng More Projects: cuộn gần hết một khung mỗi lần bấm
   root.addEventListener("click", (e) => {

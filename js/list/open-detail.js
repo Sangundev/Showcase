@@ -22,3 +22,29 @@ document.addEventListener("click", (e) => {
 
   location.href = "detail.html?p=" + encodeURIComponent(p.file || p.id || p.name);
 });
+
+// vào bằng link index.html?p=<slug> (nút back từ trang chi tiết) -> mở thẳng popup Duo của dự án đó
+(function () {
+  const takeOpenKey = () => {
+    try {
+      const [k, t] = (sessionStorage.getItem("openProject") || "").split("|");
+      return k && Date.now() - Number(t) < 30000 ? k : null;
+    } catch (e) { return null; }
+  };
+  const key = new URLSearchParams(location.search).get("p") || takeOpenKey();
+  if (!key) return;
+  let done = false;
+  const go = () => {
+    if (done || !window.projectSlug) return;
+    const p = (window.PRODUCTS || []).find((x) => window.projectSlug(x) === key);
+    if (!p || !(p.detail && p.detail.popup) || typeof window.openDuoPopup !== "function") return;
+    done = true;
+    window.openDuoPopup(p);
+    try { sessionStorage.removeItem("openProject"); } catch (e) {}
+    // xóa ?p= khỏi thanh địa chỉ để bấm refresh không mở lại, giữ nguyên #tab
+    history.replaceState(null, "", location.pathname + location.hash);
+  };
+  go();
+  document.addEventListener("products:ready", go);
+  document.addEventListener("products:all", go);
+})();

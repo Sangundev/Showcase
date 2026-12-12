@@ -2,6 +2,7 @@
 // Bấm vào card Mini app (chưa có detail) -> popup nền trắng.
 // Trái: cột ảnh thu nhỏ các Mini app. Phải: ảnh lớn + tên + lĩnh vực.
 // ↑ ↓ ← → chuyển ảnh, vuốt trái/phải trên mobile, Esc hoặc bấm ra ngoài để đóng.
+// Vào bằng link index.html?p=<slug> (nút back từ trang chi tiết) -> tự mở popup của dự án đó.
 (() => {
   // true  = chỉ card chưa có detail mới mở popup (card có detail vẫn sang trang chi tiết)
   // false = mọi card Mini app đều mở popup
@@ -232,6 +233,32 @@
     document.addEventListener("keydown", onKey);
     requestAnimationFrame(() => box && box.classList.add("show"));
   }
+
+  // ---- mở thẳng popup khi vào bằng link index.html?p=<slug> (nút back từ trang chi tiết) ----
+  const takeOpenKey = () => {
+    try {
+      const [k, t] = (sessionStorage.getItem("openProject") || "").split("|");
+      return k && Date.now() - Number(t) < 30000 ? k : null;
+    } catch (e) { return null; }
+  };
+  const wantKey = new URLSearchParams(location.search).get("p") || takeOpenKey();
+  let autoDone = false;
+  const autoOpen = () => {
+    if (autoDone || !wantKey || !window.projectSlug) return;
+    const p = (window.PRODUCTS || []).find(
+      (x) => x.folder === "Mobbile" && window.projectSlug(x) === wantKey
+    );
+    if (!p) return; // dữ liệu chưa nạp xong, đợi sự kiện products:ready / products:all
+    autoDone = true;
+    if (ONLY_EMPTY_DETAIL && hasDetail(p)) return; // có detail thì không mở popup
+    open(p);
+    try { sessionStorage.removeItem("openProject"); } catch (e) {}
+    // xóa ?p= khỏi thanh địa chỉ để bấm refresh không mở lại, giữ nguyên #tab
+    history.replaceState(null, "", location.pathname + location.hash);
+  };
+  autoOpen();
+  document.addEventListener("products:ready", autoOpen);
+  document.addEventListener("products:all", autoOpen);
 
   // bắt click ở giai đoạn capture để open-detail.js không chuyển trang
   document.addEventListener(
