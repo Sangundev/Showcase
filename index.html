@@ -22,17 +22,17 @@
 
   <header class="title">
     <p class="eyebrow">Portfolio</p>
-    <h1 id="pagetitle" class="notranslate">Dự án</h1>
+    <h1 id="pagetitle">Dự án</h1>
   </header>
   <nav id="subnav" class="subnav" aria-label="iPhone"></nav>
 
   <div class="filters">
     <div class="filters-in">
-      <button id="mfilter" class="pill mfilter" type="button" aria-expanded="false">Bộ lọc<span id="fcount"
-          class="fcount"></span></button>
-      <button id="freset" class="freset" type="button">Đặt lại</button>
+      <button id="mfilter" class="pill mfilter" type="button" aria-expanded="false"><span
+          data-i18n>Bộ lọc</span><span id="fcount" class="fcount"></span></button>
+      <button id="freset" class="freset" type="button" data-i18n>Đặt lại</button>
       <div id="pills" class="pills"></div>
-      <div class="sort">Sắp Xếp Theo:
+      <div class="sort"><span data-i18n>Sắp Xếp Theo:</span>
         <button id="sortbtn" type="button" aria-haspopup="listbox" aria-expanded="false">Nổi bật</button>
         <ul id="sortlist" class="sortlist" role="listbox" hidden></ul>
       </div>
@@ -63,7 +63,7 @@
 
   <!-- loader nạp lần lượt: data-before -> dữ liệu data/ -> data-after -->
   <script src="js/common/loader.js"
-    data-before="js/common/i18n.js,js/common/langbar.js,js/common/layout.js,js/common/nav.js,js/list/subnav.js,js/list/filters.js,data/Other/other-common.js"
+    data-before="js/common/lang-dict.js,js/common/layout.js,js/common/nav.js,js/list/subnav.js,js/list/filters.js,data/Other/other-common.js"
     data-after="js/list/app.js,js/common/title.js,js/list/duo-popup.js,js/list/miniapp-popup.js,js/list/open-detail.js,js/list/other-popup.js"></script>
 </body>
 

@@ -263,7 +263,7 @@ MINIAPP_LIST.forEach(function (app) {
 // Lĩnh vực hiển thị ở footer + bộ lọc "Lĩnh Vực" (dùng đúng tên như các website)
 // TODO: kiểm tra lại Mekong, NERMAN (mình điền tạm)
 const INDUSTRY = {
-  "app-zalo-tmark": "Bán Lẻ", // dự án này nằm trong 1.js
+  "app-zalo-Tmark (Miniai)": "Bán Lẻ", // dự án này nằm trong 1.js
   "app-zalo-meou": "Ẩm Thực (F&B)",
   "app-zalo-thinh": "Ẩm Thực (F&B)",
   "app-zalo-amthuc-2": "Ẩm Thực (F&B)",

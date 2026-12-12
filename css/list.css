@@ -1415,10 +1415,12 @@ body { top: 0 !important }
     cursor: pointer
 }
 
-.langtoggle b { font-weight: 600; opacity: .45; transition: opacity .25s ease }
+.langtoggle b { font-weight: 600; opacity: .45; transition: opacity .25s ease; cursor: pointer; padding: 12px 4px }
+@media (hover: hover) { .langtoggle b:hover { opacity: .8 } }
 .langtoggle i { font-style: normal; opacity: .45 }
-html[lang="vi"] .langtoggle b:first-child,
-html[lang="en"] .langtoggle b:last-child { opacity: 1 }
+html:not(.is-en) .langtoggle b:first-child,
+html.is-en .langtoggle b:last-child { opacity: 1 }
+.VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important }
 
 /* ---------- popup iPhone Duo ---------- */
 .duo-pop {

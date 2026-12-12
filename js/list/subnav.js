@@ -57,13 +57,13 @@ function renderSubnav() {
 
   nav.innerHTML = SUBNAV_ITEMS.map((it) => {
     const pic = it.img
-      ? `<img src="${it.img}" alt="${it.name}" width="76" height="76" loading="lazy">`
+      ? `<img src="${it.img}" alt="${tr(it.name)}" width="76" height="76" loading="lazy">`
       : `<i style="--c:${it.color}"></i>`;
 
     return `
     <a href="${urlFor(it)}" data-key="${it.key}"${it.current ? ' aria-current="page"' : ""}>
       <span class="ico">${pic}</span>
-      <b>${it.name}</b>
+      <b${it.key === "all" ? "" : ' class="notranslate"'}>${it.name}</b>
     </a>`;
   }).join("");
 
@@ -112,6 +112,17 @@ function initSubnav() {
   // nút Back/Forward
   window.addEventListener("popstate", () => selectSubnav(keyFromUrl(), false));
 }
+
+// đổi ngôn ngữ: chỉ cập nhật chữ, không vẽ lại (tránh gắn trùng click listener)
+document.addEventListener("langchange", () => {
+  document.querySelectorAll("#subnav a[data-key]").forEach((a) => {
+    const it = SUBNAV_ITEMS.find((i) => i.key === a.dataset.key);
+    if (!it) return;
+    a.querySelector("b").textContent = tr(it.name);
+    const img = a.querySelector("img");
+    if (img) img.alt = tr(it.name);
+  });
+});
 
 // File được nạp động qua loader.js nên DOM thường đã sẵn sàng
 if (document.readyState === "loading") {

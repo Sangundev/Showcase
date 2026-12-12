@@ -6,7 +6,7 @@
       <a href="index.html" class="logo" aria-label="Trang chủ"><img src="assets/system/Logo.svg" ></a>
       <ul id="navlinks"></ul>
       <span class="nav-icons">
-        <button type="button" class="langtoggle" aria-label="Language"><b>VI</b><i>/</i><b>EN</b></button>
+        <button type="button" class="langtoggle" aria-label="Language"><b data-lang="vi">VI</b><i>/</i><b data-lang="en">EN</b></button>
         <svg class="burger" width="18" height="44" viewBox="0 0 18 44">
           <path d="M2 20h14M2 25h14" fill="none" stroke="currentColor" stroke-width="1.2" />
         </svg>
@@ -15,8 +15,8 @@
   </nav>
 
   <div class="promo">
-    <p>Chuyển sang trang xem portfolio của tôi
-      <a href="https://sangundev.github.io/My_portfolio/" target="_blank" rel="noopener noreferrer">Xem portfolio</a>
+    <p><span data-i18n>Chuyển sang trang xem portfolio của tôi</span>
+      <a href="https://sangundev.github.io/My_portfolio/" target="_blank" rel="noopener noreferrer" data-i18n>Xem portfolio</a>
     </p>
   </div>`;
 
@@ -36,25 +36,25 @@
   const fieldLink = (f) =>
     `<a class="big" href="index.html${f.slug === "all" ? "" : "#" + f.slug}">
       ${f.img ? `<img class="field-img" src="${f.img}" alt="" loading="lazy">` : ""}
-      <span>${esc(f.name)}</span>
+      <span${f.slug === "all" ? "" : ' class="notranslate"'}>${esc(f.name)}</span>
     </a>`;
 
   const FOOTER = `
   <section class="shop">
-    <h2>Lĩnh vực</h2>
+    <h2 data-i18n>Lĩnh vực</h2>
     <div class="shop-cols">
       <div>
-        <h4>Lĩnh Vực Thiết Kế</h4>
+        <h4 data-i18n>Lĩnh Vực Thiết Kế</h4>
         <div id="field-list" class="fgroups"></div>
       </div>
     </div>
   </section>
 
   <footer>
-    <p class="note">Hình ảnh dự án chỉ mang tính chất minh họa. Nội dung có thể thay đổi.</p>
-    <p class="crumbs"><a href="index.html">Dự án</a> › Lĩnh vực</p>
+    <p class="note" data-i18n>Hình ảnh dự án chỉ mang tính chất minh họa. Nội dung có thể thay đổi.</p>
+    <p class="crumbs"><a href="https://sangundev.github.io/Showcase/home">Dự án</a> › Lĩnh vực</p>
     <div class="fcols" id="fcols"></div>
-    <p class="legal">Bản quyền © 2026. Dự án minh họa giao diện, không liên kết với Apple.</p>
+    <p class="legal" data-i18n>Bản quyền © 2026. Dự án minh họa giao diện, không liên kết với Apple.</p>
   </footer>`;
 
   const put = (id, html) => {
@@ -63,6 +63,42 @@
   };
   put("site-header", HEADER);
   put("site-footer", FOOTER);
+  if (window.applySiteLang) window.applySiteLang(); // dịch chữ tĩnh vừa chèn vào
+
+  // ---------- Link các cột footer ----------
+  const SHOW = "https://sangundev.github.io/Showcase/home";
+  const CV = "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view?usp=sharing";
+  const FOOTER_LINKS = {
+    "tất cả dự án": SHOW,
+    "all projects": SHOW,
+    "mini app": SHOW + "/mini-app",
+    "website": SHOW + "/website",
+    "branding": SHOW + "/branding",
+    "other": SHOW + "/other",
+    "email": "mailto:nguyenngocsang1682@gmail.com",
+    "zalo": "https://zalo.me/0374059466",
+    "tải cv": CV,
+    "download cv": CV,
+    "figma": "",   // dán link Figma
+    "behance": "", // dán link Behance
+  };
+
+  const fcols = document.getElementById("fcols");
+  if (fcols) {
+    const fixLinks = () =>
+      fcols.querySelectorAll("a").forEach((a) => {
+        const url = FOOTER_LINKS[a.textContent.trim().toLowerCase()];
+        if (!url) return;
+        a.href = url;
+        if (/zalo\.me|drive\.google|figma\.com|behance\.net/.test(url)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    // chạy lại mỗi khi file khác đổ link vào footer
+    new MutationObserver(fixLinks).observe(fcols, { childList: true, subtree: true });
+    fixLinks();
+  }
 
   // ---------- Lĩnh vực theo dữ liệu dự án (F&B, Làm đẹp, Bán lẻ...) ----------
   const onListPage = () => !!document.getElementById("grid");

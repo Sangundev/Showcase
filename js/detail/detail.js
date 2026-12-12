@@ -147,11 +147,11 @@
   function labelFx() {
     const reduce = matchMedia("(prefers-reduced-motion: reduce)");
     const narrow = matchMedia("(max-width: 900px)");
-    const secs = [...root.querySelectorAll(".sec")];
     let ticking = false;
 
     const update = () => {
       ticking = false;
+      const secs = [...root.querySelectorAll(".sec")]; // lấy lại mỗi lần để đúng sau khi vẽ lại
       const off = reduce.matches || narrow.matches; // kiểm tra lại mỗi lần -> đổi cỡ cửa sổ vẫn đúng
       secs.forEach((s) => {
         const label = s.querySelector(".sec-label");
@@ -169,8 +169,11 @@
         requestAnimationFrame(update);
       }
     };
-    addEventListener("scroll", onScroll, { passive: true });
-    addEventListener("resize", onScroll);
+    if (!labelFx.on) {
+      labelFx.on = true;
+      addEventListener("scroll", onScroll, { passive: true });
+      addEventListener("resize", onScroll);
+    }
     update();
   }
 
@@ -267,12 +270,31 @@
     gpTimer = setTimeout(() => drawGraphs(), 80);
   });
 
-  function render(p) {
-    const d = p.detail || {};
+  // trộn bản tiếng Anh (detail.en) lên bản gốc: mảng ghép theo thứ tự, null/thiếu thì giữ bản gốc
+  function mergeEn(base, en) {
+    if (en === undefined || en === null) return base;
+    if (Array.isArray(base)) return base.map((v, i) => mergeEn(v, Array.isArray(en) ? en[i] : undefined));
+    if (base && typeof base === "object") {
+      const out = { ...base };
+      if (typeof en === "object") for (const k in en) out[k] = mergeEn(base[k], en[k]);
+      return out;
+    }
+    return en;
+  }
+  const tr = (s) => (window.tr ? window.tr(s) : s);
+
+  let current = null; // dự án đang hiển thị, để vẽ lại khi đổi ngôn ngữ
+
+  function render(p, keep) {
+    current = p;
+    const raw = p.detail || {};
+    const en = window.getSiteLang && window.getSiteLang() === "en";
+    const d = en ? mergeEn(raw, raw.en) : raw;
+    const y = window.scrollY;
     document.title = (d.title || p.name || "Chi tiết dự án") + " | Portfolio";
 
     const meta = (d.meta || [])
-      .map((m) => `<div><dt>${esc(m.k)}</dt><dd>${esc(m.v)}</dd></div>`)
+      .map((m) => `<div><dt>${esc(tr(m.k))}</dt><dd>${esc(m.v)}</dd></div>`)
       .join("");
 
     const more = moreHTML(p);
@@ -280,7 +302,7 @@
 
     root.innerHTML = `
       <div class="wrap">
-        <p class="crumb"><a href="index.html">← Portfolio</a></p>
+        <p class="crumb"><a href="index.html">${esc(tr("← Portfolio"))}</a></p>
         <p class="eyebrow">${esc(d.eyebrow)}</p>
         <h1 class="dtitle">${esc(d.title || p.name)}</h1>
         ${d.lead ? `<p class="dlead">${esc(d.lead)}</p>` : ""}
@@ -292,13 +314,22 @@
       </div>`;
 
       
-    window.scrollTo(0, 0);
-    navFx();
-    reveal();
+    if (keep) {
+      window.scrollTo(0, y); // đổi ngôn ngữ: giữ nguyên vị trí cuộn, không chạy lại hiệu ứng hiện dần
+    } else {
+      window.scrollTo(0, 0);
+      navFx();
+      reveal();
+    }
     labelFx();
     drawGraphs();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => drawGraphs());
   }
+
+  // bấm VI / EN: vẽ lại trang chi tiết
+  document.addEventListener("langchange", () => {
+    if (current) render(current, true);
+  });
 
   // ---- khối devices: bấm nút nào hiện thiết bị đó (gắn một lần, dùng cho mọi khối devices) ----
   function devicesFx() {

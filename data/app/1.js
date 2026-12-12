@@ -1,4 +1,4 @@
-// app 1 - Zalo Mini App Tmark
+// app 1 - Zalo Mini App Tmark (Miniai)
 
 // Danh sách ảnh của case này: đổi link ở đây là mọi chỗ bên dưới đổi theo
 const TMARK_IMG = {
@@ -22,28 +22,28 @@ window.PRODUCTS.push({
   id: "app-zalo-tmark",
   pinned: 1,
   file: "zalo-tmark",
-  name: "Tmark - Zalo Mini App",
+  name: "Tmark (Miniai) - Zalo Mini App",
   imgs: [TMARK_IMG.ai2],
   price: 0,
   color: "#1c3df0",
   dots: ["#1c3df0", "#dfe8ff"],
   isNew: 1,
   kind: "case",
-  brand: "Tmark",
+  brand: "Tmark (Miniai)",
   fit: "Zalo Mini App",
   label: "App design",
   field: "Affiliate / Thương mại",
 
   detail: {
     eyebrow: "CASE 02 · APP DESIGN · ZALO MINI APP",
-    title: "Tmark: thiết kế Zalo Mini App để khách mua hàng, tích điểm và giới thiệu bạn bè ngay trong Zalo",
+    title: "Tmark (Miniai): hơn cả mua sắm, là hành trình khách muốn quay lại",
     lead: "Từ trang chủ, đặt hàng, đặt lịch đến điểm thành viên, vòng quay may mắn, hoa hồng affiliate và trợ lý AI trả lời khách, toàn bộ hành trình nằm trong một mini app trên Zalo.",
-    desc: "Thiết kế Zalo Mini App cho Tmark gồm 17 nhóm màn hình: trang chủ, ưu đãi, danh mục, trang affiliate, chi tiết sản phẩm, đặt lịch, giỏ hàng, thanh toán, đơn hàng, hủy đơn, địa chỉ, chia sẻ, danh sách giới thiệu, minigame, khảo sát, tin tức và khu vực thành viên. Tất cả được dựng từ một thư viện component chung và một hệ màu đổi được theo lĩnh vực.",
+    desc: "Thiết kế Zalo Mini App cho Tmark (Miniai) gồm 17 nhóm màn hình: trang chủ, ưu đãi, danh mục, trang affiliate, chi tiết sản phẩm, đặt lịch, giỏ hàng, thanh toán, đơn hàng, hủy đơn, địa chỉ, chia sẻ, danh sách giới thiệu, minigame, khảo sát, tin tức và khu vực thành viên. Tất cả được dựng từ một thư viện component chung và một hệ màu đổi được theo lĩnh vực.",
     meta: [
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2024" },
       { k: "Phạm vi", v: "Zalo Mini App / UI Design / Component / Prototype" },
-      { k: "Phối hợp", v: "Tmark / Đội phát triển" },
+      { k: "Phối hợp", v: "Tmark (Miniai) / Đội phát triển" },
     ],
     hero: TMARK_IMG.color1,
 
@@ -275,7 +275,7 @@ window.PRODUCTS.push({
           {
             type: "image",
             src: TMARK_IMG.cover,
-            alt: "Thư viện component của Zalo Mini App Tmark",
+            alt: "Thư viện component của Zalo Mini App Tmark (Miniai)",
           },
         ],
       },

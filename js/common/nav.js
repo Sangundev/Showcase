@@ -24,11 +24,14 @@ const here = location.pathname.split("/").pop() || "index.html";
 const onList = here === "index.html" || /\/home(\/|$)/.test(location.pathname);
 const subTab = (key) => document.querySelector(`#subnav a[data-key="${key}"]`);
 
-document.querySelector("#navlinks").innerHTML = NAV.map((n) =>
-  n.key
-    ? `<li><a href="index.html?c=${encodeURIComponent(n.key)}" data-key="${n.key}">${n.t}</a></li>`
-    : `<li><a href="${n.href}">${n.t}</a></li>`,
-).join("");
+function drawNav() {
+  document.querySelector("#navlinks").innerHTML = NAV.map((n) =>
+    n.key
+      ? `<li><a href="index.html?c=${encodeURIComponent(n.key)}" data-key="${n.key}"${n.key === "all" ? "" : ' class="notranslate"'}>${n.t}</a></li>`
+      : `<li><a href="${n.href}">${n.t}</a></li>`,
+  ).join("");
+}
+drawNav();
 
 // đang ở trang danh sách: bấm menu trên = bấm mục subnav tương ứng
 document.querySelector("#navlinks").addEventListener("click", (e) => {
@@ -50,6 +53,15 @@ if (onList) {
   }
 }
 
-document.querySelector("#fcols").innerHTML = Object.entries(FCOLS)
-  .map(([h, l]) => `<div><h5>${h}</h5>${l.map((x) => `<a href="#">${x}</a>`).join("")}</div>`)
-  .join("");
+function drawFooter() {
+  document.querySelector("#fcols").innerHTML = Object.entries(FCOLS)
+    .map(([h, l]) => `<div><h5>${tr(h)}</h5>${l.map((x) => `<a href="#">${tr(x)}</a>`).join("")}</div>`)
+    .join("");
+}
+drawFooter();
+
+// đổi ngôn ngữ: vẽ lại menu + footer
+document.addEventListener("langchange", () => {
+  drawNav();
+  drawFooter();
+});
