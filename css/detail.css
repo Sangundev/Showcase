@@ -131,11 +131,20 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .more{padding:clamp(72px,10vw,128px) 0 clamp(56px,8vw,96px)}
 .more h2{font-family:var(--f-display);font-size:clamp(24px,3vw,32px);font-weight:600;letter-spacing:-.025em;margin-bottom:24px}
 .more-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.more-grid a{position:relative;display:block;aspect-ratio:4/3;border-radius:var(--r-tile);overflow:hidden;background:var(--dark)}
-.more-grid a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.6));pointer-events:none}
+.more-grid a{position:relative;display:block;aspect-ratio:4/3;border-radius:var(--r-tile);overflow:hidden;background:#fff;border:1px solid var(--line)}
+.more-grid a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.75));opacity:0;transition:opacity .35s var(--ease);pointer-events:none}
 .more-grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
-.more-grid span{position:absolute;z-index:1;left:14px;right:14px;bottom:12px;color:#fff;font-size:14px;font-weight:600;line-height:1.3}
-@media (hover:hover){.more-grid a:hover img{transform:scale(1.04)}}
+.more-grid span{position:absolute;z-index:1;left:14px;right:14px;bottom:12px;color:#fff;font-size:14px;font-weight:600;line-height:1.3;opacity:0;transform:translate3d(0,8px,0);transition:opacity .35s var(--ease),transform .35s var(--ease)}
+@media (hover:hover){
+  .more-grid a:hover img{transform:scale(1.04)}
+  .more-grid a:hover::after{opacity:1}
+  .more-grid a:hover span{opacity:1;transform:none}
+}
+/* điện thoại/máy tính bảng không có hover: luôn hiện tên để người dùng còn biết dự án nào */
+@media (hover:none){
+  .more-grid a::after{opacity:1;background:linear-gradient(transparent 40%,rgba(0,0,0,.65))}
+  .more-grid span{opacity:1;transform:none}
+}
 
 /* ---------- Footer ---------- */
 /* .dfoot{background:var(--dark);color:#f5f5f7;padding:clamp(64px,9vw,96px) 0 28px}
@@ -411,3 +420,57 @@ v.devices__ico {
 /* khoảng cách giữa các ảnh liền kề trong module */
 .module .fig + .fig { margin-top: 24px }
 .detail .gal-btn, .detail .gal-dots { display: none }
+/* ---------- Thanh dính: về trang chủ khi cuộn xuống ---------- */
+.dback{
+  position:fixed;top:12px;left:50%;z-index:60;
+  width:min(1024px,calc(100% - 24px));
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:8px;border:1px solid var(--line);border-radius:999px;
+  background:rgba(255,255,255,.78);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+  box-shadow:0 8px 24px rgba(0,0,0,.08);
+  transform:translate3d(-50%,-140%,0);opacity:0;pointer-events:none;
+  transition:transform .4s var(--ease),opacity .4s var(--ease)
+}
+.dback.is-on{transform:translate3d(-50%,0,0);opacity:1;pointer-events:auto}
+.dback__btn{
+  flex:none;display:inline-flex;align-items:center;height:36px;padding:0 18px;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:14px;font-weight:500;color:var(--text);transition:background .25s
+}
+.dback__btn:hover{background:var(--bg2)}
+.dback__title{
+  min-width:0;padding-right:14px;font-size:14px;font-weight:600;color:var(--mute);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis
+}
+/* ---------- Dự án không có trang chi tiết ---------- */
+.nodetail{padding:clamp(96px,16vw,180px) 0;text-align:center}
+.nodetail h1{font-family:var(--f-display);font-size:clamp(28px,4.4vw,44px);line-height:1.1;font-weight:600;letter-spacing:-.03em;margin-bottom:16px;text-wrap:balance}
+.nodetail p{font-size:17px;color:var(--mute);margin-bottom:28px}
+.nodetail__btn{
+  display:inline-flex;align-items:center;height:44px;padding:0 24px;
+  border-radius:999px;background:var(--dark);color:#fff;font-size:15px;font-weight:500;
+  transition:opacity .25s
+}
+.nodetail__btn:hover{opacity:.85}
+.dback.is-always{transform:translate3d(-50%,0,0);opacity:1;pointer-events:auto}
+.dback.is-always .dback__title{color:var(--text);white-space:normal;padding:0 14px 0 4px;line-height:1.35}
+/* ---------- More Projects: hàng cuộn ngang kiểu Apple ---------- */
+.more-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+.more-head h2{margin-bottom:0}
+.more-nav{display:flex;gap:8px}
+.more-btn{
+  width:36px;height:36px;border-radius:50%;background:var(--bg2);
+  display:grid;place-items:center;font-size:22px;line-height:1;transition:background .25s
+}
+.more-btn:hover{background:#e8e8ed}
+.more-grid{
+  display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch
+}
+.more-grid::-webkit-scrollbar{display:none}
+.more-grid a{flex:0 0 calc((100% - 48px) / 4);scroll-snap-align:start}
+@media (max-width:900px){
+  .more-grid a{flex-basis:calc((100% - 16px) / 2.2)} /* lộ một phần thẻ kế tiếp để người dùng biết còn vuốt được */
+}
+@media (hover:none){.more-nav{display:none}}

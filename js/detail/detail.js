@@ -17,15 +17,53 @@
     );
 
   // ---- ảnh đại diện cho "More Projects" ----
-  const thumb = (p) => (Array.isArray(p.imgs) ? p.imgs[0] : "");
+  const thumb = (p) => {
+    if (Array.isArray(p.imgs) && p.imgs.length) return p.imgs[1] || p.imgs[0];
+    const d = p.detail || {};
+    return p.img || p.image || p.cover || p.thumb || p.logo || d.hero || (d.duo && (d.duo.outer || d.duo.inner)) || "";
+  };
 
   // ---- HTML khối "More Projects" (dùng ở render và khi nạp nền xong) ----
+  // dự án có data chi tiết thật (details/1.js, app/1.js...) mới có trang chi tiết
+  // chỉ dự án nằm trong data/Website/details/ (và data/app/1.js) mới có trang chi tiết
+  // nhận biết qua slug / đường dẫn file; thêm thư mục khác có chi tiết thì thêm vào regex
+  const hasDetail = (x) => {
+    if (!(x && x.detail && Array.isArray(x.detail.sections) && x.detail.sections.length)) return false;
+    const id = [window.projectSlug(x), x.file, x.path, x.src].map((v) => String(v || "")).join(" ").toLowerCase();
+    return /details/.test(id) || /(^|[^a-z0-9])app[-_\/]?1(?![0-9])/.test(id);
+  };
+  // tab của trang danh sách mà dự án thuộc về, để nút back quay đúng tab
+  const TAB_HASH = { app: "#miniapp", website: "#website", other: "#other" };
+  const listHash = (x) => {
+    const slug = String(window.projectSlug(x) || x.file || "").toLowerCase();
+    if (/^(app|mini)/.test(slug)) return TAB_HASH.app;
+    if (/^website/.test(slug)) return TAB_HASH.website;
+    if (/^other/.test(slug)) return TAB_HASH.other;
+    return TAB_HASH.website;
+  };
+  // dự án có trang chi tiết -> detail.html, chỉ có popup -> về trang danh sách rồi mở popup
+  const moreHref = (x) =>
+    (hasDetail(x) ? "detail.html?p=" : "index.html?p=") + encodeURIComponent(window.projectSlug(x));
+  // mỗi dự án bắt một số ngẫu nhiên một lần: đổi thứ tự mỗi lần tải trang, nhưng giữ nguyên khi đổi VI/EN
   const moreHTML = (p) =>
     (window.PRODUCTS || [])
       .filter((x) => x !== p && thumb(x))
-      .slice(0, 4)
-      .map((x) => `<a href="detail.html?p=${encodeURIComponent(window.projectSlug(x))}">${imgTag(thumb(x), x.name)}<span>${esc(x.name)}</span></a>`)
+      .map((x) => ((x._rk = x._rk || Math.random()), x))
+      .sort((a, b) => a._rk - b._rk)
+      .slice(0, 12)
+      .map((x) => `<a href="${moreHref(x)}">${imgTag(thumb(x), x.name)}<span>${esc(x.name)}</span></a>`)
       .join("");
+  const moreSection = (html) =>
+    `<section class="more">
+      <div class="more-head">
+        <h2>More Projects</h2>
+        <div class="more-nav">
+          <button type="button" class="more-btn" data-dir="-1" aria-label="Previous">‹</button>
+          <button type="button" class="more-btn" data-dir="1" aria-label="Next">›</button>
+        </div>
+      </div>
+      <div class="more-grid">${html}</div>
+    </section>`;
 
   // ---- các loại khối nội dung ----
   const BLOCKS = {
@@ -143,6 +181,23 @@
     on();
   }
 
+  // ---- thanh dính trên đầu: hiện khi cuộn xuống, bấm để về trang chủ ----
+  function backBar(title, always, href) {
+    let bar = document.getElementById("dback");
+    if (!bar) {
+      bar = document.createElement("div");
+      bar.id = "dback";
+      bar.className = "dback";
+      document.body.appendChild(bar);
+      const on = () => bar.classList.toggle("is-on", scrollY > 240);
+      addEventListener("scroll", on, { passive: true });
+      on();
+    }
+    bar.style.display = "";
+    bar.classList.toggle("is-always", !!always); // dự án không có chi tiết: thanh luôn hiện, chữ là thông báo
+    bar.innerHTML = `<a class="dback__btn" href="${esc(href || "index.html")}">${esc(tr("← Portfolio"))}</a><span class="dback__title">${esc(title)}</span>`;
+  }
+
   // ---- nhãn mục bên trái mờ dần khi mục sắp kết thúc ----
   function labelFx() {
     const reduce = matchMedia("(prefers-reduced-motion: reduce)");
@@ -211,9 +266,6 @@
     const url = new URL(duo.src, document.baseURI);
     if (duo.outer) url.searchParams.set("outer", new URL(duo.outer, document.baseURI).href);
     if (duo.inner) url.searchParams.set("inner", new URL(duo.inner, document.baseURI).href);
-    ["portrait", "seated", "standing", "durability", "figmaImg"].forEach((k) => {
-      if (duo[k]) url.searchParams.set(k, new URL(duo[k], document.baseURI).href);
-    });
     ["portrait", "seated", "standing", "durability", "figmaImg"].forEach((k) => {
       if (duo[k]) url.searchParams.set(k, new URL(duo[k], document.baseURI).href);
     });
@@ -291,6 +343,25 @@
     const en = window.getSiteLang && window.getSiteLang() === "en";
     const d = en ? mergeEn(raw, raw.en) : raw;
     const y = window.scrollY;
+
+    // dự án không có trang chi tiết: nhắc quay về trang chủ xem mockup
+    if (!hasDetail(p)) {
+      document.title = (p.name || "Chi tiết dự án") + " | Portfolio";
+      const msg = en
+        ? "This project isn't optimized for the detail view. Please go back to the home page to view it in the popup."
+        : "Dự án này không được tối ưu để hiển thị chi tiết, vui lòng quay lại home để xem trên popup.";
+      backBar(msg, true, "index.html" + listHash(p));
+      root.innerHTML = `<div class="wrap">
+        <div class="nodetail">
+          <h1>${esc(p.name)}</h1>
+          <p>${esc(msg)}</p>
+          <a class="nodetail__btn" href="index.html?p=${encodeURIComponent(window.projectSlug(p))}">${esc(tr("← Portfolio"))}</a>
+        </div>
+      </div>`;
+      window.scrollTo(0, 0);
+      return;
+    }
+
     document.title = (d.title || p.name || "Chi tiết dự án") + " | Portfolio";
 
     const meta = (d.meta || [])
@@ -310,7 +381,7 @@
         ${meta ? `<dl class="meta">${meta}</dl>` : ""}
         ${d.duo ? duoHero(d.duo, d.title) : d.hero ? `<div class="hero">${imgTag(d.hero, d.title)}</div>` : ""}
         ${(d.sections || []).map(section).join("")}
-        ${more ? `<section class="more"><h2>More Projects</h2><div class="more-grid">${more}</div></section>` : ""}
+        ${more ? moreSection(more) : ""}
       </div>`;
 
       
@@ -323,6 +394,7 @@
     }
     labelFx();
     drawGraphs();
+    backBar(d.title || p.name);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => drawGraphs());
   }
 
@@ -355,6 +427,14 @@
     });
   }
   devicesFx();
+
+  // nút ‹ › của hàng More Projects: cuộn gần hết một khung mỗi lần bấm
+  root.addEventListener("click", (e) => {
+    const btn = e.target.closest(".more-btn");
+    if (!btn) return;
+    const grid = btn.closest(".more").querySelector(".more-grid");
+    grid.scrollBy({ left: Number(btn.dataset.dir) * grid.clientWidth * 0.85, behavior: "smooth" });
+  });
   // ---- vẽ ngay khi file của dự án này đã nạp xong ----
   document.addEventListener("products:ready", () => {
     const p = findProduct();
@@ -375,11 +455,12 @@
   document.addEventListener("products:all", () => {
     const p = findProduct();
     const html = p && moreHTML(p);
-    if (!html || root.querySelector(".more")) return;
-    root.querySelector(".wrap").insertAdjacentHTML(
-      "beforeend",
-      `<section class="more"><h2>More Projects</h2><div class="more-grid">${html}</div></section>`
-    );
+    if (!html) return;
+    const grid = root.querySelector(".more-grid");
+    if (grid) { grid.innerHTML = html; return; } // đã có khối More: thay bằng danh sách đầy đủ
+    const wrap = root.querySelector(".wrap");
+    if (!wrap) return; // trang đang hiện lỗi hoặc chưa vẽ
+    wrap.insertAdjacentHTML("beforeend", moreSection(html));
     reveal(root.querySelector(".more"));
   });  // ---- vẽ dây nối + hiệu ứng chạy cho khối graph ----
   const NS = "http://www.w3.org/2000/svg";
