@@ -90,15 +90,19 @@ document.addEventListener("products:all", enrichProducts);
 const toArr = (v) => (v == null || v === "" ? [] : Array.isArray(v) ? v : [v]);
 
 // bộ lọc của danh mục, tự quét PRODUCTS; nhóm nào không có dữ liệu thì không hiện
+// các năm luôn hiện trong bộ lọc Năm, kể cả khi chưa có dự án nào
+const YEARS = ["2026", "2025", "2024", "2023"];
+
 function getPills(cat) {
   enrichProducts();
   const list = (window.PRODUCTS || []).filter((p) => cat === "Tất Cả" || p.folder === cat);
   const out = {};
   for (const [group, field] of Object.entries(GROUP_FIELD)) {
     const vals = [
-      ...new Set(
-        list.flatMap((p) => toArr(p[field])).map((v) => String(v).trim()).filter(Boolean),
-      ),
+      ...new Set([
+        ...list.flatMap((p) => toArr(p[field])).map((v) => String(v).trim()).filter(Boolean),
+        ...(group === "Năm" ? YEARS : []),
+      ]),
     ];
     if (!vals.length) continue;
     vals.sort((a, b) =>
@@ -119,8 +123,8 @@ const MORE = [
 const SORTS = [
   ["featured", "Nổi bật"],
   ["new", "Mới nhất"],
-  ["asc", "Giá: Thấp đến Cao"],
-  ["desc", "Giá: Cao đến Thấp"],
+  ["old", "Cũ nhất"],
+  ["name", "Tên: A → Z"],
 ];
 // ---------- khớp tương thích ----------
 const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

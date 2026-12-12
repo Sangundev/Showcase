@@ -45,6 +45,7 @@ await mkdir(OUT_DIR, { recursive: true });
 await mkdir(OTHER_DIR, { recursive: true });
 const files = await walk("data");
 const done = new Map(); // "thư mục|url" -> đường dẫn local
+const originals = new Set(); // ảnh gốc local (png/jpg) đã có bản webp, chờ xóa
 
 for (const file of files) {
   // file trong data/Other/ -> assets/Other/, còn lại -> assets/img/
@@ -75,6 +76,7 @@ for (const file of files) {
           console.log(`OK  ${kb} KB  ${local}`);
         }
         done.set(key, local);
+        if (!isWeb) originals.add(url);
       } catch (err) {
         console.warn(`LỖI ${url} (${err.message}), giữ link cũ`);
         continue;
@@ -84,9 +86,69 @@ for (const file of files) {
   }
   await writeFile(file, code);
 }
-// xoá ảnh gốc đã có bản webp
-const allData = (await Promise.all(files.map((f) => readFile(f, "utf8")))).join("\n");
+// ảnh ghép đường dẫn kiểu IMG_DIR + "ten.png": chuyển webp rồi đổi tên trong data/
+const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const slug = (s) =>
+  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d").replace(/Đ/g, "D")
+    .replace(/\s+/g, "-");
 
+for (const file of files) {
+  const dir = file.split(path.sep).includes("Other") ? OTHER_DIR : OUT_DIR;
+  let code = await readFile(file, "utf8");
+  let changed = false;
+
+  for (const f of await readdir(dir)) {
+    if (!/\.(png|jpe?g)$/i.test(f)) continue;
+    const re = new RegExp(`(["'\`])${escRe(f)}\\1`, "g");
+    if (code.search(re) < 0) continue; // file data này không nhắc tới ảnh đó
+
+    const name = slug(f.replace(/\.\w+$/, "")) + ".webp";
+    try {
+      if (!(await exists(`${dir}/${name}`))) {
+        await sharp(await readFile(`${dir}/${f}`), { failOn: "none", limitInputPixels: false })
+          .resize({ width: 1920, withoutEnlargement: true })
+          .webp({ quality: 80 })
+          .toFile(`${dir}/${name}`);
+        console.log(`OK  ${dir}/${name}`);
+      }
+      code = code.replace(re, (m, q) => q + name + q);
+      changed = true;
+    } catch (err) {
+      console.warn(`LỖI ${dir}/${f} (${err.message}), giữ nguyên`);
+    }
+  }
+  if (changed) await writeFile(file, code);
+}
+
+// gom toàn bộ mã nguồn (html/css/js/json, trừ assets) để kiểm tra ảnh còn ai dùng không
+async function walkSrc(dir) {
+  const out = [];
+  for (const e of await readdir(dir, { withFileTypes: true })) {
+    if (["node_modules", ".git", "assets"].includes(e.name)) continue;
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) out.push(...(await walkSrc(p)));
+    else if (/\.(html|css|js|json)$/i.test(e.name)) out.push(p);
+  }
+  return out;
+}
+const allSrc = (
+  await Promise.all((await walkSrc(".")).map((f) => readFile(f, "utf8")))
+).join("\n");
+
+// 1) ảnh gốc local (mọi thư mục assets/...) đã chuyển sang webp
+for (const url of originals) {
+  if (allSrc.includes(url)) {
+    console.log(`Giữ ${url} (còn nơi khác đang dùng)`);
+    continue;
+  }
+  if (await exists(url)) {
+    await unlink(url);
+    console.log(`Đã xoá ${url}`);
+  }
+}
+
+// 2) ảnh tải từ ibb còn sót png/jpg trong 2 thư mục đích
 for (const dir of [OUT_DIR, OTHER_DIR]) {
   for (const f of await readdir(dir)) {
     if (!/\.(png|jpe?g)$/i.test(f)) continue;
@@ -96,7 +158,7 @@ for (const dir of [OUT_DIR, OTHER_DIR]) {
       .replace(/\s+/g, "-") + ".webp";
 
     if (!(await exists(`${dir}/${webp}`))) continue; // chưa chuyển thì giữ
-    if (allData.includes(`${dir}/${f}`)) continue;   // data còn dùng thì giữ
+    if (allSrc.includes(`${dir}/${f}`)) continue;    // còn nơi dùng thì giữ
 
     await unlink(`${dir}/${f}`);
     console.log(`Đã xoá ${dir}/${f}`);

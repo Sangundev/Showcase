@@ -19,7 +19,7 @@
   const DATA_DIR = "data";
   const COUNT = { Mobbile: 0, Branding: 0, Other: 0, Website: 0 };
   // dự án Mini app: data/app/<số>.js, thêm file mới thì tăng số ở đây
-  const APP_COUNT = 3;
+  const APP_COUNT = 2;
   const APP_FILES = Array.from({ length: APP_COUNT }, (_, i) => ({
     src: `${DATA_DIR}/app/${i + 1}.js`,
     folder: "Mobbile", // giữ đúng giá trị mà tab "Mini app" đang lọc
@@ -141,7 +141,7 @@
       shuffled = true;
       const pos = [];
       const apps = [];
-      rest.forEach((p, i) => { if (p.folder === "Mobbile") { pos.push(i); apps.push(p); } });
+      rest.forEach((p, i) => { if (p.file === "app-2") { pos.push(i); apps.push(p); } });
       for (let i = apps.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [apps[i], apps[j]] = [apps[j], apps[i]];

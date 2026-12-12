@@ -616,7 +616,7 @@ main { max-width: 1440px; margin: 0 auto }
 /* ---------- Shop section ---------- */
 .shop { max-width: 1024px; margin: 0 auto; padding: 90px 22px 40px }
 .shop h2 { font-size: 32px; font-weight: 600; margin-bottom: 20px }
-.shop-cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px }
+.shop-cols { display: grid; grid-template-columns: 1fr; gap: 24px }
 .shop h4 { font-size: 12px; font-weight: 400; color: var(--mute); margin-bottom: 10px }
 .shop a { display: block; margin-bottom: 8px }
 .shop .big { font-size: 24px; font-weight: 600; line-height: 1.2 }
@@ -1480,3 +1480,10 @@ html[lang="en"] .langtoggle b:last-child { opacity: 1 }
 .shop .field-img { width: 48px; height: 48px; object-fit: contain; flex: none; }
 /* popup dựng sẵn: nằm ngoài màn hình, vẫn nạp iframe nhưng không hiện */
 .duo-pop.warm { transform: translateX(-300vw); pointer-events: none; transition: none; }
+/* Lĩnh vực ở chân trang: các nhóm ngành xếp ngang như cột "Dự án / Liên hệ" */
+.fgroups{display:flex;gap:24px;margin-top:16px;text-align:left;align-items:flex-start}
+.fcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:28px}
+.fgroups h5{margin:0 0 8px;font-size:12px;font-weight:600;line-height:1.4}
+.fgroups h5 a{color:#1d1d1f}
+.fgroups a{display:block;font-size:12px;line-height:20px;color:#6e6e73;text-decoration:none}
+.fgroups a:hover{text-decoration:underline;color:#1d1d1f}

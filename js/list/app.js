@@ -18,6 +18,7 @@ function prepare() {
     p.order = i;
     p._r = Math.random(); // số ngẫu nhiên để xáo trộn mục Other
     p._pin = PIN_FIRST.test(`${p.brand || ""} ${p.name || ""}`) ? 1 : 0; // tính 1 lần, khỏi chạy regex khi sắp xếp
+    p._pinApp = p.pinned ? 1 : 0; // ghim riêng cho tab Mini app
     p._hay = [p.name, p.fit, p.brand, p.kind, p.type, p.colorName, p.material]
       .flat()
       .filter(Boolean)
@@ -65,7 +66,9 @@ function getView() {
   // sắp xếp "Nổi bật": dự án ghim đứng đầu, còn lại xáo trộn theo số ngẫu nhiên (đổi mỗi lần tải trang)
   const featured = state.sort === "featured";
   const cmp = featured
-    ? (a, b) => b._pin - a._pin || a._r - b._r
+    ? state.folder === "Mobbile"
+      ? (a, b) => b._pinApp - a._pinApp || a._r - b._r
+      : (a, b) => b._pin - a._pin || a._r - b._r
     : SORT_FN[state.sort] || SORT_FN.featured;
   const list = PRODUCTS.filter((p) => (!state.folder || p.folder === state.folder) && ok(p)).sort(cmp);
   view = { list, filtered: act.length > 0 || !!state.folder };
@@ -134,7 +137,7 @@ function card(p, wide) {
 
   const d = p.detail || {};
   const parts = d.eyebrow ? d.eyebrow.split(" · ") : [];
-  const year = (d.meta || []).find((m) => m.k === "Thời gian")?.v || "";
+  const year = p.year || (d.meta || []).find((m) => m.k === "Thời gian")?.v || "";
   const label = p.label || parts[1] || "";
   const field = p.field || parts[2] || "";
   const info = [year, field].filter(Boolean).join(" · ");

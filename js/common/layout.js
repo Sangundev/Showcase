@@ -45,7 +45,7 @@
     <div class="shop-cols">
       <div>
         <h4>Lĩnh Vực Thiết Kế</h4>
-        ${FIELDS.map(fieldLink).join("")}
+        <div id="field-list" class="fgroups"></div>
       </div>
     </div>
   </section>
@@ -63,4 +63,81 @@
   };
   put("site-header", HEADER);
   put("site-footer", FOOTER);
+
+  // ---------- Lĩnh vực theo dữ liệu dự án (F&B, Làm đẹp, Bán lẻ...) ----------
+  const onListPage = () => !!document.getElementById("grid");
+
+  // trang danh sách: về tab Tất Cả + lọc đúng lĩnh vực
+  function applyField(name, field) {
+    state.folder = null;
+    state.filters = { "Lĩnh Vực": [name] };
+    if (field) state.filters["Hạng Mục"] = [field];
+    state.page = 1;
+    invalidate();
+    if (typeof markSubnav === "function") markSubnav("all");
+    resetFilterUI();
+    render(true);
+    window.scrollTo({ top: 0, behavior: "smooth" }); // lên đầu trang để xem kết quả lọc
+  }
+
+  function drawFieldList() {
+    const box = document.getElementById("field-list");
+    if (!box) return;
+    if (typeof enrichProducts === "function") enrichProducts();
+    // nhóm ngành chính (industry) -> ngành con (field, tức Hạng Mục)
+    const groups = {};
+    (window.PRODUCTS || []).forEach((p) => {
+      const ind = String(p.industry || "").trim();
+      if (!ind) return;
+      const g = (groups[ind] ||= { n: 0, subs: new Set() });
+      g.n++;
+      const sub = String(p.field || "").trim();
+      if (sub) g.subs.add(sub);
+    });
+    const link = (ind, sub, text) =>
+      `<a href="index.html?f=${encodeURIComponent(ind)}${sub ? "&h=" + encodeURIComponent(sub) : ""}" data-ind="${esc(ind)}"${sub ? ` data-sub="${esc(sub)}"` : ""}>${esc(text)}</a>`;
+
+    // nhiều ngành con nhất xếp trước; bằng nhau thì nhiều dự án hơn, rồi theo tên
+    const names = Object.keys(groups).sort(
+      (a, b) =>
+        groups[b].subs.size - groups[a].subs.size ||
+        groups[b].n - groups[a].n ||
+        a.localeCompare(b, "vi")
+    );
+
+    // số cột theo màn hình: 4 / 3 / 2
+    const cols = matchMedia("(max-width:600px)").matches ? 2
+               : matchMedia("(max-width:900px)").matches ? 3 : 4;
+    const buckets = Array.from({ length: cols }, () => ({ h: 0, html: "" }));
+
+    // nhóm nào cũng bỏ vào cột đang ngắn nhất -> không còn khoảng trống
+    names.forEach((ind) => {
+      const subs = [...groups[ind].subs].sort((a, b) => a.localeCompare(b, "vi"));
+      const b = buckets.reduce((m, x) => (x.h < m.h ? x : m));
+      b.html += `<div class="fg"><h5>${link(ind, "", ind)}</h5>${subs.map((s) => link(ind, s, s)).join("")}</div>`;
+      b.h += subs.length + 2;
+    });
+
+    box.innerHTML = buckets.map((b) => `<div class="fcol">${b.html}</div>`).join("");
+  }
+  document.addEventListener("products:ready", drawFieldList);
+  document.addEventListener("products:all", drawFieldList);
+  // đổi cỡ màn hình thì dàn lại số cột
+  ["(max-width:900px)", "(max-width:600px)"].forEach((q) =>
+    matchMedia(q).addEventListener("change", drawFieldList)
+  );
+
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a[data-ind]");
+    if (!a || !onListPage()) return;
+    e.preventDefault();
+    applyField(a.dataset.ind, a.dataset.sub);
+  });
+
+  // mở index.html?f=... từ trang chi tiết
+  if (onListPage()) {
+    const q = new URLSearchParams(location.search);
+    const f = q.get("f");
+    if (f) document.addEventListener("products:ready", () => setTimeout(() => applyField(f, q.get("h")), 150));
+  }
 })();

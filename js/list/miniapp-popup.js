@@ -108,7 +108,7 @@
   function renderInfo(p) {
     const info = box.querySelector(".mp-info");
     const link = hasDetail(p) && window.projectSlug
-      ? `<a href="detail.html?p=${encodeURIComponent(p.file)}">Xem chi tiết →</a>`
+      ? `<a href="detail.html?p=${encodeURIComponent(window.projectSlug(p))}">Xem chi tiết →</a>`
       : "";
     info.innerHTML =
       `<div class="l">${esc(p.label)}</div>` +

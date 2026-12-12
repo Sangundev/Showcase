@@ -41,7 +41,7 @@ window.PRODUCTS.push({
     desc: "Thiết kế Zalo Mini App cho Tmark gồm 17 nhóm màn hình: trang chủ, ưu đãi, danh mục, trang affiliate, chi tiết sản phẩm, đặt lịch, giỏ hàng, thanh toán, đơn hàng, hủy đơn, địa chỉ, chia sẻ, danh sách giới thiệu, minigame, khảo sát, tin tức và khu vực thành viên. Tất cả được dựng từ một thư viện component chung và một hệ màu đổi được theo lĩnh vực.",
     meta: [
       { k: "Vai trò", v: "UI/UX Designer" },
-      { k: "Thời gian", v: "2026" },
+      { k: "Thời gian", v: "2024" },
       { k: "Phạm vi", v: "Zalo Mini App / UI Design / Component / Prototype" },
       { k: "Phối hợp", v: "Tmark / Đội phát triển" },
     ],
