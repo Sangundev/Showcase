@@ -97,7 +97,7 @@
     email: "nguyenngocsang1682@email.com",
     chatLabel: "Zalo",
     chat: "037 405 9466",
-    cv: "https://drive.google.com/file/d/1FMXgmO621BJzMf6jBqnUB1yMAn4HtWCn/view",
+    cv: "https://drive.google.com/file/d/1NM2FZYTSMAeI21XnV1BBYmiTZ3kDDEfX/view?usp=sharing",
   };
   const load = (src, onRun) =>
     new Promise((done) => {

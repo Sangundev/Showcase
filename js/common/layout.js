@@ -67,7 +67,7 @@
 
   // ---------- Link các cột footer ----------
   const SHOW = "https://sangundev.github.io/Showcase/home";
-  const CV = "https://drive.google.com/file/d/1nyhRXXZiA-aZ3_29m67C_rXJYvu-MzBI/view?usp=sharing";
+  const CV = "https://drive.google.com/file/d/1NM2FZYTSMAeI21XnV1BBYmiTZ3kDDEfX/view?usp=sharing?usp=sharing";
   const FOOTER_LINKS = {
     "tất cả dự án": SHOW,
     "all projects": SHOW,
