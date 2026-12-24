@@ -24,11 +24,11 @@
   // group: 1 = cột lớn, 2 = cột vừa, 3 = cột 
   // slug phải trùng slug trong SUBNAV_ITEMS (js/list/subnav.js)
   const FIELDS = [
-    { name: "Tất Cả", slug: "all", img: "assets/system/All.png" },
-    { name: "Mini app", slug: "mini-app", img: "assets/system/Mobile.png" },
-    { name: "Website", slug: "website", img: "assets/system/Laptop.png" },
+    { name: "Tất Cả", slug: "all", img: "assets/system/All.webp" },
+    { name: "Mini app", slug: "mini-app", img: "assets/system/Mobile.webp" },
+    { name: "Website", slug: "website", img: "assets/system/Laptop.webp" },
     { name: "Branding", slug: "branding" }, // chưa có ảnh, thêm img: "..." sau
-    { name: "Other", slug: "other", img: "assets/system/Other.png" },
+    { name: "Other", slug: "other", img: "assets/system/Other.webp" },
   ];
 
   const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");

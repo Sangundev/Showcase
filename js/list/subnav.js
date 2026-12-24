@@ -5,10 +5,10 @@
 // Ảnh category 76x76: điền `img` (đường dẫn ảnh) hoặc để trống thì dùng ô màu `color`.
 
 const SUBNAV_ITEMS = [
-  { key: "all",      slug: "all",      name: "Tất Cả",   color: "#8d8268", img: "assets/system/All.png", current: true },
-  { key: "Mobbile",  slug: "mini-app", name: "Mini app", color: "#6a2a35", img: "assets/system/Mobile.png" },
-  { key: "Website",  slug: "website",  name: "Website",  color: "#3d5fd6", img: "assets/system/Laptop.png" },
-  { key: "Other",    slug: "other",    name: "Other",    color: "#cdbfe6", img: "assets/system/Other.png" },
+  { key: "all",      slug: "all",      name: "Tất Cả",   color: "#8d8268", img: "assets/system/All.webp", current: true },
+  { key: "Mobbile",  slug: "mini-app", name: "Mini app", color: "#6a2a35", img: "assets/system/Mobile.webp" },
+  { key: "Website",  slug: "website",  name: "Website",  color: "#3d5fd6", img: "assets/system/Laptop.webp" },
+  { key: "Other",    slug: "other",    name: "Other",    color: "#cdbfe6", img: "assets/system/Other.webp" },
 ];
 
 const HOME = "home";

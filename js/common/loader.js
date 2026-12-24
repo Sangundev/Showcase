@@ -18,42 +18,35 @@
 
   const DATA_DIR = "data";
   const COUNT = { Mobbile: 0, Branding: 0, Other: 0, Website: 0 };
-  // dự án Mini app: data/app/<số>.js, thêm file mới thì tăng số ở đây
-  const APP_COUNT = 2;
-  const APP_FILES = Array.from({ length: APP_COUNT }, (_, i) => ({
-    src: `${DATA_DIR}/app/${i + 1}.js`,
+  // mỗi thư mục tự dò 1.js → MAX_FILES.js, file nào chưa có thì bỏ qua
+  const MAX_FILES = 10;
+  const NUMS = Array.from({ length: MAX_FILES }, (_, i) => i + 1);
+
+  // dự án Mini app: data/app/<số>.js
+  const APP_FILES = NUMS.map((n) => ({
+    src: `${DATA_DIR}/app/${n}.js`,
     folder: "Mobbile", // giữ đúng giá trị mà tab "Mini app" đang lọc
-    file: `app-${i + 1}`,
+    file: `app-${n}`,
   }));
-  // dự án Website nằm trong thư mục con: data/Website/<lĩnh vực>/<số>.js
-  // thêm file mới thì chỉ cần tăng số lượng ở đây
-  const SUB_COUNT = {
-    "details": 1,
-    "BEAUTY&WELLNESS": 4,
-    "RETAIL": 4,
-    "EDUCATION": 2,
-    "FNB": 7,
-    "TRAVEL&TOURISM": 5,
-    "OTHER": 9,
-    "INTERIOR&CONSTRUCTION": 6,
-    "MECHANICAL": 2,
-  };
-  // dự án Other: data/Other/<phân mục>/<số>.js, thêm file mới thì tăng số ở đây
-  const OTHER_SUB_COUNT = {
-    "Banner": 1,
-    "Social": 1,
-    "Catalogue": 1,
-    // "Logo": 1,       // bật khi đã tạo data/Other/Logo/1.js
-    // "Billboard": 1,  // bật khi đã tạo data/Other/Billboard/1.js
-  };
-  const SUB_FILES = [
-    ...Object.entries(SUB_COUNT).flatMap(([dir, n]) =>
-      Array.from({ length: n }, (_, i) => `Website/${dir}/${i + 1}`),
-    ),
-    ...Object.entries(OTHER_SUB_COUNT).flatMap(([dir, n]) =>
-      Array.from({ length: n }, (_, i) => `Other/${dir}/${i + 1}`),
-    ),
+  // dự án Website: data/Website/<lĩnh vực>/<số>.js
+  // chỉ cần sửa khi thêm thư mục mới
+  const WEBSITE_DIRS = [
+    "details",
+    "BEAUTY&WELLNESS",
+    "RETAIL",
+    "EDUCATION",
+    "FNB",
+    "TRAVEL&TOURISM",
+    "OTHER",
+    "INTERIOR&CONSTRUCTION",
+    "MECHANICAL",
   ];
+  // dự án Other: data/Other/<phân mục>/<số>.js
+  const OTHER_DIRS = ["Banner", "Social", "Catalogue", "Logo", "Billboard"];
+  const SUB_FILES = [
+    ...WEBSITE_DIRS.map((dir) => `Website/${dir}`),
+    ...OTHER_DIRS.map((dir) => `Other/${dir}`),
+  ].flatMap((dir) => NUMS.map((n) => `${dir}/${n}`));
 
   // mở sẵn kết nối tới host ảnh (DNS + TLS), ảnh đầu tiên không phải chờ bắt tay
   ["https://wsrv.nl", "https://i.ibb.co"].forEach((href) =>
@@ -90,7 +83,7 @@
   // máy local (Live Server): mỗi lần tải lại trang là một số mới, không bao giờ dính cache.
   // Khi deploy (GitHub Pages): dùng số cố định để trình duyệt vẫn cache được.
   const IS_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-  const VER = IS_LOCAL ? String(Date.now()) : "20261204d";
+  const VER = IS_LOCAL ? String(Date.now()) : "20261224a";
 
   // thông tin liên hệ dùng chung cho mọi dự án
   const CONTACT = {
