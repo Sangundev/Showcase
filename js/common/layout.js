@@ -16,7 +16,7 @@
 
   <div class="promo">
     <p><span data-i18n>Chuyển sang trang xem portfolio của tôi</span>
-      <a href="https://sangundev.github.io/My_portfolio/" target="_blank" rel="noopener noreferrer" data-i18n>Xem portfolio</a>
+      <a href="https://sangundev.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" data-i18n>Xem portfolio</a>
     </p>
   </div>`;
 
