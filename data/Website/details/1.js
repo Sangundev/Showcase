@@ -37,6 +37,8 @@ window.PRODUCTS = window.PRODUCTS || [];
     color: "#0b1f6b",
     dots: ["#0b1f6b", "#d9251c"],
     isNew: 1,
+    pin: 1,
+    pin: true,   // các dự án muốn ghim khác
     kind: "case",
     brand: "INMAN",
     fit: "iPhone Duo",

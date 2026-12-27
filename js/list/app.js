@@ -7,8 +7,14 @@ const nf = new Intl.NumberFormat("vi-VN");
 const vnd = (n) => nf.format(n) + "đ";
 const state = { page: 1, sort: "featured", filters: {}, folder: null }; // folder: Mobbile | Other | Website
 
-// dự án luôn đứng đầu (ô lớn 2/3) khi sắp xếp "Nổi bật"; nhận ra bằng tên hoặc thương hiệu
-const PIN_FIRST = /coem/i;
+// ghim: thêm pin: 1 (hoặc 2, 3...) vào dữ liệu dự án, số nhỏ đứng trước
+// pin: 1 = luôn đứng đầu; pin: true = tự xếp tiếp theo; không có pin = ngẫu nhiên
+const NO_PIN = 1e9;
+const pinRank = (p) => {
+  const v = p.pin ?? p.pinned;
+  if (v === true) return 1000; // ghim nhưng không cần đánh số
+  return Number(v) || NO_PIN;
+};
 
 // ---------- chuẩn bị dữ liệu ----------
 let enriched = false; // enrichProducts() chỉ chạy 1 lần sau mỗi lần nạp dữ liệu
@@ -16,9 +22,8 @@ function prepare() {
   enriched = false;
   PRODUCTS.forEach((p, i) => {
     p.order = i;
-    p._r = Math.random(); // số ngẫu nhiên để xáo trộn mục Other
-    p._pin = PIN_FIRST.test(`${p.brand || ""} ${p.name || ""}`) ? 1 : 0; // tính 1 lần, khỏi chạy regex khi sắp xếp
-    p._pinApp = p.pinned ? 1 : 0; // ghim riêng cho tab Mini app
+    p._r = Math.random(); // số ngẫu nhiên cho các dự án không ghim
+    p._pin = pinRank(p);
     p._hay = [p.name, p.fit, p.brand, p.kind, p.type, p.colorName, p.material]
       .flat()
       .filter(Boolean)
@@ -66,9 +71,7 @@ function getView() {
   // sắp xếp "Nổi bật": dự án ghim đứng đầu, còn lại xáo trộn theo số ngẫu nhiên (đổi mỗi lần tải trang)
   const featured = state.sort === "featured";
   const cmp = featured
-    ? state.folder === "Mobbile"
-      ? (a, b) => b._pinApp - a._pinApp || a._r - b._r
-      : (a, b) => b._pin - a._pin || a._r - b._r
+    ? (a, b) => a._pin - b._pin || (a._pin < NO_PIN ? a.order - b.order : a._r - b._r)
     : SORT_FN[state.sort] || SORT_FN.featured;
   const list = PRODUCTS.filter((p) => (!state.folder || p.folder === state.folder) && ok(p)).sort(cmp);
   view = { list, filtered: act.length > 0 || !!state.folder };

@@ -9,6 +9,7 @@ window.PRODUCTS.push({
     "assets/img/Details/gbnpr7D2-main1.webp"
   ],
   price: 0,
+  pin: 2,
   color: "#8d8268",
   dots: ["#8d8268", "#c9c5bb"],
   isNew: 1,

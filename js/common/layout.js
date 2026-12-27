@@ -3,7 +3,7 @@
   const HEADER = `
   <nav class="gnav">
     <div class="gnav-in">
-      <a href="index.html" class="logo" aria-label="Trang chủ"><img src="assets/system/Logo.svg" ></a>
+      <a href="index.html" class="logo" aria-label="Trang chủ"><img src="assets/system/Logo.svg" alt="Ngoc Sang"></a>
       <ul id="navlinks"></ul>
       <span class="nav-icons">
         <button type="button" class="langtoggle" aria-label="Language"><b data-lang="vi">VI</b><i>/</i><b data-lang="en">EN</b></button>
@@ -12,22 +12,15 @@
         </svg>
       </span>
     </div>
-  </nav>
+  </nav>`;
 
-  <div class="promo">
-    <p><span data-i18n>Chuyển sang trang xem portfolio của tôi</span>
-      <a href="https://sangundev.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" data-i18n>Xem portfolio</a>
-    </p>
-  </div>`;
-
-  // Danh sách lĩnh vực thiết kế: thêm/bớt ở đây, footer tự dựng lại.
+  // Danh sách lĩnh vực thiết kế: thêm/bớt ở đây, footer tự dựng lậi.
   // group: 1 = cột lớn, 2 = cột vừa, 3 = cột 
   // slug phải trùng slug trong SUBNAV_ITEMS (js/list/subnav.js)
   const FIELDS = [
     { name: "Tất Cả", slug: "all", img: "assets/system/All.webp" },
     { name: "Mini app", slug: "mini-app", img: "assets/system/Mobile.webp" },
     { name: "Website", slug: "website", img: "assets/system/Laptop.webp" },
-    { name: "Branding", slug: "branding" }, // chưa có ảnh, thêm img: "..." sau
     { name: "Other", slug: "other", img: "assets/system/Other.webp" },
   ];
 
@@ -73,7 +66,6 @@
     "all projects": SHOW,
     "mini app": SHOW + "/mini-app",
     "website": SHOW + "/website",
-    "branding": SHOW + "/branding",
     "other": SHOW + "/other",
     "email": "mailto:nguyenngocsang1682@gmail.com",
     "zalo": "https://zalo.me/0374059466",
