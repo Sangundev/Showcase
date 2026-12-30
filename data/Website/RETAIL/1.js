@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-retail-1",
   name: "The Fairy Tale - Retail Website",
   imgs: [
-    "assets/img/TxWgKqN0-RETAIL-Fashion-accessories-main.webp",
-    "assets/img/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp"
+    "assets/img/website/TxWgKqN0-RETAIL-Fashion-accessories-main.webp",
+    "assets/img/website/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp"
   ],
   price: 0,
   color: "#f4a9c4",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp",
+    hero: "assets/img/website/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/fdQKMWsM-RETAIL-Fashion-accessories-outer.webp",
-      inner: "assets/img/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
-      portrait: "assets/img/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
-      seated: "assets/img/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
-      standing: "assets/img/zVxQknLF-RETAIL-Fashion-accessories-system.webp",
-      durability: "assets/img/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp",
+      outer: "assets/img/website/fdQKMWsM-RETAIL-Fashion-accessories-outer.webp",
+      inner: "assets/img/website/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
+      portrait: "assets/img/website/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
+      seated: "assets/img/website/vvkmwSGn-RETAIL-Fashion-accessories-inner.webp",
+      standing: "assets/img/website/zVxQknLF-RETAIL-Fashion-accessories-system.webp",
+      durability: "assets/img/website/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website The Fairy Tale thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner khuyến mãi, danh mục sản phẩm và các cam kết dịch vụ trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/Z0DavSAK0WkHh7EvW6dkHI/phukien_lethengocluan_1711224_t11_lt?node-id=2003-2740&t=IY1FlIhAPCvBhRVV-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2003%3A2740",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Soft pink pastel, applied consistently on every screen",
         text: "The identity is built around a pink palette from light blush to hot pink, with a soft neutral base. A playful script logo with flower details and a single type system keep headings and product text readable.",
         blocks: [
-          { type: "image", src: "assets/img/zVxQknLF-RETAIL-Fashion-accessories-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/zVxQknLF-RETAIL-Fashion-accessories-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Promo banners on the first screen" },
               { k: "Result", v: "Offers seen right away" }
             ],
-            img: "assets/img/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp"
+            img: "assets/img/website/wNTwZMvC-RETAIL-Fashion-accessories-brand.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Groups with cards and short names" },
               { k: "Result", v: "Easier to browse and compare" }
             ],
-            img: "assets/img/TxWgKqN0-RETAIL-Fashion-accessories-main.webp"
+            img: "assets/img/website/TxWgKqN0-RETAIL-Fashion-accessories-main.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Five promises on the home page" },
               { k: "Result", v: "More trust for new customers" }
             ],
-            img: "assets/img/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp"
+            img: "assets/img/website/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Browse products, or order with a few taps" }
             ]
           },
-          { type: "image", src: "assets/img/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/q3nDsqSY-RETAIL-Fashion-accessories-main1.webp", alt: "Final result" }
         ]
       }
     ],

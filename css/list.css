@@ -164,7 +164,7 @@ h1 { font-size: 80px; line-height: 1.05; font-weight: 600; letter-spacing: -.015
 .filters.stuck { border-bottom-color: transparent; margin-bottom: 12px }
 
 .filters-in {
-    max-width: 1024px;
+    max-width: 1310px; /* 1264 nội dung + 44 padding + 2 viền */
     margin: 0 auto;
     padding: 16px 22px 12px;
     display: flex;
@@ -290,7 +290,7 @@ h1 { font-size: 80px; line-height: 1.05; font-weight: 600; letter-spacing: -.015
     position: absolute;
     left: 50%;
     z-index: 0;
-    width: min(1024px, 100%);
+    width: min(1310px, 100%);
     overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
@@ -635,6 +635,24 @@ footer .crumbs { padding: 12px 0; border-bottom: 1px solid var(--line) }
 
 /* ---------- Keyframes ---------- */
 @keyframes rise { from { opacity: 0; transform: translateY(18px) } to { opacity: 1; transform: none } }
+
+/* ---------- Hiệu ứng khi cuộn xuống ---------- */
+@keyframes reveal {
+    from { opacity: 0; translate: 0 60px }
+    to   { opacity: 1; translate: 0 0 }
+}
+
+@supports (animation-timeline: view()) {
+    .card,
+    .grid.web,
+    .explore,
+    .process,
+    .shop {
+        animation: reveal linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 240px;
+    }
+}
 @keyframes pop { from { opacity: 0; transform: scale(.3) } to { opacity: 1; transform: scale(1) } }
 @keyframes fade-in { from { opacity: 0 } to { opacity: 1 } }
 
@@ -1483,9 +1501,39 @@ html.is-en .langtoggle b:last-child { opacity: 1 }
 /* popup dựng sẵn: nằm ngoài màn hình, vẫn nạp iframe nhưng không hiện */
 .duo-pop.warm { transform: translateX(-300vw); pointer-events: none; transition: none; }
 /* Lĩnh vực ở chân trang: các nhóm ngành xếp ngang như cột "Dự án / Liên hệ" */
-.fgroups{display:flex;gap:24px;margin-top:16px;text-align:left;align-items:flex-start}
-.fcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:28px}
+.fgroups{columns:4;column-gap:24px;margin-top:16px;text-align:left}
+.fg{break-inside:avoid;padding-bottom:28px}
+@media (max-width:900px){.fgroups{columns:3}}
+@media (max-width:600px){.fgroups{columns:2}}
 .fgroups h5{margin:0 0 8px;font-size:12px;font-weight:600;line-height:1.4}
 .fgroups h5 a{color:#1d1d1f}
 .fgroups a{display:block;font-size:12px;line-height:20px;color:#6e6e73;text-decoration:none}
 .fgroups a:hover{text-decoration:underline;color:#1d1d1f}
+.hero { background: #ffffff; padding: 72px 22px 0; }
+.hero-in {
+  max-width: 1264px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.hero-side { max-width: 360px; flex: none; text-align: right; }
+.hero-side p { font-size: 28px; line-height: 1.15; font-weight: 600; margin-bottom: 16px; }
+.hero-links { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.hero-links a { font-size: 14px; color: #0066cc; }
+.hero-links a::after { content: " \2197\FE0E"; font-size: .85em; }
+.hero-links a:hover { text-decoration: underline; }
+
+@media (max-width: 734px) {
+  .hero { padding: 40px 22px 0; }
+  .hero-in { flex-direction: column; align-items: flex-start; }
+  .hero-side { text-align: left; }
+  .hero-side p { font-size: 21px; }
+  .hero-links { align-items: flex-start; }
+}
+
+@media (min-width: 561px) {
+  .subnav { padding-top: 40px; }
+}    .gal[data-i="0"] .gal-btn.prev,
+    .gal.last .gal-btn.next { opacity: 0; pointer-events: none; transform: scale(.9) }

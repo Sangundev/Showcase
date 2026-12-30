@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-travel-1",
   name: "Tourist Transport - Car Rental Website",
   imgs: [
-    "assets/img/gbPW5PNy-TRAVEL-TOURISM-tourist-transport-main.webp",
-    "assets/img/qYSJfBh8-TRAVEL-TOURISM-tourist-transport-main1.webp"
+    "assets/img/website/gbPW5PNy-TRAVEL-TOURISM-tourist-transport-main.webp",
+    "assets/img/website/qYSJfBh8-TRAVEL-TOURISM-tourist-transport-main1.webp"
   ],
   price: 0,
   color: "#1f8a2b",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp",
+    hero: "assets/img/website/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/WNPnXfH7-TRAVEL-TOURISM-tourist-transport-outer.webp",
-      inner: "assets/img/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
-      portrait: "assets/img/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
-      seated: "assets/img/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
-      standing: "assets/img/67DrDPGD-TRAVEL-TOURISM-tourist-transport-system.webp",
-      durability: "assets/img/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp",
+      outer: "assets/img/website/WNPnXfH7-TRAVEL-TOURISM-tourist-transport-outer.webp",
+      inner: "assets/img/website/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
+      portrait: "assets/img/website/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
+      seated: "assets/img/website/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp",
+      standing: "assets/img/website/67DrDPGD-TRAVEL-TOURISM-tourist-transport-system.webp",
+      durability: "assets/img/website/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website thuê xe du lịch thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner hành trình, danh sách các dòng xe và tiêu chí thuê xe trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/xPjxfYP3A24lT4xNtFsx3I/dulich_nguyenvanthanh?node-id=3781-794&t=YulRBq3y8BbJilmI-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3781%3A794",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Fresh green with a leaf, applied consistently on every screen",
         text: "The identity grows from the leaf logo: green for safety and nature, white space to keep vehicle photos in focus, and a single type system so seat counts and prices stay readable.",
         blocks: [
-          { type: "image", src: "assets/img/67DrDPGD-TRAVEL-TOURISM-tourist-transport-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/67DrDPGD-TRAVEL-TOURISM-tourist-transport-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Journey photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "assets/img/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp"
+            img: "assets/img/website/PsJTZ2zd-TRAVEL-TOURISM-tourist-transport-brand.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Cards grouped by seat count" },
               { k: "Result", v: "Faster to choose a vehicle" }
             ],
-            img: "assets/img/WNPnXfH7-TRAVEL-TOURISM-tourist-transport-outer.webp"
+            img: "assets/img/website/WNPnXfH7-TRAVEL-TOURISM-tourist-transport-outer.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo gallery and clear criteria" },
               { k: "Result", v: "More trustworthy, easier to scan" }
             ],
-            img: "assets/img/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp"
+            img: "assets/img/website/21WbST6S-TRAVEL-TOURISM-tourist-transport-inner.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a vehicle, or book and call the hotline" }
             ]
           },
-          { type: "image", src: "assets/img/qYSJfBh8-TRAVEL-TOURISM-tourist-transport-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/qYSJfBh8-TRAVEL-TOURISM-tourist-transport-main1.webp", alt: "Final result" }
         ]
       }
     ],

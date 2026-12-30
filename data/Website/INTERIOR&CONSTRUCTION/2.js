@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-design-build-1",
   name: "Nguyễn Lê Architecture - Design & Build Website",
   imgs: [
-    "assets/img/DDfdGL8J-INTERIOR-CONSTRUCTION-design-buil-main.webp",
-    "assets/img/DDcg7bkk-INTERIOR-CONSTRUCTION-design-buil-main1.webp"
+    "assets/img/website/DDfdGL8J-INTERIOR-CONSTRUCTION-design-buil-main.webp",
+    "assets/img/website/DDcg7bkk-INTERIOR-CONSTRUCTION-design-buil-main1.webp"
   ],
   price: 0,
   color: "#c8794f",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" }
     ],
-    hero: "assets/img/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp",
+    hero: "assets/img/website/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/LzGLTLv1-INTERIOR-CONSTRUCTION-design-buil-outer.webp",
-      inner: "assets/img/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
-      portrait: "assets/img/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
-      seated: "assets/img/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
-      standing: "assets/img/qY2W1mGX-INTERIOR-CONSTRUCTION-design-buil-system.webp",
-      durability: "assets/img/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp",
+      outer: "assets/img/website/LzGLTLv1-INTERIOR-CONSTRUCTION-design-buil-outer.webp",
+      inner: "assets/img/website/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
+      portrait: "assets/img/website/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
+      seated: "assets/img/website/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp",
+      standing: "assets/img/website/qY2W1mGX-INTERIOR-CONSTRUCTION-design-buil-system.webp",
+      durability: "assets/img/website/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Nguyễn Lê Architecture thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner công trình, câu chuyện thương hiệu và các hạng mục thi công trong một màn hình.",
@@ -48,7 +48,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/RKU3uLN1DSHYTFhQEBi0LK/Xaydung_nguyenlearchitechture?node-id=2009-1935&t=XR3lir0jIalmMnzR-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2009%3A1935&show-proto-sidebar=1",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Copper on a dark base, used the same way on every screen",
         text: "The identity grows from the logo: a warm copper for a premium, crafted feeling, a dark base for depth and focus, and soft peach tints for supporting areas. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/qY2W1mGX-INTERIOR-CONSTRUCTION-design-buil-system.webp", alt: "Color and typography system of the Nguyễn Lê Architecture website" },
+          { type: "image", src: "assets/img/website/qY2W1mGX-INTERIOR-CONSTRUCTION-design-buil-system.webp", alt: "Color and typography system of the Nguyễn Lê Architecture website" },
           {
             type: "chips",
             items: [
@@ -128,7 +128,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real building photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "assets/img/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp"
+            img: "assets/img/website/jkpdKZ9K-INTERIOR-CONSTRUCTION-design-buil-brand.webp"
           },
           {
             type: "module",
@@ -140,7 +140,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short quote and a clear paragraph" },
               { k: "Result", v: "Clear message, easier to trust" }
             ],
-            img: "assets/img/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp"
+            img: "assets/img/website/v6bgWdSV-INTERIOR-CONSTRUCTION-design-buil-inner.webp"
           },
           {
             type: "module",
@@ -152,7 +152,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A clear closing section with a button" },
               { k: "Result", v: "More consultations, less searching" }
             ],
-            img: "assets/img/LzGLTLv1-INTERIOR-CONSTRUCTION-design-buil-outer.webp"
+            img: "assets/img/website/LzGLTLv1-INTERIOR-CONSTRUCTION-design-buil-outer.webp"
           }
         ]
       },
@@ -174,7 +174,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the work, then ask for a consultation" }
             ]
           },
-          { type: "image", src: "assets/img/DDcg7bkk-INTERIOR-CONSTRUCTION-design-buil-main1.webp", alt: "Final result of the Nguyễn Lê Architecture website" }
+          { type: "image", src: "assets/img/website/DDcg7bkk-INTERIOR-CONSTRUCTION-design-buil-main1.webp", alt: "Final result of the Nguyễn Lê Architecture website" }
         ]
       }
     ],

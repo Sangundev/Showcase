@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-8",
   name: "Điện Cơ Nguyễn Huy - Electrical & Machinery Website",
   imgs: [
-    "assets/img/21K29GfQ-Other-fields-EMG-main.webp",
-    "assets/img/HT5B5kxQ-Other-fields-EMG-main1.webp"
+    "assets/img/website/21K29GfQ-Other-fields-EMG-main.webp",
+    "assets/img/website/HT5B5kxQ-Other-fields-EMG-main1.webp"
   ],
   price: 0,
   color: "#d62828",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "assets/img/jk3jjBb9-Other-fields-EMG-brand.webp",
+    hero: "assets/img/website/jk3jjBb9-Other-fields-EMG-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/twSssX8N-Other-fields-EMG-outer.webp",
-      inner: "assets/img/Z6ygdYtx-Other-fields-EMG-inner.webp",
-      portrait: "assets/img/Z6ygdYtx-Other-fields-EMG-inner.webp",
-      seated: "assets/img/Z6ygdYtx-Other-fields-EMG-inner.webp",
-      standing: "assets/img/1Jdz7D8g-Other-fields-EMG-system.webp",
-      durability: "assets/img/jk3jjBb9-Other-fields-EMG-brand.webp",
+      outer: "assets/img/website/twSssX8N-Other-fields-EMG-outer.webp",
+      inner: "assets/img/website/Z6ygdYtx-Other-fields-EMG-inner.webp",
+      portrait: "assets/img/website/Z6ygdYtx-Other-fields-EMG-inner.webp",
+      seated: "assets/img/website/Z6ygdYtx-Other-fields-EMG-inner.webp",
+      standing: "assets/img/website/1Jdz7D8g-Other-fields-EMG-system.webp",
+      durability: "assets/img/website/jk3jjBb9-Other-fields-EMG-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Điện Cơ Nguyễn Huy thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng hiển thị trọn bố cục desktop: banner máy công nghiệp, lưới sản phẩm chính và phần giới thiệu.",
@@ -48,7 +48,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/7YvbB9efpKnLBUw8ReeLCK/dienco_buithituyethong?node-id=3361-1463&t=731piUb9QCHHqVTK-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3361%3A1463",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Strong red with a green accent, applied consistently on every screen",
         text: "The identity grows from the gear logo: a confident red for energy and power, a green accent for secondary highlights and a white base that keeps the focus on machine photos. One clear type system keeps headings and product names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/1Jdz7D8g-Other-fields-EMG-system.webp", alt: "Điện Cơ Nguyễn Huy color and typography system" },
+          { type: "image", src: "assets/img/website/1Jdz7D8g-Other-fields-EMG-system.webp", alt: "Điện Cơ Nguyễn Huy color and typography system" },
           {
             type: "chips",
             items: [
@@ -128,7 +128,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A real machine photo on the first screen" },
               { k: "Goal", v: "Build trust right away" }
             ],
-            img: "assets/img/jk3jjBb9-Other-fields-EMG-brand.webp"
+            img: "assets/img/website/jk3jjBb9-Other-fields-EMG-brand.webp"
           },
           {
             type: "module",
@@ -140,7 +140,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One photo card per product" },
               { k: "Goal", v: "Find the right product faster" }
             ],
-            img: "assets/img/Z6ygdYtx-Other-fields-EMG-inner.webp"
+            img: "assets/img/website/Z6ygdYtx-Other-fields-EMG-inner.webp"
           },
           {
             type: "module",
@@ -152,7 +152,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with key services" },
               { k: "Goal", v: "A clear message that invites contact" }
             ],
-            img: "assets/img/twSssX8N-Other-fields-EMG-outer.webp"
+            img: "assets/img/website/twSssX8N-Other-fields-EMG-outer.webp"
           }
         ]
       },
@@ -174,7 +174,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a product or service, then ask for advice" }
             ]
           },
-          { type: "image", src: "assets/img/HT5B5kxQ-Other-fields-EMG-main1.webp", alt: "Final website design for Điện Cơ Nguyễn Huy" }
+          { type: "image", src: "assets/img/website/HT5B5kxQ-Other-fields-EMG-main1.webp", alt: "Final website design for Điện Cơ Nguyễn Huy" }
         ]
       }
     ],

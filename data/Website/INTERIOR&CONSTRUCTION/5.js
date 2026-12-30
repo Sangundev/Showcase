@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-decorate-1",
   name: "Gia Khang Corp - Decoration & Furniture Website",
   imgs: [
-    "assets/img/jZvjMHQL-INTERIOR-CONSTRUCTION-decorate-main.webp",
-    "assets/img/7tSZFqNH-INTERIOR-CONSTRUCTION-decorate-main1.webp"
+    "assets/img/website/jZvjMHQL-INTERIOR-CONSTRUCTION-decorate-main.webp",
+    "assets/img/website/7tSZFqNH-INTERIOR-CONSTRUCTION-decorate-main1.webp"
   ],
   price: 0,
   color: "#6b4a2f",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" }
     ],
-    hero: "assets/img/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp",
+    hero: "assets/img/website/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/ZpQtn1QJ-INTERIOR-CONSTRUCTION-decorate-outer.webp",
-      inner: "assets/img/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
-      portrait: "assets/img/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
-      seated: "assets/img/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
-      standing: "assets/img/jvzvHCBB-INTERIOR-CONSTRUCTION-decorate-system.webp",
-      durability: "assets/img/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp",
+      outer: "assets/img/website/ZpQtn1QJ-INTERIOR-CONSTRUCTION-decorate-outer.webp",
+      inner: "assets/img/website/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
+      portrait: "assets/img/website/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
+      seated: "assets/img/website/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp",
+      standing: "assets/img/website/jvzvHCBB-INTERIOR-CONSTRUCTION-decorate-system.webp",
+      durability: "assets/img/website/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Gia Khang Corp thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner không gian nội thất, sản phẩm bán chạy và phần giới thiệu trong một màn hình.",
@@ -48,7 +48,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/BeQBxxSHZQthltLxbcd3rK/noithat_giakhangcorp?node-id=835-1861&t=FIsYn72O41WTRjxy-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=835%3A1861",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Warm beige and brown with a gold accent, used the same way on every screen",
         text: "The identity grows from the Gia Khang Corp logo: warm beiges and browns for comfort and calm, a gold accent for an elegant touch, and soft light tones so photos of interiors stay in focus. One clear type system keeps product names and headings easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/jvzvHCBB-INTERIOR-CONSTRUCTION-decorate-system.webp", alt: "Color and typography system of the Gia Khang Corp website" },
+          { type: "image", src: "assets/img/website/jvzvHCBB-INTERIOR-CONSTRUCTION-decorate-system.webp", alt: "Color and typography system of the Gia Khang Corp website" },
           {
             type: "chips",
             items: [
@@ -128,7 +128,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real interior photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "assets/img/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp"
+            img: "assets/img/website/N6RqgcTX-INTERIOR-CONSTRUCTION-decorate-brand.webp"
           },
           {
             type: "module",
@@ -140,7 +140,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with a photo" },
               { k: "Result", v: "Clear message, easier to trust" }
             ],
-            img: "assets/img/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp"
+            img: "assets/img/website/ycxjJrW5-INTERIOR-CONSTRUCTION-decorate-inner.webp"
           },
           {
             type: "module",
@@ -152,7 +152,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards with a contact price" },
               { k: "Result", v: "More inquiries, less searching" }
             ],
-            img: "assets/img/ZpQtn1QJ-INTERIOR-CONSTRUCTION-decorate-outer.webp"
+            img: "assets/img/website/ZpQtn1QJ-INTERIOR-CONSTRUCTION-decorate-outer.webp"
           }
         ]
       },
@@ -174,7 +174,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a product, then ask for a price" }
             ]
           },
-          { type: "image", src: "assets/img/7tSZFqNH-INTERIOR-CONSTRUCTION-decorate-main1.webp", alt: "Final result of the Gia Khang Corp website" }
+          { type: "image", src: "assets/img/website/7tSZFqNH-INTERIOR-CONSTRUCTION-decorate-main1.webp", alt: "Final result of the Gia Khang Corp website" }
         ]
       }
     ],

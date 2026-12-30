@@ -1,7 +1,7 @@
 // website education 2 - Anish TOEIC
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/vlizzKdxhZwfjnsc0VYkk2/tienganh_holongan_1231025_t8?node-id=1359-466&t=FfYaWbqhcnvDHkEU-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1359%3A466";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-education-2",
   name: "Anish TOEIC - Website Đào Tạo Kỹ Năng",
   imgs: [
-    "assets/img/WWmM8jZX-EDUCATION-Preschool-main.webp",
-    "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp"
+    "assets/img/website/WWmM8jZX-EDUCATION-Preschool-main.webp",
+    "assets/img/website/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp"
   ],
   price: 0,
   color: "#1f4e9c",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/BVCSt9KN-EDUCATION-Preschool-brand.webp",
+    hero: "assets/img/website/BVCSt9KN-EDUCATION-Preschool-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/tPN83TSf-EDUCATION-Skills-training-outer.webp",
-      inner: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
-      portrait: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
-      seated: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
-      standing: "assets/img/FLv7FQ1C-EDUCATION-Skills-training-system.webp",
-      durability: "assets/img/BVCSt9KN-EDUCATION-Preschool-brand.webp",
+      outer: "assets/img/website/tPN83TSf-EDUCATION-Skills-training-outer.webp",
+      inner: "assets/img/website/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
+      portrait: "assets/img/website/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
+      seated: "assets/img/website/jZ4CG1f4-EDUCATION-Skills-training-inner.webp",
+      standing: "assets/img/website/FLv7FQ1C-EDUCATION-Skills-training-system.webp",
+      durability: "assets/img/website/BVCSt9KN-EDUCATION-Preschool-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Anish TOEIC thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner khóa học, các bước luyện tập và thư viện tài liệu trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Xanh dương tin cậy cùng cam tràn năng lượng, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ logo Anish TOEIC: xanh dương đậm cho sự tin cậy và học tập, cam cho năng lượng và hành động. Một hệ chữ rõ ràng giúp tiêu đề và thông tin khoá học dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/FLv7FQ1C-EDUCATION-Skills-training-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/FLv7FQ1C-EDUCATION-Skills-training-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Banner khoá học ngay màn hình đầu" },
               { k: "Kết quả", v: "Ưu đãi hiện rõ ngay lập tức" }
             ],
-            img: "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp"
+            img: "assets/img/website/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Thẻ ngắn kèm biểu tượng" },
               { k: "Kết quả", v: "Dễ lướt xem và dễ hiểu hơn" }
             ],
-            img: "assets/img/jZ4CG1f4-EDUCATION-Skills-training-inner.webp"
+            img: "assets/img/website/jZ4CG1f4-EDUCATION-Skills-training-inner.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh thật của các lớp học" },
               { k: "Kết quả", v: "Học viên mới tin tưởng hơn" }
             ],
-            img: "assets/img/tPN83TSf-EDUCATION-Skills-training-outer.webp"
+            img: "assets/img/website/tPN83TSf-EDUCATION-Skills-training-outer.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Đăng ký khoá học hoặc xem tài liệu ôn tập" }
             ]
           },
-          { type: "image", src: "assets/img/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/Ps1DKMQJ-EDUCATION-Skills-training-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],

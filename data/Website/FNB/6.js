@@ -1,7 +1,7 @@
 // website fnb 6 - YeeTea Milk Tea
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/QuAlx7LVVjPdC3DEoJ7Mgp/trasua_vothihanhvi_1653524_t11_lt?node-id=13-411&t=F5E4lYxh1LOHWYxJ-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=13%3A411";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-fnb-6",
   name: "YeeTea - Website Trà Sữa",
   imgs: [
-    "assets/img/1GXHCLgZ-Fn-B-Milk-tea-drinks-main.webp",
-    "assets/img/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp"
+    "assets/img/website/1GXHCLgZ-Fn-B-Milk-tea-drinks-main.webp",
+    "assets/img/website/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp"
   ],
   price: 0,
   color: "#2a5db0",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp",
+    hero: "assets/img/website/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/KckqMWLf-Fn-B-Milk-tea-drinks-outer.webp",
-      inner: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
-      portrait: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
-      seated: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
-      standing: "assets/img/Gf58c9q9-Fn-B-Milk-tea-drinks-system.webp",
-      durability: "assets/img/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp",
+      outer: "assets/img/website/KckqMWLf-Fn-B-Milk-tea-drinks-outer.webp",
+      inner: "assets/img/website/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
+      portrait: "assets/img/website/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
+      seated: "assets/img/website/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp",
+      standing: "assets/img/website/Gf58c9q9-Fn-B-Milk-tea-drinks-system.webp",
+      durability: "assets/img/website/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website YeeTea thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner ly trà sữa, thực đơn theo nhóm món và ô đăng ký nhận tin trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Xanh dương tươi mát cùng các sắc nhạt nhẹ nhàng, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ logo YeeTea: xanh dương tự tin cho sự tươi mát và tin cậy, các sắc xanh nhạt cho cảm giác mát lành, thoáng đãng, cùng nền trắng sạch để ảnh ly nước nhiều màu luôn là tâm điểm. Một hệ chữ đậm nét giúp tên món và giá dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/Gf58c9q9-Fn-B-Milk-tea-drinks-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/Gf58c9q9-Fn-B-Milk-tea-drinks-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ly nước chính ngay màn hình đầu" },
               { k: "Kết quả", v: "Cảm giác thèm uống có ngay" }
             ],
-            img: "assets/img/KckqMWLf-Fn-B-Milk-tea-drinks-outer.webp"
+            img: "assets/img/website/KckqMWLf-Fn-B-Milk-tea-drinks-outer.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Thẻ ảnh kèm giá" },
               { k: "Kết quả", v: "Hấp dẫn hơn và dễ lướt xem hơn" }
             ],
-            img: "assets/img/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp"
+            img: "assets/img/website/h1JGWPVc-Fn-B-Milk-tea-drinks-inner.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh đội ngũ cùng linh vật" },
               { k: "Kết quả", v: "Thương hiệu ấm áp và dễ nhớ hơn" }
             ],
-            img: "assets/img/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp"
+            img: "assets/img/website/rKP0LCSR-Fn-B-Milk-tea-drinks-brand.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Khám phá thực đơn hoặc đăng ký nhận tin" }
             ]
           },
-          { type: "image", src: "assets/img/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/pvSTRkHB-Fn-B-Milk-tea-drinks-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],

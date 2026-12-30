@@ -1,7 +1,7 @@
 // website beauty 4 - Angel Beauty Room
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/T3FBw11HepKnaljWMKUge8/spalamdep_huynhthicamhuyen?node-id=276-882&t=ZTGMv4NeIpZ9vNcX-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=276%3A882";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-beauty-4",
   name: "Angel Beauty Room - Website Beauty Salon",
   imgs: [
-    "assets/img/k6gHwDsV-BEAUTY-WELLNESS-Beauty-main.webp",
-    "assets/img/N6KScKYr-BEAUTY-WELLNESS-Beauty-main1.webp"
+    "assets/img/website/k6gHwDsV-BEAUTY-WELLNESS-Beauty-main.webp",
+    "assets/img/website/N6KScKYr-BEAUTY-WELLNESS-Beauty-main1.webp"
   ],
   price: 0,
   color: "#e0197d",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp",
+    hero: "assets/img/website/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/KpgMFq8t-BEAUTY-WELLNESS-Beauty-outer.webp",
-      inner: "assets/img/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
-      portrait: "assets/img/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
-      seated: "assets/img/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
-      standing: "assets/img/RpfG5s8j-BEAUTY-WELLNESS-Beauty-system.webp",
-      durability: "assets/img/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp",
+      outer: "assets/img/website/KpgMFq8t-BEAUTY-WELLNESS-Beauty-outer.webp",
+      inner: "assets/img/website/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
+      portrait: "assets/img/website/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
+      seated: "assets/img/website/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp",
+      standing: "assets/img/website/RpfG5s8j-BEAUTY-WELLNESS-Beauty-system.webp",
+      durability: "assets/img/website/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Angel Beauty Room thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: lời giới thiệu, bảng dịch vụ và bộ sưu tập mẫu trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Đen, trắng và một chút hồng, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ logo Angel viết tay: cảm giác mềm mại và gần gũi, nền đen trắng gọn gàng, cùng điểm nhấn hồng tươi cho nút bấm và hành động chính. Một hệ chữ đơn giản giúp tiêu đề và tên dịch vụ dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/RpfG5s8j-BEAUTY-WELLNESS-Beauty-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/RpfG5s8j-BEAUTY-WELLNESS-Beauty-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Địa chỉ và nút bấm ngay màn hình đầu" },
               { k: "Kết quả", v: "Dễ tìm và dễ liên hệ hơn" }
             ],
-            img: "assets/img/KpgMFq8t-BEAUTY-WELLNESS-Beauty-outer.webp"
+            img: "assets/img/website/KpgMFq8t-BEAUTY-WELLNESS-Beauty-outer.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Menu hai cột kèm ảnh" },
               { k: "Kết quả", v: "Dễ lướt xem và dễ chọn hơn" }
             ],
-            img: "assets/img/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp"
+            img: "assets/img/website/pvBFvnDs-BEAUTY-WELLNESS-Beauty-inner.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh thật của tiệm" },
               { k: "Kết quả", v: "Khách mới tin tưởng hơn" }
             ],
-            img: "assets/img/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp"
+            img: "assets/img/website/Rp3mmxyV-BEAUTY-WELLNESS-Beauty-brand.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Khám phá dịch vụ hoặc gọi hotline" }
             ]
           },
-          { type: "image", src: "assets/img/N6KScKYr-BEAUTY-WELLNESS-Beauty-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/N6KScKYr-BEAUTY-WELLNESS-Beauty-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],

@@ -1,7 +1,7 @@
 // website fnb 1 - 666 Bottled Water
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/o8ddX4tPVJYJmC3JEGesyD/nuockhoang_nuoctinhkhiet666_1927224_t12?node-id=3-738&starting-point-node-id=3%3A738&t=KQYza0xNjaq0ETFE-1";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-fnb-1",
   name: "666 - Website Nước Đóng Chai",
   imgs: [
-    "assets/img/hRXc0xcx-Fn-B-Bottled-Beverages-main.webp",
-    "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp"
+    "assets/img/website/hRXc0xcx-Fn-B-Bottled-Beverages-main.webp",
+    "assets/img/website/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp"
   ],
   price: 0,
   color: "#d9262c",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
+    hero: "assets/img/website/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/XZgSC6Rc-Fn-B-Bottled-Beverages-outer.webp",
-      inner: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
-      portrait: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
-      seated: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
-      standing: "assets/img/KxMYBJ3F-Fn-B-Bottled-Beverages-system.webp",
-      durability: "assets/img/J0Vwv4s-Fn-B-Bottled-Beverages-brand.webp",
+      outer: "assets/img/website/XZgSC6Rc-Fn-B-Bottled-Beverages-outer.webp",
+      inner: "assets/img/website/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
+      portrait: "assets/img/website/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
+      seated: "assets/img/website/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp",
+      standing: "assets/img/website/KxMYBJ3F-Fn-B-Bottled-Beverages-system.webp",
+      durability: "assets/img/website/J0Vwv4s-Fn-B-Bottled-Beverages-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website 666 thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner nước tinh khiết, danh sách sản phẩm theo dung tích và giới thiệu công ty trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Xanh dương tươi mát cùng đỏ nổi bật, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ logo 666 màu đỏ với bông hoa vàng. Các sắc xanh mang lại cảm giác nước sạch, còn màu đỏ chỉ dành cho logo và nút đặt hàng. Một hệ chữ đơn giản giúp tên sản phẩm và giá dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/KxMYBJ3F-Fn-B-Bottled-Beverages-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/KxMYBJ3F-Fn-B-Bottled-Beverages-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Banner kèm thông điệp ngay màn hình đầu" },
               { k: "Kết quả", v: "Niềm tin có ngay từ cái nhìn đầu tiên" }
             ],
-            img: "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp"
+            img: "assets/img/website/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Nhóm theo dung tích, có giá và nút" },
               { k: "Kết quả", v: "Dễ so sánh và đặt hàng hơn" }
             ],
-            img: "assets/img/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp"
+            img: "assets/img/website/jk96LpXb-Fn-B-Bottled-Beverages-innner.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh sản phẩm kèm ảnh đời thường" },
               { k: "Kết quả", v: "Thương hiệu thân thiện và đáng tin hơn" }
             ],
-            img: "assets/img/hRXc0xcx-Fn-B-Bottled-Beverages-main.webp"
+            img: "assets/img/website/hRXc0xcx-Fn-B-Bottled-Beverages-main.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Chọn dung tích bình hoặc đặt hàng và gọi hotline" }
             ]
           },
-          { type: "image", src: "assets/img/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/gbc9L10c-Fn-B-Bottled-Beverages-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],

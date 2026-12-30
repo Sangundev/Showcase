@@ -1,7 +1,7 @@
 // website beauty 2 - EDRIC Men's Hair Studio
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/btfvWBFMnRjyeP6EjYOtIu/salontocnma_trakyvietnam_0865225_t6?node-id=3594-261&t=EWNFRtcyDmIQbRHn-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3594%3A261";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-beauty-2",
   name: "EDRIC - Website Salon Tóc Nam",
   imgs: [
-    "assets/img/wFGk6cY7-BEAUTY-WELLNESS-Hair-salon-main.webp",
-    "assets/img/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp"
+    "assets/img/website/wFGk6cY7-BEAUTY-WELLNESS-Hair-salon-main.webp",
+    "assets/img/website/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp"
   ],
   price: 0,
   color: "#b59a62",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/Z1YGhzBS-BEAUTY-WELLNESS-Hair-salon-brand.webp",
+    hero: "assets/img/website/Z1YGhzBS-BEAUTY-WELLNESS-Hair-salon-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/fGM2PxW9-BEAUTY-WELLNESS-Hair-salon-outer.webp",
-      inner: "assets/img/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
-      portrait: "assets/img/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
-      seated: "assets/img/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
-      standing: "assets/img/hFvFBpw7-BEAUTY-WELLNESS-Hair-salon-system.webp",
-      durability: "assets/img/Z1YGhzBS-BEAUTY-WELLNESS-Hair-salon-brand.webp",
+      outer: "assets/img/website/fGM2PxW9-BEAUTY-WELLNESS-Hair-salon-outer.webp",
+      inner: "assets/img/website/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
+      portrait: "assets/img/website/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
+      seated: "assets/img/website/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp",
+      standing: "assets/img/website/hFvFBpw7-BEAUTY-WELLNESS-Hair-salon-system.webp",
+      durability: "assets/img/website/Z1YGhzBS-BEAUTY-WELLNESS-Hair-salon-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website EDRIC thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: không gian salon, bộ sưu tập kiểu tóc và nút đặt lịch trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Đen, xám và một chút vàng, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ logo EDRIC: chữ đen mảnh và tự tin, bảng màu xám trung tính cho cảm giác gọn gàng, điểm nhấn vàng tạo vẻ cao cấp. Một hệ chữ đơn giản giúp tiêu đề và tên dịch vụ dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/hFvFBpw7-BEAUTY-WELLNESS-Hair-salon-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/hFvFBpw7-BEAUTY-WELLNESS-Hair-salon-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh salon ngay màn hình đầu" },
               { k: "Kết quả", v: "Phong cách hiện rõ ngay lập tức" }
             ],
-            img: "assets/img/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp"
+            img: "assets/img/website/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Lưới ảnh kèm tên ngắn gọn" },
               { k: "Kết quả", v: "Dễ chọn kiểu tóc hơn" }
             ],
-            img: "assets/img/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp"
+            img: "assets/img/website/5g2JkRtV-BEAUTY-WELLNESS-Hair-salon-inner.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Nút nổi hiện trên mọi màn hình" },
               { k: "Kết quả", v: "Dễ liên hệ và đặt lịch hơn" }
             ],
-            img: "assets/img/fGM2PxW9-BEAUTY-WELLNESS-Hair-salon-outer.webp"
+            img: "assets/img/website/fGM2PxW9-BEAUTY-WELLNESS-Hair-salon-outer.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Xem kiểu tóc hoặc đặt lịch cắt tóc" }
             ]
           },
-          { type: "image", src: "assets/img/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/qMyTJbrD-BEAUTY-WELLNESS-Hair-salon-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],

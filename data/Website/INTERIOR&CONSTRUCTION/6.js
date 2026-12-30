@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-construction-1",
   name: "Thành Phát - Turnkey Home Construction Website",
   imgs: [
-    "assets/img/gbBgjQtj-INTERIOR-CONSTRUCTION-CONSTRUCTION-main.webp",
-    "assets/img/DP4L49c7-i-Phone-Duo-Mockup.webp"
+    "assets/img/website/gbBgjQtj-INTERIOR-CONSTRUCTION-CONSTRUCTION-main.webp",
+    "assets/img/website/DP4L49c7-i-Phone-Duo-Mockup.webp"
   ],
   price: 0,
   color: "#f28c1e",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" }
     ],
-    hero: "assets/img/M51GNTfM-INTERIOR-CONSTRUCTION-CONSTRUCTION-brand.webp",
+    hero: "assets/img/website/M51GNTfM-INTERIOR-CONSTRUCTION-CONSTRUCTION-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/bMbC7LFy-INTERIOR-CONSTRUCTION-CONSTRUCTION-outer.webp",
-      inner: "assets/img/93t5rDKV-INTERIOR-CONSTRUCTION-CONSTRUCTION-inner.webp",
-      portrait: "assets/img/93t5rDKV-INTERIOR-CONSTRUCTION-CONSTRUCTION-inner.webp",
-      seated: "assets/img/93t5rDKV-INTERIOR-CONSTRUCTION-CONSTRUCTION-inner.webp",
-      standing: "assets/img/pvnzdPy6-INTERIOR-CONSTRUCTION-CONSTRUCTION-system.webp",
-      durability: "assets/img/M51GNTfM-INTERIOR-CONSTRUCTION-CONSTRUCTION-brand.webp",
+      outer: "assets/img/website/bMbC7LFy-INTERIOR-CONSTRUCTION-CONSTRUCTION-outer.webp",
+      inner: "assets/img/website/93t5rDKV-INTERIOR-CONSTRUCTION-CONSTRUCTION-inner.webp",
+      portrait: "assets/img/website/93t5rDKV-INTERIOR-CONSTRUCTION-CONSTRUCTION-inner.webp",
+      seated: "assets/img/website/93t5rDKV-INTERIOR-CONSTRUCTION-CONSTRUCTION-inner.webp",
+      standing: "assets/img/website/pvnzdPy6-INTERIOR-CONSTRUCTION-CONSTRUCTION-system.webp",
+      durability: "assets/img/website/M51GNTfM-INTERIOR-CONSTRUCTION-CONSTRUCTION-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Thành Phát thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner công trình, giới thiệu công ty, công trình tiêu biểu và lý do chọn chúng tôi trong một màn hình.",
@@ -48,7 +48,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/ZX0LmPHwsxGcsIzIqoi2sr/xaydung_phamminhthu_1605124_t11_LT?node-id=6-1516&t=3OOKyVkxA1DQZEsI-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A1516",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Warm orange with a teal accent, used the same way on every screen",
         text: "The identity grows from the house logo: a warm orange for energy and a friendly welcome, a teal accent for calm and reliability, and a white base so photos of building sites stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/pvnzdPy6-INTERIOR-CONSTRUCTION-CONSTRUCTION-system.webp", alt: "Color and typography system of the Thành Phát website" },
+          { type: "image", src: "assets/img/website/pvnzdPy6-INTERIOR-CONSTRUCTION-CONSTRUCTION-system.webp", alt: "Color and typography system of the Thành Phát website" },
           {
             type: "chips",
             items: [
@@ -128,7 +128,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real building site photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "assets/img/M51GNTfM-INTERIOR-CONSTRUCTION-CONSTRUCTION-brand.webp"
+            img: "assets/img/website/M51GNTfM-INTERIOR-CONSTRUCTION-CONSTRUCTION-brand.webp"
           },
           {
             type: "module",
@@ -140,7 +140,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with a clear title" },
               { k: "Result", v: "Clear message, easier to trust" }
             ],
-            img: "assets/img/bMbC7LFy-INTERIOR-CONSTRUCTION-CONSTRUCTION-outer.webp"
+            img: "assets/img/website/bMbC7LFy-INTERIOR-CONSTRUCTION-CONSTRUCTION-outer.webp"
           },
           {
             type: "module",
@@ -152,7 +152,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo projects and short icon blocks" },
               { k: "Result", v: "Easier to compare and decide" }
             ],
-            img: "assets/img/93t5rDKV-INTERIOR-CONSTRUCTION-CONSTRUCTION-inner.webp"
+            img: "assets/img/website/93t5rDKV-INTERIOR-CONSTRUCTION-CONSTRUCTION-inner.webp"
           }
         ]
       },
@@ -174,7 +174,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the projects, then ask for advice" }
             ]
           },
-          { type: "image", src: "assets/img/DP4L49c7-i-Phone-Duo-Mockup.webp", alt: "Final result of the Thành Phát website" }
+          { type: "image", src: "assets/img/website/DP4L49c7-i-Phone-Duo-Mockup.webp", alt: "Final result of the Thành Phát website" }
         ]
       }
     ],

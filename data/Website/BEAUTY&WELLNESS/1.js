@@ -1,7 +1,7 @@
 // website beauty 1 - Hương Nhã Spa
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/dP9DlyiBZ7YSQLTfKiAWGf/spalamdep_phamthidung?node-id=1677-1638&starting-point-node-id=1677%3A1638&t=o6P4xkIF3JCxA2Z7-1";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-beauty-1",
   name: "Hương Nhã Spa - Website Spa & Làm đẹp",
   imgs: [
-    "assets/img/BHChNxmZ-BEAUTY-WELLNESS-spa-main.webp",
-    "assets/img/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp"
+    "assets/img/website/BHChNxmZ-BEAUTY-WELLNESS-spa-main.webp",
+    "assets/img/website/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp"
   ],
   price: 0,
   color: "#b98a62",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/jvcxYNwV-BEAUTY-WELLNESS-spa-brand.webp",
+    hero: "assets/img/website/jvcxYNwV-BEAUTY-WELLNESS-spa-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/5W02rqsx-BEAUTY-WELLNESS-spa-outer.webp",
-      inner: "assets/img/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
-      portrait: "assets/img/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
-      seated: "assets/img/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
-      standing: "assets/img/PGpZf9D5-BEAUTY-WELLNESS-spa-system.webp",
-      durability: "assets/img/jvcxYNwV-BEAUTY-WELLNESS-spa-brand.webp",
+      outer: "assets/img/website/5W02rqsx-BEAUTY-WELLNESS-spa-outer.webp",
+      inner: "assets/img/website/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
+      portrait: "assets/img/website/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
+      seated: "assets/img/website/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp",
+      standing: "assets/img/website/PGpZf9D5-BEAUTY-WELLNESS-spa-system.webp",
+      durability: "assets/img/website/jvcxYNwV-BEAUTY-WELLNESS-spa-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Hương Nhã Spa thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner ưu đãi, dịch vụ nổi bật và hình ảnh không gian spa trong một màn hình.",
@@ -116,7 +116,7 @@ window.PRODUCTS.push({
         title: "Nâu be ấm và vàng đồng, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ logo HN màu vàng: nâu be và kem mang lại sự êm dịu, vàng đồng tạo cảm giác sang trọng. Một hệ chữ tinh gọn giúp tên dịch vụ và phần mô tả dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/PGpZf9D5-BEAUTY-WELLNESS-spa-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/PGpZf9D5-BEAUTY-WELLNESS-spa-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -144,7 +144,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Banner ưu đãi ngay màn hình đầu" },
               { k: "Kết quả", v: "Không khí và ưu đãi hiện rõ ngay" }
             ],
-            img: "assets/img/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp"
+            img: "assets/img/website/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp"
           },
           {
             type: "module",
@@ -156,7 +156,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Khung vòm có ảnh và tên dịch vụ" },
               { k: "Kết quả", v: "Dễ lướt xem và dễ chọn hơn" }
             ],
-            img: "assets/img/5W02rqsx-BEAUTY-WELLNESS-spa-outer.webp"
+            img: "assets/img/website/5W02rqsx-BEAUTY-WELLNESS-spa-outer.webp"
           },
           {
             type: "module",
@@ -168,7 +168,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh thật của spa" },
               { k: "Kết quả", v: "Khách mới tin tưởng hơn" }
             ],
-            img: "assets/img/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp"
+            img: "assets/img/website/Kz3xsHck-BEAUTY-WELLNESS-spa-inner.webp"
           }
         ]
       },
@@ -190,7 +190,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Xem dịch vụ hoặc đặt lịch liệu trình" }
             ]
           },
-          { type: "image", src: "assets/img/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/j9D7zn0d-BEAUTY-WELLNESS-spa-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ]

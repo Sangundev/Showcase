@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-3",
   name: "Xiao Center - Phone Store Website",
   imgs: [
-    "assets/img/F4pJRcVx-Other-fields-Phone-main.webp",
-    "assets/img/s9TrM6NN-Other-fields-Phone-main1.webp"
+    "assets/img/website/F4pJRcVx-Other-fields-Phone-main.webp",
+    "assets/img/website/s9TrM6NN-Other-fields-Phone-main1.webp"
   ],
   price: 0,
   color: "#f26a1b",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/rfwMg78k-Other-fields-Phone-brand.webp",
+    hero: "assets/img/website/rfwMg78k-Other-fields-Phone-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/QvKKmLmJ-Other-fields-Phone-outer.webp",
-      inner: "assets/img/ym7BrpXs-Other-fields-Phone-inner.webp",
-      portrait: "assets/img/ym7BrpXs-Other-fields-Phone-inner.webp",
-      seated: "assets/img/ym7BrpXs-Other-fields-Phone-inner.webp",
-      standing: "assets/img/9mscFJn6-Other-fields-Phone-system.webp",
-      durability: "assets/img/rfwMg78k-Other-fields-Phone-brand.webp",
+      outer: "assets/img/website/QvKKmLmJ-Other-fields-Phone-outer.webp",
+      inner: "assets/img/website/ym7BrpXs-Other-fields-Phone-inner.webp",
+      portrait: "assets/img/website/ym7BrpXs-Other-fields-Phone-inner.webp",
+      seated: "assets/img/website/ym7BrpXs-Other-fields-Phone-inner.webp",
+      standing: "assets/img/website/9mscFJn6-Other-fields-Phone-system.webp",
+      durability: "assets/img/website/rfwMg78k-Other-fields-Phone-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Xiao Center thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner điện thoại mới, lưới sản phẩm có giá và thông tin chi nhánh trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/jxUKae4sEC52Cq4JsZcaso/dienthoai_tonamphong_1226225_t8?node-id=1279-2230&t=uVwzejdgHtohzXL0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1279%3A2230",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Energetic orange on a clean white base, applied consistently on every screen",
         text: "The identity grows from the Xiao Center logo: bright orange for energy and action, deep navy for the phone hero banners, and a clean white base that keeps product photos in focus. A single type system keeps phone names and prices easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/9mscFJn6-Other-fields-Phone-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/9mscFJn6-Other-fields-Phone-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Hero phone on the first screen" },
               { k: "Result", v: "Interest built right away" }
             ],
-            img: "assets/img/rfwMg78k-Other-fields-Phone-brand.webp"
+            img: "assets/img/website/rfwMg78k-Other-fields-Phone-brand.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards with prices" },
               { k: "Result", v: "Easier to compare and decide" }
             ],
-            img: "assets/img/ym7BrpXs-Other-fields-Phone-inner.webp"
+            img: "assets/img/website/ym7BrpXs-Other-fields-Phone-inner.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real shop photo with the address" },
               { k: "Result", v: "More trustworthy, easier to visit" }
             ],
-            img: "assets/img/QvKKmLmJ-Other-fields-Phone-outer.webp"
+            img: "assets/img/website/QvKKmLmJ-Other-fields-Phone-outer.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a phone, then contact the store" }
             ]
           },
-          { type: "image", src: "assets/img/s9TrM6NN-Other-fields-Phone-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/s9TrM6NN-Other-fields-Phone-main1.webp", alt: "Final result" }
         ]
       }
     ],

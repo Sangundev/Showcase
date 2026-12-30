@@ -1,4 +1,4 @@
-// data/Other/other-common.js
+// data/Other/Social/other-common.js
 // Hàm dùng chung cho các file data/Other/<Loại>/1.js
 // Mỗi dòng: link http(s) hoặc đường dẫn assets/..., có thể ghi lĩnh vực sau " | ".
 // Phải nạp TRƯỚC các file dữ liệu (đặt trong data-before của index.html).

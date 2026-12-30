@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-travel-4",
   name: "Ngôi Sao Phương Nam - Hotel Website",
   imgs: [
-    "assets/img/jPmxcXrT-TRAVEL-TOURISM-holtel-main.webp",
-    "assets/img/1GdPsQdz-TRAVEL-TOURISM-holtel-main1.webp"
+    "assets/img/website/jPmxcXrT-TRAVEL-TOURISM-holtel-main.webp",
+    "assets/img/website/1GdPsQdz-TRAVEL-TOURISM-holtel-main1.webp"
   ],
   price: 0,
   color: "#b8892b",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/Zz06ZgtR-TRAVEL-TOURISM-holtel-brand.webp",
+    hero: "assets/img/website/Zz06ZgtR-TRAVEL-TOURISM-holtel-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/Nnppg47b-TRAVEL-TOURISM-holtel-outer.webp",
-      inner: "assets/img/VddLFnL-TRAVEL-TOURISM-holtel-inner.webp",
-      portrait: "assets/img/VddLFnL-TRAVEL-TOURISM-holtel-inner.webp",
-      seated: "assets/img/VddLFnL-TRAVEL-TOURISM-holtel-inner.webp",
-      standing: "assets/img/pvn8stwY-TRAVEL-TOURISM-holtel-system.webp",
-      durability: "assets/img/Zz06ZgtR-TRAVEL-TOURISM-holtel-brand.webp",
+      outer: "assets/img/website/Nnppg47b-TRAVEL-TOURISM-holtel-outer.webp",
+      inner: "assets/img/website/VddLFnL-TRAVEL-TOURISM-holtel-inner.webp",
+      portrait: "assets/img/website/VddLFnL-TRAVEL-TOURISM-holtel-inner.webp",
+      seated: "assets/img/website/VddLFnL-TRAVEL-TOURISM-holtel-inner.webp",
+      standing: "assets/img/website/pvn8stwY-TRAVEL-TOURISM-holtel-system.webp",
+      durability: "assets/img/website/Zz06ZgtR-TRAVEL-TOURISM-holtel-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Ngôi Sao Phương Nam thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner khách sạn, thư viện hình ảnh phòng và biểu mẫu liên hệ đặt phòng trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/z45wWIbualf7yqZLbQCajF/khachsan_phuongnam?node-id=1-1350&t=6nt1xhtVMZTEoIST-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1350",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Golden star on a dark base, applied consistently on every screen",
         text: "The identity grows from the golden star logo: gold for quality and welcome, deep dark tones for calm and focus, and soft warm browns that match the hotel's rooms. A classic serif gives headlines an elegant feel, while a clean sans keeps details readable.",
         blocks: [
-          { type: "image", src: "assets/img/pvn8stwY-TRAVEL-TOURISM-holtel-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/pvn8stwY-TRAVEL-TOURISM-holtel-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Entrance photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "assets/img/Zz06ZgtR-TRAVEL-TOURISM-holtel-brand.webp"
+            img: "assets/img/website/Zz06ZgtR-TRAVEL-TOURISM-holtel-brand.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A photo gallery grid" },
               { k: "Result", v: "Easier to compare rooms" }
             ],
-            img: "assets/img/VddLFnL-TRAVEL-TOURISM-holtel-inner.webp"
+            img: "assets/img/website/VddLFnL-TRAVEL-TOURISM-holtel-inner.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short contact form" },
               { k: "Result", v: "Faster to start a booking" }
             ],
-            img: "assets/img/Nnppg47b-TRAVEL-TOURISM-holtel-outer.webp"
+            img: "assets/img/website/Nnppg47b-TRAVEL-TOURISM-holtel-outer.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "View the rooms, then contact to book" }
             ]
           },
-          { type: "image", src: "assets/img/1GdPsQdz-TRAVEL-TOURISM-holtel-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/1GdPsQdz-TRAVEL-TOURISM-holtel-main1.webp", alt: "Final result" }
         ]
       }
     ],

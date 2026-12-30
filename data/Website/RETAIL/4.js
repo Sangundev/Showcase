@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-retail-4",
   name: "An Bình Hưng Food - Fresh Food Website",
   imgs: [
-    "assets/img/G3cs4vJ6-RETAIL-Food-main.webp",
-    "assets/img/r25NDjh9-RETAIL-Food-main1.webp"
+    "assets/img/website/G3cs4vJ6-RETAIL-Food-main.webp",
+    "assets/img/website/r25NDjh9-RETAIL-Food-main1.webp"
   ],
   price: 0,
   color: "#2e7d32",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/dwr8crgG-RETAIL-Food-brand.webp",
+    hero: "assets/img/website/dwr8crgG-RETAIL-Food-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/Kxshg511-RETAIL-Food-outer.webp",
-      inner: "assets/img/vxM5vdNy-RETAIL-Food-inner.webp",
-      portrait: "assets/img/vxM5vdNy-RETAIL-Food-inner.webp",
-      seated: "assets/img/vxM5vdNy-RETAIL-Food-inner.webp",
-      standing: "assets/img/4ndKrr5C-RETAIL-Food-system.webp",
-      durability: "assets/img/dwr8crgG-RETAIL-Food-brand.webp",
+      outer: "assets/img/website/Kxshg511-RETAIL-Food-outer.webp",
+      inner: "assets/img/website/vxM5vdNy-RETAIL-Food-inner.webp",
+      portrait: "assets/img/website/vxM5vdNy-RETAIL-Food-inner.webp",
+      seated: "assets/img/website/vxM5vdNy-RETAIL-Food-inner.webp",
+      standing: "assets/img/website/4ndKrr5C-RETAIL-Food-system.webp",
+      durability: "assets/img/website/dwr8crgG-RETAIL-Food-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website An Bình Hưng thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner thực phẩm tươi, danh mục sản phẩm và phần giới thiệu trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/JFxPwPWpMHTNXnThPRRgLP/thucpham_vuminhquang?node-id=11-2135&t=qxM89wn9TXV3rTcJ-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A2135",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Fresh green with warm yellow, applied consistently on every screen",
         text: "The identity grows from the green ABH logo: green for freshness and safety, yellow for warmth and action. A single type system keeps product names and the brand story readable.",
         blocks: [
-          { type: "image", src: "assets/img/4ndKrr5C-RETAIL-Food-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/4ndKrr5C-RETAIL-Food-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real product photos on the first screen" },
               { k: "Result", v: "Freshness is clear right away" }
             ],
-            img: "assets/img/r25NDjh9-RETAIL-Food-main1.webp"
+            img: "assets/img/website/r25NDjh9-RETAIL-Food-main1.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Groups with photos and short names" },
               { k: "Result", v: "Easier to browse" }
             ],
-            img: "assets/img/vxM5vdNy-RETAIL-Food-inner.webp"
+            img: "assets/img/website/vxM5vdNy-RETAIL-Food-inner.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short story with a clear button" },
               { k: "Result", v: "More trust for new buyers" }
             ],
-            img: "assets/img/Kxshg511-RETAIL-Food-outer.webp"
+            img: "assets/img/website/Kxshg511-RETAIL-Food-outer.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Browse products, or view details and order" }
             ]
           },
-          { type: "image", src: "assets/img/r25NDjh9-RETAIL-Food-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/r25NDjh9-RETAIL-Food-main1.webp", alt: "Final result" }
         ]
       }
     ],

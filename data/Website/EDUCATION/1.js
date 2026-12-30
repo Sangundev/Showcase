@@ -1,7 +1,7 @@
 // website education 1 - Happy Flower
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/gOWKhpXRqR25yNgdWOPcXz/mamnon_nguyenthithulan_0770725_t6?node-id=5552-2175&t=0vEeSSeegTsvdVGj-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5552%3A2175";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-education-1",
   name: "Happy Flower - Website Trường Mầm Non",
   imgs: [
-    "assets/img/7dDMrhTN-EDUCATION-Preschool-main.webp",
-    "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp"
+    "assets/img/website/7dDMrhTN-EDUCATION-Preschool-main.webp",
+    "assets/img/website/0jNk20Z7-EDUCATION-Preschool-main1.webp"
   ],
   price: 0,
   color: "#f58634",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/gF6m6YBg-EDUCATION-Preschool-brand.webp",
+    hero: "assets/img/website/gF6m6YBg-EDUCATION-Preschool-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/4nvY4ryF-EDUCATION-Preschool-outer.webp",
-      inner: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
-      portrait: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
-      seated: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
-      standing: "assets/img/8gXsCjjY-EDUCATION-Preschool-system.webp",
-      durability: "assets/img/gF6m6YBg-EDUCATION-Preschool-brand.webp",
+      outer: "assets/img/website/4nvY4ryF-EDUCATION-Preschool-outer.webp",
+      inner: "assets/img/website/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
+      portrait: "assets/img/website/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
+      seated: "assets/img/website/rR6Nqtws-EDUCATION-Skills-training-inner.webp",
+      standing: "assets/img/website/8gXsCjjY-EDUCATION-Preschool-system.webp",
+      durability: "assets/img/website/gF6m6YBg-EDUCATION-Preschool-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Happy Flower thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner Open Day, tin tức và sự kiện của trường trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Cam, hồng và xanh lá từ logo bông hoa, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ logo Happy Flower: cam ấm tạo năng lượng, hồng tươi tạo niềm vui và xanh lá non gợi sự lớn lên. Một hệ chữ thân thiện giúp tiêu đề và tin tức dễ đọc với phụ huynh.",
         blocks: [
-          { type: "image", src: "assets/img/8gXsCjjY-EDUCATION-Preschool-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/8gXsCjjY-EDUCATION-Preschool-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Banner Open Day ngay màn hình đầu" },
               { k: "Kết quả", v: "Dễ nhận ra và dễ đăng ký hơn" }
             ],
-            img: "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp"
+            img: "assets/img/website/0jNk20Z7-EDUCATION-Preschool-main1.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Thẻ ảnh kèm tiêu đề ngắn" },
               { k: "Kết quả", v: "Sinh động và dễ lướt xem hơn" }
             ],
-            img: "assets/img/rR6Nqtws-EDUCATION-Skills-training-inner.webp"
+            img: "assets/img/website/rR6Nqtws-EDUCATION-Skills-training-inner.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh thật của các bé" },
               { k: "Kết quả", v: "Phụ huynh mới tin tưởng hơn" }
             ],
-            img: "assets/img/7dDMrhTN-EDUCATION-Preschool-main.webp"
+            img: "assets/img/website/7dDMrhTN-EDUCATION-Preschool-main.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Đăng ký Open Day hoặc gọi cho trường" }
             ]
           },
-          { type: "image", src: "assets/img/0jNk20Z7-EDUCATION-Preschool-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/0jNk20Z7-EDUCATION-Preschool-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],

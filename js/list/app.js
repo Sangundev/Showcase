@@ -181,12 +181,51 @@ const nextBtn = $("#next");
 // ---------- thư viện ảnh trong thẻ (nút ‹ ›, vuốt trên mobile) ----------
 function galGo(g, i) {
   const n = +g.dataset.n;
-  i = Math.min(Math.max(0, i), n - 1);
-  g.dataset.i = i;
-  g.querySelector(".gal-track").style.transform = `translate3d(${-i * 100}%,0,0)`;
-  g.classList.toggle("first", i === 0);
-  g.classList.toggle("last", i === n - 1);
-  g.querySelectorAll(".gal-dots i").forEach((d, k) => d.classList.toggle("on", k === i));
+  if (n < 2) return;
+  const track = g.querySelector(".gal-track");
+  // thêm bản sao ảnh đầu vào cuối để nối vòng
+  if (track.children.length === n) track.append(track.firstElementChild.cloneNode(true));
+
+  const move = (k) => (track.style.transform = `translate3d(${-k * 100}%,0,0)`);
+  const jump = (k) => { // nhảy tức thì, mắt không thấy
+    track.style.transition = "none";
+    move(k);
+    track.offsetWidth;
+    track.style.transition = "";
+  };
+
+  clearTimeout(g._t);
+  if (g._wrap) { jump(+g.dataset.i); g._wrap = false; }
+
+  const to = (i + n) % n;
+  if (i >= n) { // cuối -> đầu
+    move(n);
+    g._wrap = true;
+    g._t = setTimeout(() => { jump(0); g._wrap = false; }, 700); // khớp .7s trong CSS
+  } else {
+    if (i < 0) jump(n); // đầu -> cuối
+    move(to);
+  }
+
+  g.dataset.i = to;
+  g.querySelectorAll(".gal-dots i").forEach((d, k) => d.classList.toggle("on", k === to));
+}
+
+// ---------- rê chuột vào ảnh nào thì ảnh đó tự chuyển ----------
+const HOVER_MS = 2000; // chờ 2 giây mới chuyển
+let hoverGal = null;
+let hoverTimer = 0;
+
+function hoverPlay(g) {
+  if (g === hoverGal) return;
+  clearInterval(hoverTimer);
+  hoverGal = g;
+  if (g) hoverTimer = setInterval(() => galGo(g, +g.dataset.i + 1), HOVER_MS);
+}
+
+if (matchMedia("(hover: hover)").matches) {
+  $("#grid").addEventListener("mouseover", (e) => hoverPlay(e.target.closest(".gal")));
+  $("#grid").addEventListener("mouseleave", () => hoverPlay(null));
 }
 
 grid.addEventListener("click", (e) => {

@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-retail-2",
   name: "DKTechs - Technology Retail Website",
   imgs: [
-    "assets/img/Fbm3BhzG-RETAIL-Electronics-Technology-main.webp",
-    "assets/img/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp"
+    "assets/img/website/Fbm3BhzG-RETAIL-Electronics-Technology-main.webp",
+    "assets/img/website/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp"
   ],
   price: 0,
   color: "#1f5fd1",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/XvR80w5-RETAIL-Fashion-accessories-brand.webp",
+    hero: "assets/img/website/XvR80w5-RETAIL-Fashion-accessories-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/PvZZk6y5-RETAIL-Fashion-accessories-outer.webp",
-      inner: "assets/img/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
-      portrait: "assets/img/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
-      seated: "assets/img/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
-      standing: "assets/img/NgHgT2hw-RETAIL-Electronics-Technology-system.webp",
-      durability: "assets/img/XvR80w5-RETAIL-Fashion-accessories-brand.webp",
+      outer: "assets/img/website/PvZZk6y5-RETAIL-Fashion-accessories-outer.webp",
+      inner: "assets/img/website/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
+      portrait: "assets/img/website/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
+      seated: "assets/img/website/cSMFwFt3-RETAIL-Electronics-Technology-inner.webp",
+      standing: "assets/img/website/NgHgT2hw-RETAIL-Electronics-Technology-system.webp",
+      durability: "assets/img/website/XvR80w5-RETAIL-Fashion-accessories-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website DKTechs thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner khuyến mãi, danh mục thiết bị và các cam kết dịch vụ trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/SSPEkg4IkrAScliM1X7M12/thuongmaidientu_luongdienky?node-id=1434-858&t=lAmbkjpCRD1MhW4V-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1434%3A858",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Technology blue with orange accents, applied consistently on every screen",
         text: "The identity is built around a strong blue for trust and technology, with orange accents to highlight offers and actions. A bold logo mark and a single type system keep headings and product text readable.",
         blocks: [
-          { type: "image", src: "assets/img/NgHgT2hw-RETAIL-Electronics-Technology-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/NgHgT2hw-RETAIL-Electronics-Technology-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Promo banner and categories on the first screen" },
               { k: "Result", v: "Offers and groups seen right away" }
             ],
-            img: "assets/img/Fbm3BhzG-RETAIL-Electronics-Technology-main.webp"
+            img: "assets/img/website/Fbm3BhzG-RETAIL-Electronics-Technology-main.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Groups with icons and short names" },
               { k: "Result", v: "Easier to browse by need" }
             ],
-            img: "assets/img/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp"
+            img: "assets/img/website/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Four promises on the home page" },
               { k: "Result", v: "More trust for new customers" }
             ],
-            img: "assets/img/XvR80w5-RETAIL-Fashion-accessories-brand.webp"
+            img: "assets/img/website/XvR80w5-RETAIL-Fashion-accessories-brand.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Browse by category, or order and consult by hotline" }
             ]
           },
-          { type: "image", src: "assets/img/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/TDSh1XRh-RETAIL-Electronics-Technology-main1.webp", alt: "Final result" }
         ]
       }
     ],

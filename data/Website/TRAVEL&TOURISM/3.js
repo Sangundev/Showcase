@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-travel-3",
   name: "Phước Lợi Lộc - Cable Car Ticket Website",
   imgs: [
-    "assets/img/zTSmjgsZ-TRAVEL-TOURISM-Cable-Car-main.webp",
-    "assets/img/TBB0gB8R-TRAVEL-TOURISM-Cable-Car-main1.webp"
+    "assets/img/website/zTSmjgsZ-TRAVEL-TOURISM-Cable-Car-main.webp",
+    "assets/img/website/TBB0gB8R-TRAVEL-TOURISM-Cable-Car-main1.webp"
   ],
   price: 0,
   color: "#2f80d9",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp",
+    hero: "assets/img/website/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/V0Q1xC1X-TRAVEL-TOURISM-Cable-Car-outer.webp",
-      inner: "assets/img/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
-      portrait: "assets/img/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
-      seated: "assets/img/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
-      standing: "assets/img/VYMX3G4Q-TRAVEL-TOURISM-Cable-Car-system.webp",
-      durability: "assets/img/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp",
+      outer: "assets/img/website/V0Q1xC1X-TRAVEL-TOURISM-Cable-Car-outer.webp",
+      inner: "assets/img/website/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
+      portrait: "assets/img/website/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
+      seated: "assets/img/website/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp",
+      standing: "assets/img/website/VYMX3G4Q-TRAVEL-TOURISM-Cable-Car-system.webp",
+      durability: "assets/img/website/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Phước Lợi Lộc thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner cáp treo, các điểm đến nổi bật và dịch vụ thuê xe du lịch trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/GMooMtCyciE4WBNIZ9GSNu/dulich_vophuocloi?node-id=2661-2633&t=Ii9wLcFMZYRGiMmq-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2661%3A2633",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Sky blue with a bright orange, applied consistently on every screen",
         text: "The identity grows from the cable car logo: blue for sky and mountains, orange for the call to action and warmth, and a clean white base that keeps destination photos in focus. A single type system keeps service names and buttons easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/VYMX3G4Q-TRAVEL-TOURISM-Cable-Car-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/VYMX3G4Q-TRAVEL-TOURISM-Cable-Car-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Cable car photo on the first screen" },
               { k: "Result", v: "Desire built right away" }
             ],
-            img: "assets/img/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp"
+            img: "assets/img/website/1twtwqxd-TRAVEL-TOURISM-Cable-Car-brand.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A three-field form" },
               { k: "Result", v: "Faster to book a ticket" }
             ],
-            img: "assets/img/V0Q1xC1X-TRAVEL-TOURISM-Cable-Car-outer.webp"
+            img: "assets/img/website/V0Q1xC1X-TRAVEL-TOURISM-Cable-Car-outer.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Separate sections with photo cards" },
               { k: "Result", v: "Less confusion, easier to scan" }
             ],
-            img: "assets/img/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp"
+            img: "assets/img/website/8L7Rx7Q8-TRAVEL-TOURISM-Cable-Car-inner.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Book a ticket, or order a tourist car" }
             ]
           },
-          { type: "image", src: "assets/img/TBB0gB8R-TRAVEL-TOURISM-Cable-Car-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/TBB0gB8R-TRAVEL-TOURISM-Cable-Car-main1.webp", alt: "Final result" }
         ]
       }
     ],

@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-fnb-beer-1",
   name: "Bảo Anh - Hanoi Draft Beer Website",
   imgs: [
-    "assets/img/yFQy1bSB-Fn-B-beer-main.webp",
-    "assets/img/9m3c7T5p-Fn-B-beer-main1.webp"
+    "assets/img/website/yFQy1bSB-Fn-B-beer-main.webp",
+    "assets/img/website/9m3c7T5p-Fn-B-beer-main1.webp"
   ],
   price: 0,
   color: "#f2b705",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" }
     ],
-    hero: "assets/img/zVgTfYRd-Fn-B-beer-brand.webp",
+    hero: "assets/img/website/zVgTfYRd-Fn-B-beer-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/8nWNG7r8-Fn-B-beer-outer.webp",
-      inner: "assets/img/F4KkpBrP-Fn-B-beer-inner.webp",
-      portrait: "assets/img/F4KkpBrP-Fn-B-beer-inner.webp",
-      seated: "assets/img/F4KkpBrP-Fn-B-beer-inner.webp",
-      standing: "assets/img/nqzqXXsV-Fn-B-beer-system.webp",
-      durability: "assets/img/zVgTfYRd-Fn-B-beer-brand.webp",
+      outer: "assets/img/website/8nWNG7r8-Fn-B-beer-outer.webp",
+      inner: "assets/img/website/F4KkpBrP-Fn-B-beer-inner.webp",
+      portrait: "assets/img/website/F4KkpBrP-Fn-B-beer-inner.webp",
+      seated: "assets/img/website/F4KkpBrP-Fn-B-beer-inner.webp",
+      standing: "assets/img/website/nqzqXXsV-Fn-B-beer-system.webp",
+      durability: "assets/img/website/zVgTfYRd-Fn-B-beer-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Bảo Anh thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner bia hơi, góc ẩm thực và khuyến mãi trong một màn hình.",
@@ -48,7 +48,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/p06yrWVlYtWGYPVqydEArV/amthuc_tranquangnam?node-id=1734-278&t=P7zk7oWGrMaNVrcO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1734%3A278",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Golden yellow with red and brown, used the same way on every screen",
         text: "The identity grows from the round Bảo Anh logo: a golden yellow for beer and cheerfulness, a red accent for key highlights, and warm browns for a classic Hanoi feeling. One clear type system keeps dish names and headings easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/nqzqXXsV-Fn-B-beer-system.webp", alt: "Color and typography system of the Bảo Anh website" },
+          { type: "image", src: "assets/img/website/nqzqXXsV-Fn-B-beer-system.webp", alt: "Color and typography system of the Bảo Anh website" },
           {
             type: "chips",
             items: [
@@ -128,7 +128,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real beer photo on the first screen" },
               { k: "Result", v: "Mood set right away" }
             ],
-            img: "assets/img/zVgTfYRd-Fn-B-beer-brand.webp"
+            img: "assets/img/website/zVgTfYRd-Fn-B-beer-brand.webp"
           },
           {
             type: "module",
@@ -140,7 +140,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Food and offers on the same screen" },
               { k: "Result", v: "More attention to promotions" }
             ],
-            img: "assets/img/8nWNG7r8-Fn-B-beer-outer.webp"
+            img: "assets/img/website/8nWNG7r8-Fn-B-beer-outer.webp"
           },
           {
             type: "module",
@@ -152,7 +152,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A photo grid of dishes in one frame" },
               { k: "Result", v: "Faster to choose, more bookings" }
             ],
-            img: "assets/img/F4KkpBrP-Fn-B-beer-inner.webp"
+            img: "assets/img/website/F4KkpBrP-Fn-B-beer-inner.webp"
           }
         ]
       },
@@ -174,7 +174,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a dish, then book a table" }
             ]
           },
-          { type: "image", src: "assets/img/9m3c7T5p-Fn-B-beer-main1.webp", alt: "Final result of the Bảo Anh website" }
+          { type: "image", src: "assets/img/website/9m3c7T5p-Fn-B-beer-main1.webp", alt: "Final result of the Bảo Anh website" }
         ]
       }
     ],

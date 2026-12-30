@@ -28,6 +28,13 @@ const SUB_LABEL = {
   MECHANICAL: "Cơ Khí",
 };
 
+// tên bị trùng (viết thường) -> tên chuẩn
+const IND_ALIAS = {
+  "cơ khí": "Cơ Khí",
+  "làm đẹp": "Làm Đẹp & Sức Khỏe",
+  "khác": "Lĩnh Vực Khác",
+};
+
 // mã màu #rrggbb -> tên màu gần nhất
 function colorName(hex) {
   const m = /^#?([0-9a-f]{6})$/i.exec(String(hex || "").trim());
@@ -67,10 +74,15 @@ function enrichProducts() {
     // mục Other: Loại Dự Án = Banner / Social / Catalogue, bỏ Hạng Mục (trùng Lĩnh Vực)
     if (p.folder === "Other") {
       if (p.sub) p.label = p.sub;
+      if (/\/billboard/i.test(p.img)) p.label = "Billboard";
       p.field = "";
     }
 
     if (!p.industry) p.industry = SUB_LABEL[p.sub] || p.field || "";
+    if (!Array.isArray(p.industry)) {
+      const raw = String(p.industry).trim().normalize("NFC");
+      p.industry = IND_ALIAS[raw.toLowerCase()] || raw;
+    }
 
     const meta = (p.detail && p.detail.meta) || [];
     const yr = meta.find((x) => /^(year|năm)$/i.test(x.k));

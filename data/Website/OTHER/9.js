@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-9",
   name: "AZ Elevator - Home Elevator Website",
   imgs: [
-    "assets/img/tMWR0jh8-Other-fields-elevator-main.webp",
-    "assets/img/dwG8jqbk-Other-fields-elevator-main1.webp"
+    "assets/img/website/tMWR0jh8-Other-fields-elevator-main.webp",
+    "assets/img/website/dwG8jqbk-Other-fields-elevator-main1.webp"
   ],
   price: 0,
   color: "#d62828",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" },
     ],
-    hero: "assets/img/qMS8p1F8-Other-fields-elevator-brand.webp",
+    hero: "assets/img/website/qMS8p1F8-Other-fields-elevator-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/7t4hkpxP-Other-fields-elevator-outer.webp",
-      inner: "assets/img/RptjhG1m-Other-fields-elevator-inner.webp",
-      portrait: "assets/img/RptjhG1m-Other-fields-elevator-inner.webp",
-      seated: "assets/img/RptjhG1m-Other-fields-elevator-inner.webp",
-      standing: "assets/img/x87T67D6-Other-fields-elevator-system.webp",
-      durability: "assets/img/qMS8p1F8-Other-fields-elevator-brand.webp",
+      outer: "assets/img/website/7t4hkpxP-Other-fields-elevator-outer.webp",
+      inner: "assets/img/website/RptjhG1m-Other-fields-elevator-inner.webp",
+      portrait: "assets/img/website/RptjhG1m-Other-fields-elevator-inner.webp",
+      seated: "assets/img/website/RptjhG1m-Other-fields-elevator-inner.webp",
+      standing: "assets/img/website/x87T67D6-Other-fields-elevator-system.webp",
+      durability: "assets/img/website/qMS8p1F8-Other-fields-elevator-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website AZ Elevator thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng hiển thị trọn bố cục desktop: banner thang máy, lý do chọn AZ Elevator và thiết bị nhập khẩu.",
@@ -48,7 +48,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/Ge37heFsZHAZmY3RkTYvhi/Untitled?node-id=11-2150&starting-point-node-id=11%3A2150&t=3l9OrN9enlA4kLlM-1",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Confident red with calm grays, applied consistently on every screen",
         text: "The identity grows from the AZ logo: a confident red for energy and precision, calm grays for a modern, technical feeling, and a white base that keeps the focus on elevator and interior photos. One clear type system keeps headings and technical points easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/x87T67D6-Other-fields-elevator-system.webp", alt: "AZ Elevator color and typography system" },
+          { type: "image", src: "assets/img/website/x87T67D6-Other-fields-elevator-system.webp", alt: "AZ Elevator color and typography system" },
           {
             type: "chips",
             items: [
@@ -128,7 +128,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A real elevator photo on the first screen" },
               { k: "Goal", v: "Build trust right away" }
             ],
-            img: "assets/img/qMS8p1F8-Other-fields-elevator-brand.webp"
+            img: "assets/img/website/qMS8p1F8-Other-fields-elevator-brand.webp"
           },
           {
             type: "module",
@@ -140,7 +140,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short blocks with icons and photos" },
               { k: "Goal", v: "Make the value easier to understand and trust" }
             ],
-            img: "assets/img/RptjhG1m-Other-fields-elevator-inner.webp"
+            img: "assets/img/website/RptjhG1m-Other-fields-elevator-inner.webp"
           },
           {
             type: "module",
@@ -152,7 +152,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with a strong title" },
               { k: "Goal", v: "A clear message that invites contact" }
             ],
-            img: "assets/img/7t4hkpxP-Other-fields-elevator-outer.webp"
+            img: "assets/img/website/7t4hkpxP-Other-fields-elevator-outer.webp"
           }
         ]
       },
@@ -174,7 +174,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Learn the company's strengths, then ask for advice" }
             ]
           },
-          { type: "image", src: "assets/img/dwG8jqbk-Other-fields-elevator-main1.webp", alt: "Final website design for AZ Elevator" }
+          { type: "image", src: "assets/img/website/dwG8jqbk-Other-fields-elevator-main1.webp", alt: "Final website design for AZ Elevator" }
         ]
       }
     ],

@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-1",
   name: "NBI Mechanical - Steel Mesh Website",
   imgs: [
-    "assets/img/9k992JHh-Other-fields-steel-main.webp",
-    "assets/img/ccNsRwbT-Other-fields-steel-main1.webp"
+    "assets/img/website/9k992JHh-Other-fields-steel-main.webp",
+    "assets/img/website/ccNsRwbT-Other-fields-steel-main1.webp"
   ],
   price: 0,
   color: "#e0242c",
@@ -26,19 +26,19 @@ window.PRODUCTS.push({
     desc: "Website design for NBI Mechanical (Nguyễn Bình). A red and charcoal brand identity taken from the NBI logo, close-up photos of steel mesh, a clear product section and a simple working process, designed mobile-first.",
     meta: [
       { k: "Role", v: "UI/UX Designer" },
-      { k: "Year", v: "2025" },
+      { k: "Year", v: "2026" },
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/rGjZYt4k-Other-fields-steel-brand.webp",
+    hero: "assets/img/website/rGjZYt4k-Other-fields-steel-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/V0T4m4JG-Other-fields-steel-outer.webp",
-      inner: "assets/img/jkF26d7y-Other-fields-steel-inner.webp",
-      portrait: "assets/img/jkF26d7y-Other-fields-steel-inner.webp",
-      seated: "assets/img/jkF26d7y-Other-fields-steel-inner.webp",
-      standing: "assets/img/v6Z52k2K-Other-fields-steel-system.webp",
-      durability: "assets/img/rGjZYt4k-Other-fields-steel-brand.webp",
+      outer: "assets/img/website/V0T4m4JG-Other-fields-steel-outer.webp",
+      inner: "assets/img/website/jkF26d7y-Other-fields-steel-inner.webp",
+      portrait: "assets/img/website/jkF26d7y-Other-fields-steel-inner.webp",
+      seated: "assets/img/website/jkF26d7y-Other-fields-steel-inner.webp",
+      standing: "assets/img/website/v6Z52k2K-Other-fields-steel-system.webp",
+      durability: "assets/img/website/rGjZYt4k-Other-fields-steel-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website NBI Mechanical thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner lưới thép, sản phẩm tiêu biểu và quy trình làm việc trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/HJVULILAmIUoIlbBc4GlDT/cokhi_nguyenquocvu?node-id=3842-1414&t=hoibtKUmru0i1hbL-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3842%3A1414",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Strong red on a charcoal base, applied consistently on every screen",
         text: "The identity grows from the NBI logo: charcoal black for strength and precision, bold red for energy and highlights, and clean white space that keeps product photos in focus. A single structured type system keeps product names and details easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/v6Z52k2K-Other-fields-steel-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/v6Z52k2K-Other-fields-steel-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real mesh photo on the first screen" },
               { k: "Result", v: "Product understood right away" }
             ],
-            img: "assets/img/rGjZYt4k-Other-fields-steel-brand.webp"
+            img: "assets/img/website/rGjZYt4k-Other-fields-steel-brand.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short text with a clear promise" },
               { k: "Result", v: "Easier to understand quickly" }
             ],
-            img: "assets/img/V0T4m4JG-Other-fields-steel-outer.webp"
+            img: "assets/img/website/V0T4m4JG-Other-fields-steel-outer.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Photo cards and a process flow" },
               { k: "Result", v: "More credible, easier to scan" }
             ],
-            img: "assets/img/jkF26d7y-Other-fields-steel-inner.webp"
+            img: "assets/img/website/jkF26d7y-Other-fields-steel-inner.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "View the products, then request a quote" }
             ]
           },
-          { type: "image", src: "assets/img/ccNsRwbT-Other-fields-steel-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/ccNsRwbT-Other-fields-steel-main1.webp", alt: "Final result" }
         ]
       }
     ],

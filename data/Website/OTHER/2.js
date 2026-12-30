@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-2",
   name: "HP HOME - Rental Room Website",
   imgs: [
-    "assets/img/S7d4nWW0-Other-fields-Rental-room-main.webp",
-    "assets/img/XZhYvtdD-i-Phone-Duo-Mockup.webp"
+    "assets/img/website/S7d4nWW0-Other-fields-Rental-room-main.webp",
+    "assets/img/website/XZhYvtdD-i-Phone-Duo-Mockup.webp"
   ],
   price: 0,
   color: "#2b2b2b",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/S7d4nWW0-Other-fields-Rental-room-main.webp",
+    hero: "assets/img/website/S7d4nWW0-Other-fields-Rental-room-main.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/tpHKvh3h-Other-fields-Rental-room-outer.webp",
-      inner: "assets/img/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
-      portrait: "assets/img/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
-      seated: "assets/img/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
-      standing: "assets/img/ymTLpnR6-Other-fields-Rental-room-system.webp",
-      durability: "assets/img/Zz1gtxP8-Other-fields-Rental-room-brand.webp",
+      outer: "assets/img/website/tpHKvh3h-Other-fields-Rental-room-outer.webp",
+      inner: "assets/img/website/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
+      portrait: "assets/img/website/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
+      seated: "assets/img/website/xKfn5HXJ-Other-fields-Rental-room-inner.webp",
+      standing: "assets/img/website/ymTLpnR6-Other-fields-Rental-room-system.webp",
+      durability: "assets/img/website/Zz1gtxP8-Other-fields-Rental-room-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website HP HOME thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: giới thiệu HP HOME, các loại phòng và những con số ấn tượng trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/4EQMqJ8b7S77tz3yIqbthP/batdongsan_phamducxuan?node-id=5562-2476&t=PCTgyv54AGDSOLs8-1&scaling=min-zoom&content-scaling=fixed&page-id=412%3A760&starting-point-node-id=5562%3A2476",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Charcoal and soft gray with a warm yellow accent, applied consistently on every screen",
         text: "The identity grows from the HP HOME logo: charcoal for stability and trust, soft grays for a calm, modern feel, and a warm yellow accent for highlights. A single clean type system keeps room names and numbers easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/ymTLpnR6-Other-fields-Rental-room-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/ymTLpnR6-Other-fields-Rental-room-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Short text with a real team photo" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "assets/img/tpHKvh3h-Other-fields-Rental-room-outer.webp"
+            img: "assets/img/website/tpHKvh3h-Other-fields-Rental-room-outer.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One card per room type" },
               { k: "Result", v: "Faster to choose a room" }
             ],
-            img: "assets/img/xKfn5HXJ-Other-fields-Rental-room-inner.webp"
+            img: "assets/img/website/xKfn5HXJ-Other-fields-Rental-room-inner.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Numbers and real feedback" },
               { k: "Result", v: "More credible, easier to decide" }
             ],
-            img: "assets/img/XZhYvtdD-i-Phone-Duo-Mockup.webp"
+            img: "assets/img/website/XZhYvtdD-i-Phone-Duo-Mockup.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a room type, then contact the team" }
             ]
           },
-          { type: "image", src: "assets/img/XZhYvtdD-i-Phone-Duo-Mockup.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/XZhYvtdD-i-Phone-Duo-Mockup.webp", alt: "Final result" }
         ]
       }
     ],

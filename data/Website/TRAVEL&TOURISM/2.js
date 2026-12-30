@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-travel-2",
   name: "Nụ Cười Việt - Travel Website",
   imgs: [
-    "assets/img/prytNhK1-TRAVEL-TOURISM-Travel-main.webp",
-    "assets/img/tMxJNgK3-TRAVEL-TOURISM-Travel-main1.webp"
+    "assets/img/website/prytNhK1-TRAVEL-TOURISM-Travel-main.webp",
+    "assets/img/website/tMxJNgK3-TRAVEL-TOURISM-Travel-main1.webp"
   ],
   price: 0,
   color: "#2f6fd6",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp",
+    hero: "assets/img/website/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/GzFxpZ3-TRAVEL-TOURISM-Travel-outer.webp",
-      inner: "assets/img/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
-      portrait: "assets/img/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
-      seated: "assets/img/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
-      standing: "assets/img/Z1RBW6gD-TRAVEL-TOURISM-Travel-system.webp",
-      durability: "assets/img/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp",
+      outer: "assets/img/website/GzFxpZ3-TRAVEL-TOURISM-Travel-outer.webp",
+      inner: "assets/img/website/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
+      portrait: "assets/img/website/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
+      seated: "assets/img/website/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp",
+      standing: "assets/img/website/Z1RBW6gD-TRAVEL-TOURISM-Travel-system.webp",
+      durability: "assets/img/website/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Nụ Cười Việt thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner điểm đến, các tour nổi bật và dịch vụ thuê xe, vé máy bay trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/FkmKpycJMqx5SSR2i43pLG/dulich_nucuoiviet?node-id=5-6401&t=cMl81MzvNzmyYuPW-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A6401",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Friendly blue with a warm red, applied consistently on every screen",
         text: "The identity grows from the Nụ Cười Việt logo: blue for trust and open skies, red for warmth and the smile, and a clean white base that keeps destination photos in focus. A single type system keeps tour names and prices easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/Z1RBW6gD-TRAVEL-TOURISM-Travel-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/Z1RBW6gD-TRAVEL-TOURISM-Travel-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Destination photo on the first screen" },
               { k: "Result", v: "Wanderlust built right away" }
             ],
-            img: "assets/img/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp"
+            img: "assets/img/website/SDWRJNhk-TRAVEL-TOURISM-Travel-brand.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Cards grouped by service" },
               { k: "Result", v: "Faster to choose a trip" }
             ],
-            img: "assets/img/GzFxpZ3-TRAVEL-TOURISM-Travel-outer.webp"
+            img: "assets/img/website/GzFxpZ3-TRAVEL-TOURISM-Travel-outer.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A friendly about section" },
               { k: "Result", v: "More trustworthy, easier to read" }
             ],
-            img: "assets/img/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp"
+            img: "assets/img/website/218scHSQ-TRAVEL-TOURISM-Travel-inner.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Choose a tour or service, then book or call" }
             ]
           },
-          { type: "image", src: "assets/img/tMxJNgK3-TRAVEL-TOURISM-Travel-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/tMxJNgK3-TRAVEL-TOURISM-Travel-main1.webp", alt: "Final result" }
         ]
       }
     ],

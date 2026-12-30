@@ -1,5 +1,9 @@
 // Header + footer dùng chung cho mọi trang. Sửa ở đây là cả index và detail cùng đổi.
 (() => {
+  const PORTFOLIO_URL = "https://sangundev.github.io/Portfolio/"; // đổi link ở đây nếu khác
+  const SPACE_URL = "https://sangundev.github.io/Space/";
+  const CV = "https://drive.google.com/file/d/1WUD4j8kGWsU3vVQsD9-5a9gUD-qv0ZTB/view?usp=sharing";
+
   const HEADER = `
   <nav class="gnav">
     <div class="gnav-in">
@@ -12,7 +16,20 @@
         </svg>
       </span>
     </div>
-  </nav>`;
+  </nav>
+  <div class="hero">
+    <div class="hero-in">
+      <h1 class="hero-name">Case Studies</h1>
+      <div class="hero-side">
+        <p data-i18n>Khám phá thêm về mình và các dự án khác.</p>
+        <div class="hero-links">
+          <a href="${CV}" target="_blank" rel="noopener" data-i18n>Xem CV ngay</a>
+          <a class="only-m" href="${PORTFOLIO_URL}" data-i18n>Quay về Portfolio</a>
+          <a class="only-m" href="${SPACE_URL}" data-i18n>Khám phá Space</a>
+        </div>
+      </div>
+    </div>
+  </div>`;
 
   // Danh sách lĩnh vực thiết kế: thêm/bớt ở đây, footer tự dựng lậi.
   // group: 1 = cột lớn, 2 = cột vừa, 3 = cột 
@@ -37,7 +54,6 @@
     <h2 data-i18n>Lĩnh vực</h2>
     <div class="shop-cols">
       <div>
-        <h4 data-i18n>Lĩnh Vực Thiết Kế</h4>
         <div id="field-list" class="fgroups"></div>
       </div>
     </div>
@@ -56,11 +72,19 @@
   };
   put("site-header", HEADER);
   put("site-footer", FOOTER);
+
+  // trang chi tiết (có #detail) thì bỏ khối hero
+  if (document.getElementById("detail")) document.querySelector(".hero")?.remove();
+
+  const title = document.getElementById("pagetitle");
+  if (title) {
+    title.closest("header.title")?.remove();
+    document.querySelector(".hero-name")?.replaceWith(title);
+  }
   if (window.applySiteLang) window.applySiteLang(); // dịch chữ tĩnh vừa chèn vào
 
   // ---------- Link các cột footer ----------
   const SHOW = "https://sangundev.github.io/Showcase/home";
-  const CV = "https://drive.google.com/file/d/1NM2FZYTSMAeI21XnV1BBYmiTZ3kDDEfX/view?usp=sharing?usp=sharing";
   const FOOTER_LINKS = {
     "tất cả dự án": SHOW,
     "all projects": SHOW,
@@ -118,35 +142,23 @@
       const ind = String(p.industry || "").trim();
       if (!ind) return;
       const g = (groups[ind] ||= { n: 0, subs: new Set() });
-      g.n++;
+      g.n++;  
       const sub = String(p.field || "").trim();
       if (sub) g.subs.add(sub);
-    });
+    }); 
     const link = (ind, sub, text) =>
       `<a href="index.html?f=${encodeURIComponent(ind)}${sub ? "&h=" + encodeURIComponent(sub) : ""}" data-ind="${esc(ind)}"${sub ? ` data-sub="${esc(sub)}"` : ""}>${esc(text)}</a>`;
 
-    // nhiều ngành con nhất xếp trước; bằng nhau thì nhiều dự án hơn, rồi theo tên
-    const names = Object.keys(groups).sort(
-      (a, b) =>
-        groups[b].subs.size - groups[a].subs.size ||
-        groups[b].n - groups[a].n ||
-        a.localeCompare(b, "vi")
-    );
+    // cùng thứ tự với bộ lọc: A → Z
+    const az = (a, b) => a.localeCompare(b, "vi", { numeric: true });
 
-    // số cột theo màn hình: 4 / 3 / 2
-    const cols = matchMedia("(max-width:600px)").matches ? 2
-               : matchMedia("(max-width:900px)").matches ? 3 : 4;
-    const buckets = Array.from({ length: cols }, () => ({ h: 0, html: "" }));
-
-    // nhóm nào cũng bỏ vào cột đang ngắn nhất -> không còn khoảng trống
-    names.forEach((ind) => {
-      const subs = [...groups[ind].subs].sort((a, b) => a.localeCompare(b, "vi"));
-      const b = buckets.reduce((m, x) => (x.h < m.h ? x : m));
-      b.html += `<div class="fg"><h5>${link(ind, "", ind)}</h5>${subs.map((s) => link(ind, s, s)).join("")}</div>`;
-      b.h += subs.length + 2;
-    });
-
-    box.innerHTML = buckets.map((b) => `<div class="fcol">${b.html}</div>`).join("");
+    box.innerHTML = Object.keys(groups)
+      .sort(az)
+      .map((ind) => {
+        const subs = [...groups[ind].subs].sort(az);
+        return `<div class="fg"><h5>${link(ind, "", ind)}</h5>${subs.map((s) => link(ind, s, s)).join("")}</div>`;
+      })
+      .join("");
   }
   document.addEventListener("products:ready", drawFieldList);
   document.addEventListener("products:all", drawFieldList);

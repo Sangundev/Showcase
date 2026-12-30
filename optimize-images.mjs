@@ -1,7 +1,7 @@
 // Chạy ở thư mục gốc dự án:
 //   node download-images.mjs --thu   (chỉ liệt kê, không sửa gì)
 //   node download-images.mjs         (làm thật)
-import { readdir, readFile, writeFile, mkdir, stat, unlink } from "node:fs/promises";
+import { readdir, readFile, writeFile, mkdir, stat, unlink, rename } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
@@ -144,6 +144,58 @@ if (!DRY) {
     if (allSrc.includes(name)) { console.log(`GIỮ   ${posix(img)} (còn được nhắc tới)`); continue; }
     await unlink(img);
     console.log(`XOÁ   ${posix(img)}`);
+  }
+}
+
+// chuyển ảnh nằm trực tiếp trong assets/img vào assets/img/website và sửa đường dẫn
+const IMG_DIR = "assets/img";
+const WEB = "website";
+const loose = (await exists(IMG_DIR))
+  ? (await readdir(IMG_DIR, { withFileTypes: true }))
+      .filter((e) => e.isFile() && /\.(png|jpe?g|webp|gif|svg|avif)$/i.test(e.name) && !KEEP.test(e.name))
+      .map((e) => e.name)
+  : [];
+const moved = [];
+for (const name of loose) {
+  const from = path.join(IMG_DIR, name);
+  const to = path.join(IMG_DIR, WEB, name);
+  if (await exists(to)) { errors.push(`${posix(from)} (đã có file trùng tên trong ${WEB})`); continue; }
+  if (DRY) console.log(`DỜI   ${posix(from)} -> ${posix(to)}`);
+  else {
+    await mkdir(path.dirname(to), { recursive: true });
+    await rename(from, to);
+  }
+  moved.push(name);
+}
+
+for (const file of files) {
+  if (/^package(-lock)?\.json$/.test(path.basename(file))) continue;
+  const code = await readFile(file, "utf8");
+  // tên biến trỏ tới assets/img/, ví dụ: const DIR = "assets/img/";
+  const vars = [...code.matchAll(/(?:const|let|var)\s+(\w+)\s*=\s*["'](?:\.{0,2}\/)*assets\/img\/["']/g)].map((m) => m[1]);
+  let next = code;
+  for (const name of moved) {
+    for (const n of new Set([name, encodeURI(name)])) {
+      next = next.split(`img/${n}`).join(`img/${WEB}/${n}`);
+      for (const v of vars) {
+        next = next.split("${" + v + "}" + n).join("${" + v + "}" + `${WEB}/${n}`);
+        for (const q of [`"`, `'`])
+          next = next.replace(
+            new RegExp(`\\b${v}(\\s*\\+\\s*)${q}${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}${q}`, "g"),
+            (m, plus) => `${v}${plus}${q}${WEB}/${n}${q}`
+          );
+      }
+    }
+  }
+  if (next !== code) {
+    if (DRY) console.log(`SỬA   ${posix(file)} (đường dẫn ${WEB})`);
+    else await writeFile(file, next);
+  }
+  // báo những chỗ còn nhắc tên ảnh mà script không tự sửa được
+  for (const name of moved) {
+    const base = name.replace(/\.\w+$/, "");
+    const rest = next.split(`${WEB}/${name}`).join("");
+    if (rest.includes(base)) console.log(`KIỂM TRA ${posix(file)}: ${name}`);
   }
 }
 

@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-other-5",
   name: "Đồng Tiền Window - Aluminum & Glass Website",
   imgs: [
-    "assets/img/zVkYVCFT-Other-fields-glass-main.webp",
-    "assets/img/BVhFT4dM-Other-fields-glass-main1.webp"
+    "assets/img/website/zVkYVCFT-Other-fields-glass-main.webp",
+    "assets/img/website/BVhFT4dM-Other-fields-glass-main1.webp"
   ],
   price: 0,
   color: "#2f7bea",
@@ -30,15 +30,15 @@ window.PRODUCTS.push({
       { k: "Tool", v: "Figma" },
       { k: "Platform", v: "Website · Mobile-first" }
     ],
-    hero: "assets/img/spdcbN9n-Other-fields-glass-brand.webp",
+    hero: "assets/img/website/spdcbN9n-Other-fields-glass-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/YnXHjxJ-Other-fields-glass-outer.webp",
-      inner: "assets/img/7tKHDz2g-Other-fields-glass-inner.webp",
-      portrait: "assets/img/7tKHDz2g-Other-fields-glass-inner.webp",
-      seated: "assets/img/7tKHDz2g-Other-fields-glass-inner.webp",
-      standing: "assets/img/twW21GbS-Other-fields-glass-system.webp",
-      durability: "assets/img/spdcbN9n-Other-fields-glass-brand.webp",
+      outer: "assets/img/website/YnXHjxJ-Other-fields-glass-outer.webp",
+      inner: "assets/img/website/7tKHDz2g-Other-fields-glass-inner.webp",
+      portrait: "assets/img/website/7tKHDz2g-Other-fields-glass-inner.webp",
+      seated: "assets/img/website/7tKHDz2g-Other-fields-glass-inner.webp",
+      standing: "assets/img/website/twW21GbS-Other-fields-glass-system.webp",
+      durability: "assets/img/website/spdcbN9n-Other-fields-glass-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Đồng Tiền Window thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner công trình kính, các dịch vụ chính và hạng mục thi công trong một màn hình.",
@@ -50,7 +50,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/EhrtBvmueKt6s1nwTBI12K/nhomkinh_dongvangiang?node-id=2311-2150&t=idAIfqhfdZVFGGDA-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2311%3A2150",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp",
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp",
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -102,7 +102,7 @@ window.PRODUCTS.push({
         title: "Clear blue with a soft pink accent, applied consistently on every screen",
         text: "The identity grows from the ĐT logo: confident blue for trust and clean glass, a soft pink accent for friendly highlights, and a white base that keeps photos of glass and light in focus. A single type system keeps service names and numbers easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/twW21GbS-Other-fields-glass-system.webp", alt: "Color and typography system" },
+          { type: "image", src: "assets/img/website/twW21GbS-Other-fields-glass-system.webp", alt: "Color and typography system" },
           {
             type: "chips",
             items: [
@@ -130,7 +130,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real project photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "assets/img/spdcbN9n-Other-fields-glass-brand.webp"
+            img: "assets/img/website/spdcbN9n-Other-fields-glass-brand.webp"
           },
           {
             type: "module",
@@ -142,7 +142,7 @@ window.PRODUCTS.push({
               { k: "After", v: "One photo card per service" },
               { k: "Result", v: "Faster to find the right service" }
             ],
-            img: "assets/img/7tKHDz2g-Other-fields-glass-inner.webp"
+            img: "assets/img/website/7tKHDz2g-Other-fields-glass-inner.webp"
           },
           {
             type: "module",
@@ -154,7 +154,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Number on every project card" },
               { k: "Result", v: "More calls, less searching" }
             ],
-            img: "assets/img/YnXHjxJ-Other-fields-glass-outer.webp"
+            img: "assets/img/website/YnXHjxJ-Other-fields-glass-outer.webp"
           }
         ]
       },
@@ -176,7 +176,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "Pick a service, then call for a quote" }
             ]
           },
-          { type: "image", src: "assets/img/BVhFT4dM-Other-fields-glass-main1.webp", alt: "Final result" }
+          { type: "image", src: "assets/img/website/BVhFT4dM-Other-fields-glass-main1.webp", alt: "Final result" }
         ]
       }
     ],

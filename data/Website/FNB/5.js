@@ -1,7 +1,7 @@
 // website fnb 5 - Gia Khang Coffee & Tea
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/I8MogJJSzykmDrCZMtxyqz/nuocuongbanhkeo_ledotrongkhoa?node-id=3655-1298&t=MNVgnfWIT9cWU0FW-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3655%3A1298";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-fnb-5",
   name: "Gia Khang - Website Cà Phê & Trà",
   imgs: [
-    "assets/img/ZpS7wHkK-Fn-B-coffee-main.webp",
-    "assets/img/5xvQVKzz-Fn-B-coffee-main1.webp"
+    "assets/img/website/ZpS7wHkK-Fn-B-coffee-main.webp",
+    "assets/img/website/5xvQVKzz-Fn-B-coffee-main1.webp"
   ],
   price: 0,
   color: "#8a3b1f",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/FbqDqY0B-Fn-B-coffee-brand.webp",
+    hero: "assets/img/website/FbqDqY0B-Fn-B-coffee-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/qFMvKp40-Fn-B-coffee-outer.webp",
-      inner: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp",
-      portrait: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp",
-      seated: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp",
-      standing: "assets/img/wFPCqtKX-Fn-B-coffee-system.webp",
-      durability: "assets/img/FbqDqY0B-Fn-B-coffee-brand.webp",
+      outer: "assets/img/website/qFMvKp40-Fn-B-coffee-outer.webp",
+      inner: "assets/img/website/jZHPqJBQ-Fn-B-coffee-inner.webp",
+      portrait: "assets/img/website/jZHPqJBQ-Fn-B-coffee-inner.webp",
+      seated: "assets/img/website/jZHPqJBQ-Fn-B-coffee-inner.webp",
+      standing: "assets/img/website/wFPCqtKX-Fn-B-coffee-system.webp",
+      durability: "assets/img/website/FbqDqY0B-Fn-B-coffee-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Gia Khang Coffee & Tea thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner chào mừng, thực đơn có hình món và không gian quán trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Nâu cà phê cùng đỏ ấm, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ bảng hiệu tròn của Gia Khang: nâu đậm cho cà phê và sự dễ chịu, đỏ ấm cho năng lượng và ưu đãi, cùng nền kem nhẹ để ảnh món nước luôn là tâm điểm. Một hệ chữ rõ ràng giúp tên món và giá dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/wFPCqtKX-Fn-B-coffee-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/wFPCqtKX-Fn-B-coffee-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ưu đãi ngay màn hình đầu" },
               { k: "Kết quả", v: "Sự quan tâm có ngay lập tức" }
             ],
-            img: "assets/img/FbqDqY0B-Fn-B-coffee-brand.webp"
+            img: "assets/img/website/FbqDqY0B-Fn-B-coffee-brand.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Thẻ ảnh kèm giá" },
               { k: "Kết quả", v: "Hấp dẫn hơn và dễ lướt xem hơn" }
             ],
-            img: "assets/img/jZHPqJBQ-Fn-B-coffee-inner.webp"
+            img: "assets/img/website/jZHPqJBQ-Fn-B-coffee-inner.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Thư viện ảnh dạng băng chuyền" },
               { k: "Kết quả", v: "Lý do ghé quán mạnh hơn" }
             ],
-            img: "assets/img/qFMvKp40-Fn-B-coffee-outer.webp"
+            img: "assets/img/website/qFMvKp40-Fn-B-coffee-outer.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Chọn món nước hoặc ghé quán" }
             ]
           },
-          { type: "image", src: "assets/img/5xvQVKzz-Fn-B-coffee-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/5xvQVKzz-Fn-B-coffee-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],

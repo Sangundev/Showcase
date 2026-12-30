@@ -1,7 +1,7 @@
 // website fnb 4 - Seoul One
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/9c7VeJNtJOMW0tsANN3Tf3/amthuc_ledinhtoan_0892625_t7?node-id=3676-1704&t=4WLOrHxImc1GU2FA-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3676%3A1704";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-fnb-4",
   name: "Seoul One - Website Mì Cay Hàn Quốc",
   imgs: [
-    "assets/img/Z1RWDBzx-Fn-B-Fast-Food-main.webp",
-    "assets/img/wrhfWzgx-Fn-B-Fast-Food-main1.webp"
+    "assets/img/website/Z1RWDBzx-Fn-B-Fast-Food-main.webp",
+    "assets/img/website/wrhfWzgx-Fn-B-Fast-Food-main1.webp"
   ],
   price: 0,
   color: "#d7191f",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/nq3Xjn9R-Fn-B-Fast-Food-brand.webp",
+    hero: "assets/img/website/nq3Xjn9R-Fn-B-Fast-Food-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/zVWNkLfb-Fn-B-Fast-Food-outer.webp",
-      inner: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp",
-      portrait: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp",
-      seated: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp",
-      standing: "assets/img/XrRdstpH-Fn-B-Fast-Food-system.webp",
-      durability: "assets/img/nq3Xjn9R-Fn-B-Fast-Food-brand.webp",
+      outer: "assets/img/website/zVWNkLfb-Fn-B-Fast-Food-outer.webp",
+      inner: "assets/img/website/qM129twj-Fn-B-Fast-Food-inner.webp",
+      portrait: "assets/img/website/qM129twj-Fn-B-Fast-Food-inner.webp",
+      seated: "assets/img/website/qM129twj-Fn-B-Fast-Food-inner.webp",
+      standing: "assets/img/website/XrRdstpH-Fn-B-Fast-Food-system.webp",
+      durability: "assets/img/website/nq3Xjn9R-Fn-B-Fast-Food-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Seoul One thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner món nóng, thực đơn mì cay và danh sách chi nhánh trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Đỏ lửa cùng vàng rực nắng, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện phát triển từ chú linh vật vui nhộn của Seoul One: đỏ rực cho độ nóng và cảm giác thèm ăn, vàng cho niềm vui và năng lượng, cùng nền kem ấm để ảnh món ăn luôn là tâm điểm. Một hệ chữ đậm nét giúp tên món và giá dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/XrRdstpH-Fn-B-Fast-Food-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/XrRdstpH-Fn-B-Fast-Food-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Món chủ lực ngay màn hình đầu" },
               { k: "Kết quả", v: "Cảm giác thèm ăn có ngay" }
             ],
-            img: "assets/img/nq3Xjn9R-Fn-B-Fast-Food-brand.webp"
+            img: "assets/img/website/nq3Xjn9R-Fn-B-Fast-Food-brand.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Tìm kiếm và danh mục nhanh" },
               { k: "Kết quả", v: "Tìm món nhanh hơn" }
             ],
-            img: "assets/img/zVWNkLfb-Fn-B-Fast-Food-outer.webp"
+            img: "assets/img/website/zVWNkLfb-Fn-B-Fast-Food-outer.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Thẻ ảnh kèm giá" },
               { k: "Kết quả", v: "Hấp dẫn hơn và dễ lướt xem hơn" }
             ],
-            img: "assets/img/qM129twj-Fn-B-Fast-Food-inner.webp"
+            img: "assets/img/website/qM129twj-Fn-B-Fast-Food-inner.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Tìm món hoặc gọi món và gọi chi nhánh" }
             ]
           },
-          { type: "image", src: "assets/img/wrhfWzgx-Fn-B-Fast-Food-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/wrhfWzgx-Fn-B-Fast-Food-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],

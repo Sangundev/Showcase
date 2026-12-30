@@ -8,7 +8,7 @@ window.PRODUCTS = window.PRODUCTS || [];
     main1: DIR + "vxZg9SzM-mechanics-main1.webp",
     inner: DIR + "8g66w1Rg-mechanics-inner.webp",
     outer: DIR + "DfngT3jZ-mechanics-outer.webp",
-    brand: DIR + "xqq1c0fL-mechanics-brand.webp",
+    brand: DIR + "xqq1c0fL-mechanics-brand.webp"  ,
     tokens: DIR + "ynXHDKLB-inman-2.webp",
     buttons: DIR + "S4w7vphG-inman-3.webp",
     bg: DIR + "SwFK6bgP-inman-5.webp",
@@ -49,12 +49,13 @@ window.PRODUCTS = window.PRODUCTS || [];
       eyebrow: "CASE STUDY · NHẬN DIỆN SỐ · WEBSITE B2B",
       title: "INMAN: Nhận diện thương hiệu trên nền tảng số",
       lead: "Website ba ngôn ngữ định hình sự hiện diện số của thương hiệu công nghiệp Trung Quốc tại Việt Nam.",
-      desc: "Thiết kế trải nghiệm số cho thương hiệu INMAN: công ty có trụ sở chính tại Trung Quốc, hoạt động tại Việt Nam qua Công ty TNHH Công nghiệp Inman (TP.HCM).",
+      desc: "Thiết kế kiến trúc thông tin, giao diện và design system, giúp khách hàng B2B tìm thiết bị, đánh giá độ tin cậy và liên hệ với INMAN.",
       meta: [
         { k: "Vai trò", v: "UI/UX Designer" },
         { k: "Ngành", v: "Thiết bị công nghiệp (B2B)" },
         { k: "Phạm vi", v: "IA / UI / Design System / Responsive" },
         { k: "Khách hàng", v: "Inman Industry" },
+        { k: "Năm", v: "2026" },
       ],
       hero: IMG.main1,
       duo: {
@@ -72,7 +73,7 @@ window.PRODUCTS = window.PRODUCTS || [];
           title: "Định vị thương hiệu Trung Quốc tại thị trường Việt Nam",
           text: "INMAN có trụ sở chính tại Trung Quốc, công ty mẹ là Công ty TNHH Thương mại Quốc tế Iron Liêu Ninh. Tại Việt Nam, Công ty TNHH Công nghiệp Inman (TP.HCM) cung cấp giải pháp và thiết bị công nghiệp. Website là điểm chạm số trọng tâm, giúp khách hàng nhận diện thương hiệu, hiểu nguồn gốc và đánh giá năng lực của INMAN.",
           blocks: [
-            { type: "image", src: "https://i.ibb.co/cSZ9Wr2J/inman-1.png", alt: "Tổng quan các trang" },
+            { type: "image", src: "assets/img/Details/cSZ9Wr2J-inman-1.webp", alt: "Tổng quan các trang" },
             { type: "callout", text: "Làm thế nào để INMAN được nhận diện nhất quán trên mọi trang và mọi ngôn ngữ?" },
             strip("bai-toan", [
               ["Nhận diện thương hiệu"],
@@ -160,8 +161,8 @@ window.PRODUCTS = window.PRODUCTS || [];
           title: "Quản lý nội dung bằng ứng dụng trên máy",
           text: "Ứng dụng chạy cục bộ trên máy tính, dùng để quản lý nội dung website và giữ hình ảnh thương hiệu nhất quán khi cập nhật.",
           blocks: [
-            // Ảnh xám tạm: thay src bằng ảnh chụp ứng dụng, ví dụ DIR + "ten-anh.webp"
-            { type: "image", src: APP_PLACEHOLDER, alt: "Ứng dụng quản lý nội dung" },
+            { type: "image", src: DIR + "dns-config.jpg", alt: "Cấu hình DNS tên miền" },
+            { type: "image", src: DIR + "app-quan-tri.jpg", alt: "Ứng dụng quản lý nội dung" },
           ],
         },
         {

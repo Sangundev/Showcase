@@ -5,8 +5,8 @@ window.PRODUCTS.push({
   file: "website-consulting-construction-1",
   name: "Đồng Tâm - Consulting & Construction Website",
   imgs: [
-    "assets/img/35DGMKBg-INTERIOR-CONSTRUCTION-consulting-construction-main.webp",
-    "assets/img/nhDCkn8-INTERIOR-CONSTRUCTION-consulting-construction-main1.webp"
+    "assets/img/website/35DGMKBg-INTERIOR-CONSTRUCTION-consulting-construction-main.webp",
+    "assets/img/website/nhDCkn8-INTERIOR-CONSTRUCTION-consulting-construction-main1.webp"
   ],
   price: 0,
   color: "#1f5a8f",
@@ -28,15 +28,15 @@ window.PRODUCTS.push({
       { k: "Role", v: "UI/UX Designer" },
       { k: "Year", v: "2025" }
     ],
-    hero: "assets/img/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp",
+    hero: "assets/img/website/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp",
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/fYJxHL1X-INTERIOR-CONSTRUCTION-consulting-construction-outer.webp",
-      inner: "assets/img/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
-      portrait: "assets/img/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
-      seated: "assets/img/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
-      standing: "assets/img/gFmp8k0k-INTERIOR-CONSTRUCTION-consulting-construction-system.webp",
-      durability: "assets/img/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp",
+      outer: "assets/img/website/fYJxHL1X-INTERIOR-CONSTRUCTION-consulting-construction-outer.webp",
+      inner: "assets/img/website/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
+      portrait: "assets/img/website/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
+      seated: "assets/img/website/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp",
+      standing: "assets/img/website/gFmp8k0k-INTERIOR-CONSTRUCTION-consulting-construction-system.webp",
+      durability: "assets/img/website/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Xây Dựng Đồng Tâm thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: banner công trình, giới thiệu công ty và lưới công trình thi công thực tế trong một màn hình.",
@@ -48,7 +48,7 @@ window.PRODUCTS.push({
       },
       figma:
         "https://www.figma.com/proto/Hy1GvREEsd7Ff7gaT4uRkf/xaydung_buithientinh_3169220_25_t7?node-id=141-1351&t=Wn4fCJ0pgsYZqtQF-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=141%3A1351&show-proto-sidebar=1",
-      figmaImg: "assets/img/Pz4fLHHS-Open-in-Figma.webp"
+      figmaImg: "assets/img/website/Pz4fLHHS-Open-in-Figma.webp"
     },
     sections: [
       /* ---------- 01 ---------- */
@@ -100,7 +100,7 @@ window.PRODUCTS.push({
         title: "Trustworthy blue with a warm yellow accent, used the same way on every screen",
         text: "The identity grows from the ĐT logo: a deep blue for trust and stability, a warm yellow accent for friendly highlights, and a white base so photos of houses stay in focus. One clear type system keeps headings and project names easy to read.",
         blocks: [
-          { type: "image", src: "assets/img/gFmp8k0k-INTERIOR-CONSTRUCTION-consulting-construction-system.webp", alt: "Color and typography system of the Đồng Tâm website" },
+          { type: "image", src: "assets/img/website/gFmp8k0k-INTERIOR-CONSTRUCTION-consulting-construction-system.webp", alt: "Color and typography system of the Đồng Tâm website" },
           {
             type: "chips",
             items: [
@@ -128,7 +128,7 @@ window.PRODUCTS.push({
               { k: "After", v: "Real house photo on the first screen" },
               { k: "Result", v: "Trust built right away" }
             ],
-            img: "assets/img/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp"
+            img: "assets/img/website/bggSgHkV-IINTERIOR-CONSTRUCTION-consulting-construction-brand.webp"
           },
           {
             type: "module",
@@ -140,7 +140,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A clear photo grid of projects" },
               { k: "Result", v: "Easier to compare and trust" }
             ],
-            img: "assets/img/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp"
+            img: "assets/img/website/JwxBmTc4-INTERIOR-CONSTRUCTION-consulting-construction-inner.webp"
           },
           {
             type: "module",
@@ -152,7 +152,7 @@ window.PRODUCTS.push({
               { k: "After", v: "A short introduction with one button" },
               { k: "Result", v: "Clear message, more contact" }
             ],
-            img: "assets/img/fYJxHL1X-INTERIOR-CONSTRUCTION-consulting-construction-outer.webp"
+            img: "assets/img/website/fYJxHL1X-INTERIOR-CONSTRUCTION-consulting-construction-outer.webp"
           }
         ]
       },
@@ -174,7 +174,7 @@ window.PRODUCTS.push({
               { k: "Key actions", v: "2", d: "See the projects, then ask for advice" }
             ]
           },
-          { type: "image", src: "assets/img/nhDCkn8-INTERIOR-CONSTRUCTION-consulting-construction-main1.webp", alt: "Final result of the Đồng Tâm website" }
+          { type: "image", src: "assets/img/website/nhDCkn8-INTERIOR-CONSTRUCTION-consulting-construction-main1.webp", alt: "Final result of the Đồng Tâm website" }
         ]
       }
     ],

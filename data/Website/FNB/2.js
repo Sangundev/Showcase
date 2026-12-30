@@ -1,7 +1,7 @@
 // website fnb 2 - Chay Pick & Eat
 (function () {
 const FIGMA_URL = "https://www.figma.com/proto/UvzCfz1SzflaxQi72HGjDR/Untitled?node-id=1-2818&t=jZGUgTK6TgfGZ8qY-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2818";
-const FIGMA_IMG = "assets/img/Pz4fLHHS-Open-in-Figma.webp";
+const FIGMA_IMG = "assets/img/website/Pz4fLHHS-Open-in-Figma.webp";
 
 window.PRODUCTS = window.PRODUCTS || [];
 window.PRODUCTS.push({
@@ -9,8 +9,8 @@ window.PRODUCTS.push({
   file: "website-fnb-2",
   name: "Chay Pick & Eat - Website Nhà Hàng Chay",
   imgs: [
-    "assets/img/H0F1QhN-Fn-B-Restaurant-main.webp",
-    "assets/img/VWVmDPFY-Fn-B-Restaurant-main1.webp"
+    "assets/img/website/H0F1QhN-Fn-B-Restaurant-main.webp",
+    "assets/img/website/VWVmDPFY-Fn-B-Restaurant-main1.webp"
   ],
   price: 0,
   color: "#6b4a32",
@@ -38,7 +38,7 @@ window.PRODUCTS.push({
       { k: "Vai trò", v: "UI/UX Designer" },
       { k: "Thời gian", v: "2025" }
     ],
-    hero: "assets/img/Vcdfdm1c-Fn-B-Restaurant-brand.webp",
+    hero: "assets/img/website/Vcdfdm1c-Fn-B-Restaurant-brand.webp",
 
     // Link Figma ở cấp detail
     figma: FIGMA_URL,
@@ -47,12 +47,12 @@ window.PRODUCTS.push({
 
     duo: {
       src: "assets/duo/index.html",
-      outer: "assets/img/3yjyFDMf-Fn-B-Restaurant-outer.webp",
-      inner: "assets/img/FqdW6BQn-Fn-B-Restaurant-inner.webp",
-      portrait: "assets/img/FqdW6BQn-Fn-B-Restaurant-inner.webp",
-      seated: "assets/img/FqdW6BQn-Fn-B-Restaurant-inner.webp",
-      standing: "assets/img/h1mQfvQS-Fn-B-Restaurant-system.webp",
-      durability: "assets/img/Vcdfdm1c-Fn-B-Restaurant-brand.webp",
+      outer: "assets/img/website/3yjyFDMf-Fn-B-Restaurant-outer.webp",
+      inner: "assets/img/website/FqdW6BQn-Fn-B-Restaurant-inner.webp",
+      portrait: "assets/img/website/FqdW6BQn-Fn-B-Restaurant-inner.webp",
+      seated: "assets/img/website/FqdW6BQn-Fn-B-Restaurant-inner.webp",
+      standing: "assets/img/website/h1mQfvQS-Fn-B-Restaurant-system.webp",
+      durability: "assets/img/website/Vcdfdm1c-Fn-B-Restaurant-brand.webp",
       texts: {
         foldable: "Một thiết kế, nhiều màn hình. Kéo thanh bên dưới để mở máy và xem website Chay Pick & Eat thích ứng từ màn hình ngoài sang màn hình trong.",
         landscape: "Màn hình mở rộng cho thấy trọn bố cục desktop: không gian nhà hàng, thực đơn chay và các món nổi bật trong một màn hình.",
@@ -117,7 +117,7 @@ window.PRODUCTS.push({
         title: "Nâu đất và be ấm, dùng đồng nhất trên mọi màn hình",
         text: "Nhận diện bám theo nội thất gỗ của nhà hàng: nâu đậm cho sự bình yên và tin cậy, be ấm và kem cho sự mềm mại. Logo đậm nét kiểu thủ công cùng một hệ chữ rõ ràng giúp tiêu đề và thực đơn dễ đọc.",
         blocks: [
-          { type: "image", src: "assets/img/h1mQfvQS-Fn-B-Restaurant-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
+          { type: "image", src: "assets/img/website/h1mQfvQS-Fn-B-Restaurant-system.webp", alt: "Hệ thống màu sắc và kiểu chữ" },
           {
             type: "chips",
             items: [
@@ -145,7 +145,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh nội thất ngay màn hình đầu" },
               { k: "Kết quả", v: "Không khí hiện rõ ngay lập tức" }
             ],
-            img: "assets/img/VWVmDPFY-Fn-B-Restaurant-main1.webp"
+            img: "assets/img/website/VWVmDPFY-Fn-B-Restaurant-main1.webp"
           },
           {
             type: "module",
@@ -157,7 +157,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh kèm tên ngắn gọn" },
               { k: "Kết quả", v: "Hấp dẫn hơn và dễ lướt xem hơn" }
             ],
-            img: "assets/img/3yjyFDMf-Fn-B-Restaurant-outer.webp"
+            img: "assets/img/website/3yjyFDMf-Fn-B-Restaurant-outer.webp"
           },
           {
             type: "module",
@@ -169,7 +169,7 @@ window.PRODUCTS.push({
               { k: "Sau", v: "Ảnh ghép kèm câu chuyện ngắn" },
               { k: "Kết quả", v: "Thương hiệu dễ nhớ hơn" }
             ],
-            img: "assets/img/FqdW6BQn-Fn-B-Restaurant-inner.webp"
+            img: "assets/img/website/FqdW6BQn-Fn-B-Restaurant-inner.webp"
           }
         ]
       },
@@ -191,7 +191,7 @@ window.PRODUCTS.push({
               { k: "Hành động chính", v: "2", d: "Xem thực đơn hoặc tìm đường đến quán" }
             ]
           },
-          { type: "image", src: "assets/img/VWVmDPFY-Fn-B-Restaurant-main1.webp", alt: "Kết quả cuối cùng" }
+          { type: "image", src: "assets/img/website/VWVmDPFY-Fn-B-Restaurant-main1.webp", alt: "Kết quả cuối cùng" }
         ]
       }
     ],
